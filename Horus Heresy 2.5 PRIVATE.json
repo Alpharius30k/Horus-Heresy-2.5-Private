@@ -1,0 +1,28 @@
+{
+  "gameSystem": {
+    "name": "Horus Heresy 2.5 PRIVATE",
+    "id": "sys-79fd-2160-c0a0-58e9",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "type": "gameSystem",
+    "categoryEntries": [{"name": "Default Category", "id": "default-category"}],
+    "forceEntries": [
+      {
+        "name": "Default Force",
+        "id": "default-force",
+        "hidden": false,
+        "categoryLinks": [{"name": "Default Category", "id": "default-force-category-link", "hidden": false, "targetId": "default-category"}]
+      }
+    ],
+    "selectionEntries": [
+      {
+        "name": "Default Root Entry",
+        "id": "default-entry",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Default Category", "id": "default-category-link", "hidden": false, "primary": true, "targetId": "default-category"}]
+      }
+    ]
+  }
+}
