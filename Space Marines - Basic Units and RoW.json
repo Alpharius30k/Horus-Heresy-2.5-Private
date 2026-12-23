@@ -1,0 +1,12 @@
+{
+  "catalogue": {
+    "name": "Space Marines - Basic Units and RoW",
+    "id": "d251-83a3-b5ca-f82b",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-f64d-4d73-3ef5-aaea",
+    "gameSystemRevision": 1,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue"
+  }
+}
