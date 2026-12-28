@@ -951,12 +951,6 @@
         "hidden": false
       },
       {
-        "name": "Relentless",
-        "id": "df0b-d210-eaad-49ea",
-        "description": "This model counts as being stationary for firing **heavy** and **ordnance weapons and can charge still even if the fired weapons.",
-        "hidden": false
-      },
-      {
         "name": "Rending (X)",
         "id": "c059-1a34-f33d-28f0",
         "description": "Any wound roll made by a weapon with this that is equal to or greater then the value in the brackets becomes AP 2. Against vehicles this weapon automatically gets an additional D3 to **armour penetration tests**.",
@@ -1113,7 +1107,9 @@
         "description": "This weapon has the **Gets Hot** rule when making a **shooting attack** as part of a **Reaction**",
         "hidden": false
       },
-      {"name": "Dragon's Breath", "id": "4afb-7927-c195-a443", "description": "Use D6 instead of D3 for **Wall of Death**", "hidden": false}
+      {"name": "Dragon's Breath", "id": "4afb-7927-c195-a443", "description": "Use D6 instead of D3 for **Wall of Death**", "hidden": false},
+      {"name": "Dreadnought Talon", "id": "cc63-09e6-9591-e09c", "hidden": false},
+      {"name": "Bitter Duty", "id": "25f1-b06b-74ba-5cec", "hidden": false}
     ],
     "sharedSelectionEntries": [
       {

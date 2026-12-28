@@ -183,7 +183,9 @@
         "type": "upgrade",
         "modifiers": [
           {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "decrement", "value": 1},
-          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "floor", "value": "3"}
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "floor", "value": "3"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "ceil", "value": "6"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "6+"}
         ],
         "profiles": [
           {

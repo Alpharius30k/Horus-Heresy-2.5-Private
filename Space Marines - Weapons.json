@@ -295,6 +295,14 @@
               {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Heavy 4, Sunder", "typeId": "ceef-0fae-ebc0-159a"},
               {"name": "Type", "$text": "Artillery Cannon", "typeId": "46d5-c242-387a-0d84"}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "d7fc-0a1f-5b34-427c", "childName": "Shatter", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
+              }
             ]
           },
           {
@@ -309,6 +317,14 @@
               {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Heavy 1, Barrage, Large Blast (5\"), Shred, Ignores Cover, Pinning", "typeId": "ceef-0fae-ebc0-159a"},
               {"name": "Type", "$text": "Artillery Cannon", "typeId": "46d5-c242-387a-0d84"}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "48e8-7569-fec3-da06", "childName": "Incendiary", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
+              }
             ]
           },
           {
@@ -323,6 +339,14 @@
               {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Heavy 1, Barrage, Large Blast (5\"), Shred, Rending (6+), Shell Shock (1)", "typeId": "ceef-0fae-ebc0-159a"},
               {"name": "Type", "$text": "Artillery Cannon", "typeId": "46d5-c242-387a-0d84"}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "9871-5099-1530-521c", "childName": "Splinter", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
+              }
             ]
           },
           {
@@ -2075,7 +2099,7 @@
             "typeId": "8649-ae74-9c89-dd5c",
             "typeName": "Ranged Weapons",
             "characteristics": [
-              {"name": "Range", "$text": "12\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
               {"name": "Strength", "$text": "5", "typeId": "ff51-9f50-eb7f-cbb0"},
               {"name": "Armour Penitration", "$text": "2", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Rapid Fire, Instant Death, Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
@@ -3322,76 +3346,6 @@
               {"name": "Armour Penitration", "$text": "3", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Heavy 1, Skyfire", "typeId": "ceef-0fae-ebc0-159a"},
               {"name": "Type", "$text": "Missile", "typeId": "46d5-c242-387a-0d84"}
-            ]
-          },
-          {
-            "name": "➤ Missile Launcher - Rad",
-            "id": "a531-d05a-a9d4-ec9b",
-            "hidden": false,
-            "typeId": "8649-ae74-9c89-dd5c",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {"name": "Range", "$text": "48\"", "typeId": "99c6-edd9-3cf8-2234"},
-              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
-              {"name": "Armour Penitration", "$text": "3", "typeId": "e636-c40a-a8b8-e6ca"},
-              {"name": "Keywords", "$text": "Heavy 1, Blast (3\"), Fleshbane, Rad-Phage", "typeId": "ceef-0fae-ebc0-159a"},
-              {"name": "Type", "$text": "Rad", "typeId": "46d5-c242-387a-0d84"}
-            ]
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Stasis Missile",
-            "id": "ec87-03d3-18ea-5b38",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [{"id": "daf2-24b2-1167-89df", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
-            "infoLinks": [
-              {
-                "name": "Concussive (X)",
-                "id": "6fc3-f199-7413-eb25",
-                "hidden": false,
-                "targetId": "e37f-c070-0781-1e38",
-                "type": "rule",
-                "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "3113-a9c2-477a-d0cd",
-                    "childName": "Dark Angels",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "ancestor",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ],
-            "profiles": [
-              {
-                "name": "➤ Missile Launcher - Stasis",
-                "id": "05ba-a20f-83f1-c87f",
-                "hidden": false,
-                "typeId": "8649-ae74-9c89-dd5c",
-                "typeName": "Ranged Weapons",
-                "characteristics": [
-                  {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
-                  {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
-                  {"name": "Armour Penitration", "$text": "-", "typeId": "e636-c40a-a8b8-e6ca"},
-                  {"name": "Keywords", "$text": "Heavy 1, Blast (3\"), Concussive (1)", "typeId": "ceef-0fae-ebc0-159a"},
-                  {"name": "Type", "$text": "Missile", "typeId": "46d5-c242-387a-0d84"}
-                ]
-              }
             ]
           }
         ]
@@ -7595,6 +7549,186 @@
               {"name": "Keywords", "$text": "Shred, Rending (5+), Specialist Weapon, Twin Claws", "typeId": "3ea3-7fa1-c3ad-4dff"},
               {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
             ]
+          }
+        ]
+      },
+      {
+        "name": "Missile Launcher with rad only",
+        "id": "5be6-22b2-97da-db9f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "93a6-8d61-eae0-9a66", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Heavy X",
+            "id": "3a50-f457-7ce7-bf2b",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Blast (X\")",
+            "id": "b3a9-a62f-bf3e-658e",
+            "hidden": false,
+            "targetId": "0d25-1829-dfdc-2b11",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          },
+          {"name": "Rad-phage", "id": "0367-08cd-847c-121c", "hidden": false, "targetId": "bc19-1909-c2ce-9320", "type": "rule"},
+          {"name": "Fleshbane", "id": "b22a-b879-3df1-9a46", "hidden": false, "targetId": "ec27-e638-859d-d024", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "➤ Missile Launcher - Rad",
+            "id": "8d63-99d9-cf98-1673",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Blast (3\"), Fleshbane, Rad-Phage", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Rad", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Master-crafted Bolter",
+        "id": "2cc0-9752-cac9-b2a2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "6be2-613b-1dd3-681f", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {"name": "Rapid Fire", "id": "6c9e-6c3a-94e0-a003", "hidden": false, "targetId": "3f19-27ec-399e-f78f", "type": "rule"},
+          {"name": "Master-Crafted", "id": "cf43-7fbe-e19f-8669", "hidden": false, "targetId": "e266-6bcf-8e69-c639", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Master-Crafted Bolter",
+            "id": "7929-ce11-4e76-4094",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Rapid Fire, Master-Crafted", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Distigrator Blaster",
+        "id": "43b0-0193-37c7-9978",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "3411-bec0-b2c4-2155", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {"name": "Gets Hot", "id": "d5ab-f650-e142-44cc", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {"name": "Instant Death", "id": "0ec3-44e0-5b4e-e1aa", "hidden": false, "targetId": "aa5f-6f38-3eb6-a730", "type": "rule"},
+          {
+            "name": "Assault X",
+            "id": "d738-f95e-31e2-dbec",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Disintegrator Blaster",
+            "id": "4aa2-28dc-9f4c-3046",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "1", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Instant Death, Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Disintegrator", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heavy Distigrator",
+        "id": "960a-98e4-df72-50d8",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "4532-1c25-2242-e508", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {"name": "Gets Hot", "id": "61f9-6f24-ec3d-adc9", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {"name": "Instant Death", "id": "a434-6c47-5f98-49df", "hidden": false, "targetId": "aa5f-6f38-3eb6-a730", "type": "rule"},
+          {
+            "name": "Heavy X",
+            "id": "4c17-4920-43b2-ef66",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Heavy Disintegrator",
+            "id": "ac19-4968-27e3-30af",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "7", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "1", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 2, Instant Death, Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Disintegrator", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Shell Types",
+        "id": "b325-4c09-4a62-5d33",
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "Incendiary",
+            "id": "48e8-7569-fec3-da06",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "b3b9-1b4c-8135-d3bb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+          },
+          {
+            "name": "Shatter",
+            "id": "d7fc-0a1f-5b34-427c",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "b7cf-231f-aff7-19b5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}]
+          },
+          {
+            "name": "Splinter",
+            "id": "9871-5099-1530-521c",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "6277-1bac-d09e-ddcc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
           }
         ]
       }

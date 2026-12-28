@@ -19,14 +19,6 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Legion Cataphractii Command Squad",
-        "id": "a02a-0344-d7f3-cde7",
-        "hidden": false,
-        "import": true,
-        "targetId": "309c-d6e9-4675-e6fe",
-        "type": "selectionEntry"
-      },
-      {
         "name": "Legion Cataphractii Praetor",
         "id": "5593-4dcd-c985-7bad",
         "hidden": false,
@@ -43,7 +35,68 @@
         "targetId": "b60f-41cb-e4d4-0320",
         "type": "selectionEntry"
       },
-      {"name": "Legion Command Squad", "id": "7b80-b74b-db34-5b47", "hidden": false, "import": true, "targetId": "a484-6eb3-0049-f9ad", "type": "selectionEntry"}
+      {"name": "Legion Tartaros Praetor", "id": "5d7e-9a41-930b-040a", "hidden": false, "import": true, "targetId": "7ab1-ba9b-e5d1-7926", "type": "selectionEntry"},
+      {"name": "Legion Praetor", "id": "507d-a136-a325-df7e", "hidden": false, "import": true, "targetId": "d92a-82e9-3b52-dacd", "type": "selectionEntry"},
+      {"name": "Legion Tartaros Centurion", "id": "5081-95b9-02aa-ad36", "hidden": false, "import": true, "targetId": "5d56-88b4-eee5-973c", "type": "selectionEntry"},
+      {
+        "name": "Legion Destroyer Assault Squad",
+        "id": "8409-3358-7ac6-5363",
+        "hidden": false,
+        "import": true,
+        "targetId": "069c-6652-964c-236c",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Apothecary Detachment",
+        "id": "948f-fe80-f14d-b294",
+        "hidden": false,
+        "import": true,
+        "targetId": "e2b4-0290-5f35-7a75",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Contemptor Dreadnought Talon",
+        "id": "230d-bd97-095c-cfaf",
+        "hidden": false,
+        "import": true,
+        "targetId": "f314-6eef-39d6-a6b5",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Rapier Battery", "id": "d969-7276-8f2b-956e", "hidden": false, "import": true, "targetId": "ecd2-1f48-aad6-8294", "type": "selectionEntry"},
+      {"name": "Legion Fire Veteran Squad", "id": "a3a1-3b92-260e-9e11", "hidden": false, "import": true, "targetId": "3064-6821-d3e4-6e58", "type": "selectionEntry"},
+      {
+        "name": "Legion Mortalis Destroyer Squad",
+        "id": "4fd3-d3c7-b186-b3cb",
+        "hidden": false,
+        "import": true,
+        "targetId": "e29c-3dda-359e-79f5",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Veteran Squad", "id": "3494-5245-4038-7ae7", "hidden": false, "import": true, "targetId": "a1a2-d9b6-1349-337a", "type": "selectionEntry"},
+      {
+        "name": "Legion Techmarine Covenant",
+        "id": "6879-d35b-f9fd-ff7e",
+        "hidden": false,
+        "import": true,
+        "targetId": "4db1-50ab-7f65-88c0",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Terminator Cataphractii Squad",
+        "id": "f51b-e735-96e0-2dca",
+        "hidden": false,
+        "import": true,
+        "targetId": "c2e0-c10d-1d6c-0477",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Terminator Tartaros Squad",
+        "id": "a902-5dcb-a750-71a4",
+        "hidden": false,
+        "import": true,
+        "targetId": "053d-266f-415e-b463",
+        "type": "selectionEntry"
+      }
     ]
   }
 }
