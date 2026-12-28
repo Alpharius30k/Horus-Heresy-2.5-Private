@@ -1,0 +1,49 @@
+{
+  "catalogue": {
+    "name": "Space Marines - Test",
+    "id": "1154-5b37-e52d-f6d7",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-f64d-4d73-3ef5-aaea",
+    "gameSystemRevision": 1,
+    "library": false,
+    "revision": 1,
+    "type": "catalogue",
+    "catalogueLinks": [{"name": "Space Marine - Basic Unit and RoW", "id": "9ae9-8ac0-a908-4044", "targetId": "a33c-37c2-2b2c-3796", "type": "catalogue"}],
+    "entryLinks": [
+      {
+        "name": "Legion Cataphractii Centurion",
+        "id": "de88-834d-2023-19fa",
+        "hidden": false,
+        "import": true,
+        "targetId": "c223-6022-7363-3414",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Cataphractii Command Squad",
+        "id": "a02a-0344-d7f3-cde7",
+        "hidden": false,
+        "import": true,
+        "targetId": "309c-d6e9-4675-e6fe",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Cataphractii Praetor",
+        "id": "5593-4dcd-c985-7bad",
+        "hidden": false,
+        "import": true,
+        "targetId": "e2f5-07a6-c06d-185d",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Centurion", "id": "60f1-cc62-de5b-b9ae", "hidden": false, "import": true, "targetId": "5e39-bad6-f74c-98d2", "type": "selectionEntry"},
+      {
+        "name": "Legion Damocles Command Rhino",
+        "id": "4a40-38ff-a207-ae6d",
+        "hidden": false,
+        "import": true,
+        "targetId": "b60f-41cb-e4d4-0320",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Command Squad", "id": "7b80-b74b-db34-5b47", "hidden": false, "import": true, "targetId": "a484-6eb3-0049-f9ad", "type": "selectionEntry"}
+    ]
+  }
+}

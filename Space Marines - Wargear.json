@@ -7,6 +7,1617 @@
     "gameSystemRevision": 1,
     "library": true,
     "revision": 1,
-    "type": "catalogue"
+    "type": "catalogue",
+    "catalogueLinks": [
+      {"name": "RULES", "id": "b4b4-e563-f16b-3463", "targetId": "cf8a-2e8e-655c-1c5b", "type": "catalogue"},
+      {"name": "Space Marines - Weapons", "id": "812f-b696-0333-c9dd", "targetId": "ab84-bde8-68fd-57ec", "type": "catalogue"}
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Artifcer Armour",
+        "id": "0203-e548-8515-59c2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Infantry", "field": "1630-7260-a597-34c5", "scope": "model-self", "type": "set", "value": "2+"}]
+      },
+      {
+        "name": "Augury Scanner",
+        "id": "4577-107f-7f5e-4ac8",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Augury Scanner",
+            "id": "bdf9-161b-e087-c5cd",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Cognis-signum",
+        "id": "ea90-edd4-3f4b-2dc5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "affects": "self.entries.group.recursive.profiles.Infantry",
+            "field": "4ba7-47e3-759a-1a7d",
+            "scope": "unit-self",
+            "type": "increment",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "unit",
+                "childName": "unit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "affects": "self.entries.group.recursive.profiles.Infantry",
+            "field": "4ba7-47e3-759a-1a7d",
+            "scope": "model-self",
+            "type": "increment",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "unit",
+                "childName": "unit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Cognis-signum",
+            "id": "105c-b8f4-05e0-cbe2",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Combat Sheild",
+        "id": "55ae-567a-6a79-1e0a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "6+"}]
+      },
+      {
+        "name": "Boarding Sheild",
+        "id": "038c-5b3c-9e25-53bf",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "5+"}]
+      },
+      {
+        "name": "Command Vox Relay",
+        "id": "9f9e-825d-4e80-2e65",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Command Vox Relay",
+            "id": "4af5-41f4-a1cd-eed6",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Atomantic Deflactors",
+        "id": "3d76-5a1e-8d1f-80bb",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "5+"}],
+        "profiles": [
+          {
+            "name": "Atomantic Deflactors",
+            "id": "df5a-fe80-5dfb-204f",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model suffers an **unsaved wound** from a **Instant Death** weapon it only suffers D3 wounds instead of 1.\nWhen removed from play every model withing D6\" suffers an **automatic hit** at **Strength 8** with **AP -**",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cortex Controller",
+        "id": "3102-ecd9-a907-3487",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Cortex Controller",
+            "id": "de0b-2686-c0f7-35c0",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Any **Cybernetica** unit withing 12\" of this model ignores **Programmed Behaviour provision**",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cyber-Familiar",
+        "id": "7ad9-ed6f-a363-dd2d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "decrement", "value": 1},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "floor", "value": "3"}
+        ],
+        "profiles": [
+          {
+            "name": "Cyber-Familiar",
+            "id": "1053-760d-32a0-47a2",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model can **re-roll** failed **characteristic tests** besides **leadership test**, **psychic checks** or **dangerous terrain tests**",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dozer Blade",
+        "id": "3f1c-e36c-004a-2365",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Dozer Blade",
+            "id": "ee19-64d9-8677-8e03",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "Re-roll **Dangerous Terrain tests** made by this model", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Explorator Augury Web",
+        "id": "ecdc-e05a-d39a-68f1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Explorator Augury Web",
+            "id": "a1ab-ef1d-857b-03ff",
+            "hidden": false,
+            "typeId": "49eb-358f-9832-ca84",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "1d60-d852-d45b-b982"}]
+          }
+        ]
+      },
+      {
+        "name": "Flare Shield",
+        "id": "9f23-d2ea-8211-86cd",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Flare Shield",
+            "id": "2686-4dee-a66a-69de",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Reduce the **Strength** of attacks targeting this models **front armour value** by 1 or 2 if it has any form of **Blast (X)** however this has no effect against **Destroyer X** weapons",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Geo-locator Beacon",
+        "id": "8657-cc1d-898e-fc76",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Geo-locator Beacon",
+            "id": "ad41-a50e-61d7-f13f",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While at least 1 model with this is still on the **battlefeild** you can **re-roll reserve rolls**",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grenade Harness",
+        "id": "7675-816d-b75f-2c6d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Grenade Harness",
+            "id": "a747-65af-5021-ec05",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this unit has at least 1 model with this then it can make its melee attacks at the normal **initiative step** even after charging through difficult/dangerous terrain",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Breaching Charge",
+        "id": "3162-b6d9-f05b-a634",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Breaching Charge",
+            "id": "e195-5bca-cd22-8b5a",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Frag Grenades",
+        "id": "1a56-ac3c-269d-e0c9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Frag Grenades",
+            "id": "c243-0300-8309-9526",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this unit has at least 1 model with this then it can make its melee attacks at the normal **initiative step** even after charging through difficult/dangerous terrain",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Krak Grenades",
+        "id": "bd7d-b651-3932-addb",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Unwieldy", "id": "8253-c6f6-5a0d-99c6", "hidden": false, "targetId": "bb4c-a52c-9605-2b4e", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Krak Grenades",
+            "id": "bb1b-a17e-de8a-5f46",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If a model with this is engaged with one of the following it can use the **Krak Grenade** melee profile against them: Building, Fortification, Vehicle, Dreadnought or Automata. It only makes 1 attack however it automatically hits.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          },
+          {
+            "name": "Krak Grenades",
+            "id": "5a71-4337-e928-05bd",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "6", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Unwieldy", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rad Grenade",
+        "id": "6584-4196-52d9-631a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Rad Grenade",
+            "id": "0acf-615a-a812-b343",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this model is **charged** or after it has preformed one select 1 **enemy unit** in **engagment range** of this model. All models in that unit suffer -1 **toughness** for the rest of the **assault phase**",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shroud Bombs",
+        "id": "cd73-5f98-48a1-c025",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Shroud Bombs",
+            "id": "7070-1ba3-6e98-fb6a",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When targeted by a shooting this model and its unit are considered to be 6\" further away and for **barrage** are always **out of line of sight**. **Night Vision** and **PRIMARCHS** ignore this.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Helical Targeting Array",
+        "id": "3671-2e34-6ccf-8f52",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Helical Targeting Array",
+            "id": "cc9d-d45f-b665-fe1b",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Scimitar Jetbike",
+        "id": "9db6-f8ea-4bc9-9836",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Heavy Bolter",
+            "id": "3639-6195-72c6-14e0",
+            "hidden": false,
+            "import": true,
+            "targetId": "ce61-139f-16dc-3c56",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "87c6-25a6-ddfa-ff8e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "62b9-9ac3-56cf-c29c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shrouded (X)",
+            "id": "bef2-3acf-a7a6-bcb0",
+            "hidden": false,
+            "targetId": "2fbf-44bb-b35a-25eb",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          },
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "37e5-2f13-1190-532d",
+            "hidden": false,
+            "targetId": "388c-4667-1c47-8630",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Deep Strike", "id": "fa93-711c-a5fa-3d13", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"},
+          {
+            "name": "Firing Protocols (X)",
+            "id": "e4b7-a9a0-5ef6-d9b6",
+            "hidden": false,
+            "targetId": "74db-e553-3126-ca28",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "CAVALRY", "id": "5e8b-d3b5-2037-11cf", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
+          {"name": "Antigrav", "id": "d73b-a282-97ce-0c4a", "hidden": false, "targetId": "cf1e-a655-4ab5-2180", "type": "profile"}
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "2d3a-2599-ccc5-c4f4", "scope": "model-self", "type": "set", "value": "16\""},
+          {"affects": "self.entries", "field": "category", "scope": "model-self", "type": "remove", "value": "d9d0-8f5d-0a3e-d5b1"},
+          {"field": "category", "type": "add", "value": "0c82-6d38-09e5-a76d"},
+          {"field": "category", "type": "add", "value": "2d6d-96e2-910e-4acd"}
+        ],
+        "profiles": [
+          {
+            "name": "Scimitar Jetbike",
+            "id": "bb4a-56d9-3b57-a9bd",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this model makes a **Run** it gains **Shrouded (5+)** until the start of your next turn.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spatha Combat Bike",
+        "id": "2093-76f7-2b9c-3725",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Twin-linked Bolter",
+            "id": "7ccb-2dd3-57b7-8774",
+            "hidden": false,
+            "import": true,
+            "targetId": "c200-5b7c-e3b5-e1ca",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "76fb-e607-3ba0-48b5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "9ac7-dcbf-1417-5a34", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shrouded (X)",
+            "id": "7ace-f642-6c51-84e9",
+            "hidden": false,
+            "targetId": "2fbf-44bb-b35a-25eb",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          },
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "2721-5ab1-a0be-e7bb",
+            "hidden": false,
+            "targetId": "388c-4667-1c47-8630",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Firing Protocols (X)",
+            "id": "ae0c-79d3-760d-bfd2",
+            "hidden": false,
+            "targetId": "74db-e553-3126-ca28",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "CAVALRY", "id": "7330-25d5-12be-b88f", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"}
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "2d3a-2599-ccc5-c4f4", "scope": "model-self", "type": "set", "value": "14\""},
+          {"affects": "self.entries", "field": "category", "scope": "model-self", "type": "remove", "value": "d9d0-8f5d-0a3e-d5b1"},
+          {"field": "category", "type": "add", "value": "2d6d-96e2-910e-4acd"}
+        ],
+        "profiles": [
+          {
+            "name": "Spatha Combat Bike",
+            "id": "ce16-83d2-9515-29ca",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this model makes a **Run** it gains **Shrouded (5+)** until the start of your next turn.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Standard",
+        "id": "500b-c5d5-ea8e-02ac",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Line", "id": "d64d-f164-b05d-211d", "hidden": false, "targetId": "d41b-8cfa-7866-59e3", "type": "profile"}],
+        "modifiers": [{"affects": "self.entries.group.recursive", "field": "category", "scope": "model-self", "type": "add", "value": "8de5-2f8b-4f47-60f7"}],
+        "profiles": [
+          {
+            "name": "Legion Standard",
+            "id": "9193-761f-f8cf-e0d7",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "All **friendly Adeptus Astartes units** within 6\" of this model have a **leadership Characteristic** of 10 except for **psychic checks**.  This unit also gains the **Line** sub-type while this model is still alive.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Vexilla",
+        "id": "1ee1-e78d-562c-37b5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Legion Vexilla",
+            "id": "50f4-26d2-9cd9-a565",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Warhawk Jump Pack",
+        "id": "5375-f848-b0f8-effc",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "4eb7-0347-b415-4f5a",
+            "hidden": false,
+            "targetId": "388c-4667-1c47-8630",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Bulky (X)",
+            "id": "67c4-f2e0-2c27-05b5",
+            "hidden": false,
+            "targetId": "3f97-f24b-9021-5052",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "Deep Strike", "id": "9159-a74f-08c1-6bdb", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"}
+        ],
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Infantry", "field": "2d3a-2599-ccc5-c4f4", "scope": "model-self", "type": "set", "value": "12\""}]
+      },
+      {
+        "name": "Melta Cutters",
+        "id": "4405-2993-5b42-1bdf",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Melta Cutters",
+            "id": "9872-84a4-eb92-1153",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this model makes a **Ram attack** against a **vehicle** or **building** add 2 to the **Strength** of the attack to a max of 10.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Narthecium",
+        "id": "082e-5859-cd3d-fd37",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Feel No Pain (X)",
+            "id": "e3fc-be7b-a450-4dd8",
+            "hidden": false,
+            "targetId": "2bb9-8ed7-9f85-13cd",
+            "type": "rule",
+            "modifiers": [
+              {"arg": "X", "field": "name", "type": "replace", "value": "5+"},
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "719f-2698-fbab-10a0",
+                    "childName": "Unit Sub-Type: Artillery",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "model-self",
+                    "shared": true,
+                    "traverseAssociationGroup": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nuncio-vox",
+        "id": "6d4f-3daa-835d-d3ee",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Nuncio-vox",
+            "id": "d2db-6c5f-acc5-8046",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Psychic Hood",
+        "id": "8cbb-1c8b-ceeb-0a30",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Psychic Hood",
+            "id": "3396-a115-414e-c9a2",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Any **enemy model** withing 18\" suffers -2 to its **Psychic test** however this does not stack with itself.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ramjet Diffraction Grid",
+        "id": "0b0e-9c4d-de7a-b418",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Ramjet Diffraction Grid",
+            "id": "f633-bdc2-8f53-0468",
+            "hidden": false,
+            "typeId": "49eb-358f-9832-ca84",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Reduce the **Strength** of attacks targeting this models **Rear** or ** Side armour value** by 1 or 2 if it has any form of **Blast (X)** however this has no effect against **Destroyer X** weapons",
+                "typeId": "1d60-d852-d45b-b982"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Refractor Field",
+        "id": "ba09-01c8-3790-f8e3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "5+"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "ceil", "value": "5"}
+        ]
+      },
+      {
+        "name": "Iron Halo",
+        "id": "ddf7-9f19-8dc4-66d2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "4+"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "ceil", "value": "4+"}
+        ]
+      },
+      {
+        "name": "Searchlight",
+        "id": "b0b4-9675-ad54-f08f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Searchlight",
+            "id": "2c08-b28d-24f3-4b33",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Smoke Launchers",
+        "id": "bf1d-3b30-7d65-7753",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Smoke Launchers",
+            "id": "4cbd-32f2-cc67-e03b",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Suspensor Web",
+        "id": "2976-1d62-e040-009e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Suspensor Web",
+            "id": "f38a-6fc2-d3be-2482",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This **heavy weapon** can be treated as having **Assault** instead if it shoots at a target withing **half** its range",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vox Disruptor Array",
+        "id": "1c92-018e-17c1-fbf0",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Vox Disruptor Array",
+            "id": "f34f-00c1-eff8-5d85",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Shamshir Jetbike",
+        "id": "9b11-bef3-9d80-fafe",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 5,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Scatterbolt Launcher",
+            "id": "46e5-397d-2d14-7a2c",
+            "hidden": false,
+            "import": true,
+            "targetId": "eec4-e6f9-2566-fd97",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "e6d9-b25c-ef54-4cc1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "c391-3683-64da-66b4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Antigrav", "id": "c8ba-3f8f-c4c5-b64c", "hidden": false, "targetId": "cf1e-a655-4ab5-2180", "type": "profile"},
+          {"name": "CAVALRY", "id": "874d-e839-b52b-4b4a", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
+          {"name": "Deep Strike", "id": "5f94-4257-c8ed-ae29", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"},
+          {
+            "name": "Firing Protocols (X)",
+            "id": "4635-852d-307e-84b5",
+            "hidden": false,
+            "targetId": "74db-e553-3126-ca28",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "b4cf-4759-8c08-356d",
+            "hidden": false,
+            "targetId": "388c-4667-1c47-8630",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Shrouded (X)",
+            "id": "50b4-dac3-cf7e-de93",
+            "hidden": false,
+            "targetId": "2fbf-44bb-b35a-25eb",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          }
+        ],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "0c82-6d38-09e5-a76d"},
+          {"field": "category", "type": "add", "value": "2d6d-96e2-910e-4acd"},
+          {"field": "category", "type": "remove", "value": "d9d0-8f5d-0a3e-d5b1"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "2d3a-2599-ccc5-c4f4", "scope": "model-self", "type": "set", "value": "13\""},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "1630-7260-a597-34c5", "scope": "model-self", "type": "set", "value": "2+"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4a19-21d4-315e-78b3",
+                "childName": "White Scars",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Scimitar Jetbike",
+            "id": "7afe-89c4-ec55-e4bc",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this model makes a **Run** it gains **Shrouded (5+)** until the start of your next turn.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cyber Hawk",
+        "id": "eeba-388e-7b33-921b",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 5,
+        "type": "upgrade",
+        "constraints": [{"id": "5463-5543-ed38-7556", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4a19-21d4-315e-78b3",
+                "childName": "White Scars",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Cyber Hawk",
+            "id": "fbef-1a6e-d7dd-4014",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Æther-rune Armour",
+        "id": "34ed-76ce-6aba-f698",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Adamantium Will (X)",
+            "id": "c17e-6191-1ac5-83cc",
+            "hidden": false,
+            "targetId": "1a68-225e-1622-714b",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "1630-7260-a597-34c5", "scope": "model-self", "type": "set", "value": "2+"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "df62-8307-9e6b-9242", "scope": "model-self", "type": "increment", "value": 1},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "fb1d-a97f-dc83-23a7",
+                "childName": "Space Wolfs",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jarl",
+        "id": "5db8-6440-e2fc-87d4",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "constraints": [{"id": "f04a-df0a-95a3-409b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "infoLinks": [
+          {
+            "name": "Counter-Attack (X)",
+            "id": "d047-4ed3-fd54-3062",
+            "hidden": false,
+            "targetId": "66ea-8cf7-fe91-acb0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive", "field": "name", "scope": "model-self", "type": "set", "value": "Jarl"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "name", "scope": "model-self", "type": "set", "value": "Jarl"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "fb1d-a97f-dc83-23a7",
+                "childName": "Space Wolfs",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Skirmish",
+            "id": "dcf2-053c-967e-8dbb",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "9fbe-89d0-fa47-13b9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Vigil Storm Shield",
+        "id": "5b72-34ca-f893-5dbc",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "3+"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "cb62-1fbc-53eb-b95a",
+                "childName": "Imperial Fists",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "floor", "value": "3"}
+        ],
+        "profiles": [
+          {
+            "name": "Vigil Storm Shield",
+            "id": "6f03-2525-9175-c002",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "This models **Invulnerable save** can not be modified by anything", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Teleport Strike",
+        "id": "e8d8-3c3b-a6ce-b577",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Deep Strike", "id": "fc9c-f3c2-e711-b24f", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "cb62-1fbc-53eb-b95a",
+                "childName": "Imperial Fists",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Iron Farther",
+        "id": "0dc9-a9e8-4d0d-e694",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 10,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Machinator Array",
+            "id": "d6e8-ffbc-e2aa-ec9e",
+            "hidden": false,
+            "import": true,
+            "targetId": "f69b-719e-23e6-f1b2",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "26de-bd71-fadb-6bde", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "691e-4a80-ee51-a391", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Cyber-Familiar",
+            "id": "c1bf-2c99-57b9-c2c5",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ad9-ed6f-a363-dd2d",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "aa23-d672-1e9f-cf21", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1e6d-ba79-412f-e15c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Battlesmith (X)",
+            "id": "e019-bd8c-731f-ec22",
+            "hidden": false,
+            "targetId": "6683-8d1b-e5a9-8dee",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3+"}]
+          },
+          {
+            "name": "Feel No Pain (X)",
+            "id": "a193-c32e-d396-8fee",
+            "hidden": false,
+            "targetId": "2bb9-8ed7-9f85-13cd",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "name", "scope": "model-self", "type": "set", "value": "Iron Farther"},
+          {"affects": "self.entries.recursive", "field": "name", "scope": "model-self", "type": "set", "value": "Iron Farther"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "80ab-77d5-0bd1-e053",
+                "childName": "Iron Hands",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blessed Auto-Simulacra",
+        "id": "7523-b1ac-a551-4273",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "It will not Die (X)",
+            "id": "9190-89a3-3981-b39f",
+            "hidden": false,
+            "targetId": "ccba-28ce-2615-70c0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          }
+        ]
+      },
+      {
+        "name": "Gorgon Armour",
+        "id": "b1dc-073a-7b41-7b15",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 10,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Feel No Pain (X)",
+            "id": "103c-bc61-53d8-103d",
+            "hidden": false,
+            "targetId": "2bb9-8ed7-9f85-13cd",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive", "arg": "Cataphractii", "field": "name", "scope": "model-self", "type": "replace", "value": "Gorgon"},
+          {"affects": "self.entries.recursive", "arg": "Cataphractii", "field": "name", "scope": "unit-self", "type": "replace", "value": "Gorgon"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "arg": "Cataphractii", "field": "name", "scope": "parent", "type": "replace", "value": "Gorgon"},
+          {
+            "affects": "self.entries.recursive.profiles.Infantry",
+            "arg": "Cataphractii",
+            "field": "c306-61ec-2149-e58f",
+            "scope": "parent",
+            "type": "increment",
+            "value": 1
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "80ab-77d5-0bd1-e053",
+                "childName": "Iron Hands",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Gorgon Armour",
+            "id": "5f6b-043a-60c5-9317",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "At the end of any phase at which this model has passed an **armour save** roll a D6 and on a 4+every **enemy unit** is hit by **Blind** special rule and must take the test. Unit that all have **Gorgon Armour** are immune to this.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aramatus Necrotechnika",
+        "id": "048b-72ab-c2f5-ae85",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 10,
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "80ab-77d5-0bd1-e053",
+                "childName": "Iron Hands",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Aramatus Necrotechnika",
+            "id": "05a4-bedd-1637-d347",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Every time a model is removed as a **casuality** withing 6\" of this model roll a D6 and on a 6+ this model restores 1 **Hull Point** however all models withing this range have -1 to **leadership value** unless they have **Stubborn**",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Argyrum Pattern Boarding Sheild",
+        "id": "16d9-706a-79a8-71de",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 13,
+        "type": "upgrade",
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "5+"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "ad83-2acc-176c-eded",
+                "childName": "Ultramarines",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "floor", "value": "5"}
+        ],
+        "profiles": [
+          {
+            "name": "Argyrum Pattern Boarding Sheild",
+            "id": "5065-7c4c-78bf-17a8",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "While in melee this model has a 4+ **Invulnerable Save**", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Mantles of Ultramar",
+        "id": "6834-0a37-0b23-7a94",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 13,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Battle-Hardened (X)",
+            "id": "0c96-7560-dc34-664f",
+            "hidden": false,
+            "targetId": "0c98-e5cb-909c-8ec7",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "ad83-2acc-176c-eded",
+                "childName": "Ultramarines",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "1630-7260-a597-34c5", "scope": "model-self", "type": "set", "value": "2+"}
+        ],
+        "profiles": [
+          {
+            "name": "Mantle of Ultramares",
+            "id": "a3df-b750-53ee-1b57",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "This model is not effected by **Blind**", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Dragon Scale Shield",
+        "id": "217e-f4ad-04e3-543e",
+        "comment": "Invulnerable Save",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 18,
+        "type": "upgrade",
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "decrement", "value": 1},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "376b-56f0-9fa3-a096",
+                "childName": "Salamanders",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dragon Scale Shield",
+        "id": "43c3-b0c4-c9fd-10ac",
+        "comment": "No Invulnerable Save",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 18,
+        "type": "upgrade",
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "5+"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "376b-56f0-9fa3-a096",
+                "childName": "Salamanders",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mantle of the Elder Drake",
+        "id": "30ef-b433-1150-4251",
+        "comment": "No Invulnerable Save",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 18,
+        "type": "upgrade",
+        "constraints": [{"id": "8157-1471-809d-3918", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "infoLinks": [
+          {
+            "name": "Battle-Hardened (X)",
+            "id": "fb51-1116-87ff-4b70",
+            "hidden": false,
+            "targetId": "0c98-e5cb-909c-8ec7",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "376b-56f0-9fa3-a096",
+                "childName": "Salamanders",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Infravisor",
+        "id": "5f72-4362-8d4a-c0e9",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 19,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Night Vision", "id": "8d8b-f35b-9545-0913", "hidden": false, "targetId": "5244-551e-f4ec-a201", "type": "rule"}],
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Infantry", "field": "4ba7-47e3-759a-1a7d", "scope": "model-self", "type": "increment", "value": 1}],
+        "profiles": [
+          {
+            "name": "Infravisor",
+            "id": "5444-df09-e9d4-f754",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "This model and its unit have **Initiative** 1 for **Blind** tests", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Cameleoline",
+        "id": "4b8f-1dd3-d1f8-7e7d",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 19,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Cameleoline",
+            "id": "2224-4fc7-a9c7-8dc3",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "This model gains **Shrouded (6+)** or if it already has one improve it by 1.", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      },
+      {
+        "name": "Corvid Pattern Jump Pack",
+        "id": "0bce-1e4a-9a2b-5a90",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 19,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "98c3-5f2f-80ec-239a",
+            "hidden": false,
+            "targetId": "388c-4667-1c47-8630",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Bulky (X)",
+            "id": "9a8d-94f9-9156-2760",
+            "hidden": false,
+            "targetId": "3f97-f24b-9021-5052",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          },
+          {"name": "Deep Strike", "id": "cf8c-4e20-b291-7eef", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"}
+        ],
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Infantry", "field": "2d3a-2599-ccc5-c4f4", "scope": "model-self", "type": "set", "value": "14\""}],
+        "profiles": [
+          {
+            "name": "Corvid Pattern Jump Pack",
+            "id": "c970-de40-096d-76ea",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [{"name": "Description", "$text": "This model gains a 4+ **Invulnerable Saves** from **Dangerous Terrain** wounds.", "typeId": "0275-2ad4-2dfc-1d1c"}]
+          }
+        ]
+      }
+    ]
   }
 }

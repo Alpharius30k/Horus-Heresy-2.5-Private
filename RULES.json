@@ -1,0 +1,1132 @@
+{
+  "catalogue": {
+    "name": "RULES",
+    "id": "cf8a-2e8e-655c-1c5b",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-f64d-4d73-3ef5-aaea",
+    "gameSystemRevision": 1,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "categoryEntries": [
+      {"name": "Configuration", "id": "f033-5b59-21e8-c7df", "hidden": false},
+      {"name": "HQ", "id": "207e-9ef2-2a16-fb4a", "hidden": false},
+      {"name": "Troops", "id": "a283-6f38-6a9e-45ad", "hidden": false},
+      {"name": "Elites", "id": "7cda-514c-0404-1a58", "hidden": false},
+      {"name": "Fast Attacker", "id": "d30b-7d60-79cd-5729", "hidden": false},
+      {"name": "Heavy Support", "id": "649f-c7c4-9317-2f16", "hidden": false},
+      {"name": "Fortification", "id": "b0c0-cc09-6dc2-6ba1", "hidden": false},
+      {"name": "Primarch", "id": "ad5c-579b-43e0-3ec3", "hidden": false},
+      {"name": "Compulsory HQ", "id": "1f73-7879-6d5b-da7a", "hidden": false},
+      {"name": "Compulsory Troop", "id": "05fd-a5d9-42d1-0996", "hidden": false},
+      {"name": "Lord of War", "id": "f0e2-df17-01a3-85c8", "hidden": false},
+      {"name": "World Eaters", "id": "3d5a-925e-70f1-34df", "hidden": false},
+      {"name": "Emperor's Children", "id": "4e18-adcb-b563-eef8", "hidden": false},
+      {"name": "Iron Warriors", "id": "201d-65a0-1e8a-2aeb", "hidden": false},
+      {"name": "White Scars", "id": "4a19-21d4-315e-78b3", "hidden": false},
+      {"name": "Imperial Fists", "id": "cb62-1fbc-53eb-b95a", "hidden": false},
+      {"name": "Space Wolfs", "id": "fb1d-a97f-dc83-23a7", "hidden": false},
+      {"name": "Blood Angels", "id": "4f8f-6082-e19d-d721", "hidden": false},
+      {"name": "Iron Hands", "id": "80ab-77d5-0bd1-e053", "hidden": false},
+      {"name": "Ultramarines", "id": "ad83-2acc-176c-eded", "hidden": false},
+      {"name": "Salamanders", "id": "376b-56f0-9fa3-a096", "hidden": false},
+      {"name": "Raven Gaurd", "id": "847b-c290-18ec-00be", "hidden": false},
+      {"name": "Night Lords", "id": "460c-dc9e-adab-b126", "hidden": false},
+      {"name": "Death Guard", "id": "e6f4-13c7-05a5-cef5", "hidden": false},
+      {"name": "Thousand Sons", "id": "c4f9-8a0f-89ea-cd84", "hidden": false},
+      {"name": "Sons of Horus", "id": "411f-0f6f-0026-47c3", "hidden": false},
+      {"name": "Word Bearers", "id": "c7d6-6fce-5ce0-8868", "hidden": false},
+      {"name": "Alpha Legion", "id": "3ec3-df40-2c24-7e24", "hidden": false},
+      {"name": "Dark Angels", "id": "3113-a9c2-477a-d0cd", "hidden": false},
+      {"name": "Independent Character", "id": "0183-b4e9-fa88-567b", "hidden": false},
+      {"name": "Legion Astartes", "id": "46a5-556d-e10e-8a9e", "hidden": false},
+      {"name": "Retinue", "id": "5532-8d28-691e-b6ae", "hidden": false}
+    ],
+    "forceEntries": [
+      {
+        "name": "Primary Detachment",
+        "id": "caf8-2b78-dea7-dd52",
+        "hidden": false,
+        "sortIndex": 1,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "990c-2784-7ce2-6367", "hidden": false, "targetId": "f033-5b59-21e8-c7df"},
+          {
+            "name": "HQ",
+            "id": "5e1a-57d7-c193-0a73",
+            "hidden": false,
+            "targetId": "207e-9ef2-2a16-fb4a",
+            "constraints": [
+              {"id": "5c74-62d7-9cb5-788f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+              {
+                "id": "6f82-c3cc-5c29-812c",
+                "childId": "1f73-7879-6d5b-da7a",
+                "childName": "Compulsory HQ",
+                "field": "selections",
+                "scope": "self",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Troops",
+            "id": "827b-707d-3ccc-c30a",
+            "hidden": false,
+            "targetId": "a283-6f38-6a9e-45ad",
+            "constraints": [
+              {"id": "f841-7f2f-1fcd-4ca5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6},
+              {
+                "id": "8f61-4004-32e6-1a3f",
+                "childId": "05fd-a5d9-42d1-0996",
+                "childName": "Compulsory Troop",
+                "field": "selections",
+                "scope": "self",
+                "shared": true,
+                "type": "min",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "name": "Elites",
+            "id": "07ba-8984-026b-942c",
+            "hidden": false,
+            "targetId": "7cda-514c-0404-1a58",
+            "constraints": [{"id": "e2a1-d4e4-ff88-ddd2", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 4}]
+          },
+          {
+            "name": "Fast Attacker",
+            "id": "58ef-80da-c7e6-6cdf",
+            "hidden": false,
+            "targetId": "d30b-7d60-79cd-5729",
+            "constraints": [{"id": "ea03-62e6-ad00-a6d7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}]
+          },
+          {
+            "name": "Heavy Support",
+            "id": "6571-72d8-b65b-889b",
+            "hidden": false,
+            "targetId": "649f-c7c4-9317-2f16",
+            "constraints": [{"id": "64ae-3739-c3f7-3691", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}]
+          },
+          {
+            "name": "Fortification",
+            "id": "5fc0-57bf-0d87-4716",
+            "hidden": false,
+            "targetId": "b0c0-cc09-6dc2-6ba1",
+            "constraints": [{"id": "52d4-8836-830c-732a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Primarch",
+            "id": "80e4-d567-fc6d-282e",
+            "hidden": false,
+            "targetId": "ad5c-579b-43e0-3ec3",
+            "constraints": [{"id": "46ce-da57-4d8d-32f5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Allied Detachment",
+        "id": "361a-81f5-e941-9f03",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "588f-0de4-2fba-842f", "hidden": false, "targetId": "f033-5b59-21e8-c7df"},
+          {
+            "name": "HQ",
+            "id": "aa54-c6c7-0ebf-d57b",
+            "hidden": false,
+            "targetId": "207e-9ef2-2a16-fb4a",
+            "constraints": [
+              {"id": "e0e2-b50f-07de-b4d4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1},
+              {
+                "id": "bb96-d014-31cf-4c7d",
+                "childId": "1f73-7879-6d5b-da7a",
+                "childName": "Compulsory HQ",
+                "field": "selections",
+                "scope": "self",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Troops",
+            "id": "480f-d66d-5788-bc74",
+            "hidden": false,
+            "targetId": "a283-6f38-6a9e-45ad",
+            "constraints": [
+              {"id": "8132-3a73-cf65-1028", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 4},
+              {
+                "id": "c46b-d0cf-40f6-bc94",
+                "childId": "05fd-a5d9-42d1-0996",
+                "childName": "Compulsory Troop",
+                "field": "selections",
+                "scope": "self",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Elites",
+            "id": "298c-bdce-0908-ff25",
+            "hidden": false,
+            "targetId": "7cda-514c-0404-1a58",
+            "constraints": [{"id": "1f23-8c11-ff0a-ae6b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2}]
+          },
+          {
+            "name": "Fast Attacker",
+            "id": "7750-6c76-1d14-f7f1",
+            "hidden": false,
+            "targetId": "d30b-7d60-79cd-5729",
+            "constraints": [{"id": "2929-e283-f4fd-c7eb", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Heavy Support",
+            "id": "13be-f3ca-1bbf-dc84",
+            "hidden": false,
+            "targetId": "649f-c7c4-9317-2f16",
+            "constraints": [{"id": "ee89-4fb4-cd39-6301", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Lord of War",
+        "id": "83d5-5ba1-6ba3-5112",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "187b-8ceb-de13-d0e4", "hidden": false, "targetId": "f033-5b59-21e8-c7df"},
+          {
+            "name": "Lord of War",
+            "id": "c544-cea6-8cc0-3820",
+            "hidden": false,
+            "targetId": "f0e2-df17-01a3-85c8",
+            "constraints": [{"id": "8fff-2bc9-c9dd-1e5c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1}]
+          }
+        ]
+      }
+    ],
+    "sharedProfiles": [
+      {
+        "name": "Antigrav",
+        "id": "cf1e-a655-4ab5-2180",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- A **model/unit** with only this **Sub-Type** can ignore the effects of all **terrain** it passes over during ***movement**, including **vertical** and **impassable terrain** without penalty or restriction. However cant start or end its **movement** on **Impassable terrain** and must still take **dangerous terrain** test if it started or ended on them.\n- Models with this may never benefit from **Cover Save** of any kind",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Artillery",
+        "id": "f41a-46e1-cf88-9c90",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- If a **unit** that includes any models with the **Artillery** sub-type has 0 **models** without it, then all models in the **unit** are removed from play as casualties immediately.\n- A **unit** that includes 1 or more **models** with this can not make a **Run**, declare or otherwise make **Charge moves**, or make **Reactions**\n- A **unit** that includes 1 or more **models** with this can not hold or deny objectives\n- A **unit** that includes 1 or more **models** with this can not make **Sweeping Advances** and, if targeted by one, automatically fails any **Sweeping Advance rolls** made without rolling any dice and is destroyed",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "AUTOMATA",
+        "id": "11db-10bb-e3ff-6721",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- This **model/unit** gains **Fearless**\n- All **successful Poisoned** or **Fleshbane** wounds must be **re-rolled**\n- A unit with at least one of these models can not make **Reactions**\n- Unless otherwise stated; this unit can only be joined by an **AUTOMATA** unit type.",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "CAVALRY",
+        "id": "5207-6e3a-9307-a2c1",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- This **model**/**unit** can not be **pinned**\n- This **model**/**unit** is not slowed down by **Difficult Terrain**, even when **charging**. However it is treated as **Dangerous Terrain** instead.\n- When **falling back** this **model**/**unit** moves 3D6\"\n- Unless otherwise stated; this unit can only be joined by an **CAVALRY** unit type.",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "DAEMON",
+        "id": "1fff-c28c-617c-6966",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- All **Daemon models** have their **Strength** and **Toughness** modified by a value determined by the current Game Turn:\n- - 1 & 2: +1\n- - 3 & 4: +/- 0\n- - 5 & 6: -1\n- All **Daemon models** have **Fear(1)**\n- Any hits inflicted on a **Daemon model** by a **weapon** with the **Force special rule** gain **Instant Death** as well\n- All **Daemon models** are immune to **Fear**, automatically pass **Pinning** and **Regroup** tests and cannot choose to fail a **Moral Check** due to **Our Weapons Are Useless** special rule. When they fail a **Morale check** they do not **fall back** and instead suffer D3 **automatic wounds** with no save of any kind.\n- Unless otherwise stated; this unit can only be joined by an **DAEMON** unit type.",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "DREADNOUGHT",
+        "id": "a2d4-1ccf-89df-35a2",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- All **successful Poisoned** or **Fleshbane** wounds must be **re-rolled**\n- This **model/unit** gains **Fearless**\n- This **model/unit** can fire all **weapons** they are equipped with in each **shooting attack** they make, including as part of a **Reaction**\n- This **model/unit** can fire **Heavy** and **Ordnance weapons** and counts as **Stationary** even if it moved in the preceding **Movement phase**, and may **declare Charges** as normal regardless of any **Shooting Attacks** made in the same turn.\n- Unless otherwise stated; this unit can only be joined by an **DREADNOUGHT** unit type.",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Fast",
+        "id": "e929-cc17-95ad-45f4",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This **vehicle** is always considered moving at **Combat Speed** if it has moved [Pivoting does not count]. You can roll a D6 for this unit; on a 1 it suffers 1 **glancing hit** and is effected by **Crew Stunned** else it moves at twice its **Movement Characteristic** but is now at **Cruising Speed**",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "FLYER",
+        "id": "062f-32e1-3426-4fc1",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Heavy",
+        "id": "eb7c-a596-6fdc-98d5",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- A **unit** that only includes models with this sub-type can **re-roll** failed **Armour Saves** against **Template**/**Blast weapons**\n- A unit that includes any **model** with this can not make a **Run** and when making movement during a **Reaction** based on its Initiative characteristic, reduce the distance by 1",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Hover",
+        "id": "7c62-f2a8-a97a-eadb",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "INFANTRY",
+        "id": "d2b4-6006-b680-c642",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Unless otherwise stated; this unit can only be joined by an **INFANTRY** or **PRIMARCH** unit type.",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Knight",
+        "id": "e964-b5b1-7228-1f30",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Light",
+        "id": "39bf-6685-6f6d-4f26",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- A unit that only contains **models** with this sub-type have +1 to their initiative when making **Run** and moving as part of a **Reaction**. This stacks with other benefits such as **Fleet (X)**\n- A unit that only contains **models** with this sub-type can after making a **Run** shoot but only as **Snap Shots** and can not fire weapons that can not be fired at **Snap Shots**\n- **Models** with this can never claim a **Cover Save** in the same turn that it makes a **Run**",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Line",
+        "id": "d41b-8cfa-7866-59e3",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {"name": "Description", "$text": "A unit with at least 1 **model** with this counts as both **Scoring** and a **Denial unit**", "typeId": "d594-bf42-a948-c620"}
+        ]
+      },
+      {
+        "name": "Lumbering",
+        "id": "c395-ebe8-999c-d62d",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Monstrous",
+        "id": "9e78-3a57-45d5-5a53",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- A **unit** including any models with this can not be **pinned**\n\n- This **model** can fire all **weapons** they are equipped with in each **shooting attack** they make, including as part of a **Reaction**\n- This **model** can fire **Heavy** and **Ordnance weapons** and counts as **Stationary** even if it moved in the preceding **Movement phase**, and may **declare Charges** as normal regardless of any **Shooting Attacks** made in the same turn.\n- Unless otherwise stated; this unit can only be joined by an **Monstrous** unit type.",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "PRIMARCH",
+        "id": "d72e-6a6c-a0ab-7917",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- This model has the following: **Independent Character**, **Eternal Warrior**, **Fearless**, **It Will Not Die (5+)**, **Bulky (4)** and **Relentless** and this counts as a **Character** model\n- These **models** are not affected by special rules that **negatively modify** their **characteristic** (other then wounds) and always resolve **Snap Shots** at their normal **BS**\n- All **Hits** inflicted by this model are allocated by this model's controlling player and form a separate **wound pool**\n- If there are at least 1 of these in your army, 1 must be your **Warlord**",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Skimmers",
+        "id": "0d41-c8be-951d-1311",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- These models have flying bases. These are ignored for all purposes other then **charges** and **ramming** where it can be used instead of the **hull**\n- A **model** with only this **Sub-Type** can ignore the effects of all **terrain** it passes over during ***movement**, including **vertical** and **impassable terrain** without penalty or restriction. However cant start or end its **movement** on **Impassable terrain** and must still take **dangerous terrain** test if it started or ended on them.\n- When **Immobailised** or **Wrecked** remove the base if possible and place this on the table else just leave the base there",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Slow",
+        "id": "117f-95ef-8230-555f",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When rolling on the **VDT** to resolve hits, roll an additional D6 and discard the **highest** result. This **vehicle** is always considered moving at **Cruising Speed** if it has moved [Pivoting does not count]",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Super-heavy",
+        "id": "0f21-ffa5-9566-7290",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Titan",
+        "id": "3c4f-9893-645e-8ae2",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Transport",
+        "id": "d31c-cefd-2f06-6d68",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "These must follow **Embarking and Disembarking rules**", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "VEHICLE",
+        "id": "411b-01fe-b856-1b04",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- **Measuring Distance**\n- - Measure to the hull of the **vehicle** for attacks and charges ignoring dozer blades, gun barrels, banners and other decroative elements\n- - When firing a **vehicles** weapons you measure from the **firing end** of the gun not the **hull** and **line of sight** is determined by the firing arc\n- **Movement**\n- - **Stationary**: If this **vehicle** has not moved it can fire all **weapons** with no modifiers to **accuracy**\n- - **Combat Speed**: If thus **vehicle** has moved at or  less then half its **movement characteristic** it can fire all weapons normally except **Ordnance** or **Destroyer weapons** and instead it can only fire 1 of these weapons then every other weapon is **Snap Shots**\n- - **Cruising Speed**: If this **vehicle** has moved more then half its **movement characteristic** it can only fire 1 **weapon** at normal **BS** then all others are **Snap Shots**. It can not fire **Ordnance** or **Destroyer weapons**\n- - In the **Movement phase** a **vehicle** can preform a **Ramming attack**. This counts as **Cruising Speed**\n- **Shooting**\n- - **Heavy** and **Ordnance** weapons can be fire even if this has moved [Restrictions about speed still apply]\n- - Hull arcs are determined by imagining 2 lines cutting through the corners of your **vehicle**\n- - Centreline is determined by 2 lined following the left and right sides of your **vehicles hull** parralel to each other\n- - Sponsons are determined with a single line through the middle splitting into left and right sponson\n- - **Weapon Mounts**\n- - **Hull (Arc)**: This weapon can only firing in the stated Arc [Side means both left and right Arc]\n- - **Turret**: Can fire in all **Hull arcs**\n- - **Centreline**: Only fire in the **Centreline arc**\n- - **Sponson**: Usally in pairs, they can each target seperate units\n- - **Pintle**: can fire into any **Hull arc** and always count as **defensive weapons**\n- - **Shooting into**\n- - When being shot at the firing arcs also corrospond to the armour values where Left and Right just become Side armour\n- - The direction of the attack will use the armour value of witch side its coming from. \n- - **Template** or **Blast** weapons use the **Side Armour** if they cross over multiple arcs\n- **Charge**\n- - These cannot charge unless it has the **Knight** or **Titan** sub-type\n- - It is treated as being **WS 1** for any combat or **WS 0** if it is **immobilised**\n- - All melee attacks use its **Rear Armour**\n- - When checking for combat victory **Glancing hits** counts as 1 and **Penertration Hits** count as 2\n- - No **pile-in**, **conslidation** or **sweeping advances** can be made be ever side\n- - No unit is counted as being in combat and can move/shoot normally\n- **Morale**\n- These never take **morale** or **Leadership checks** or **tests**",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "➤",
+        "id": "339c-14b9-ad5c-4314",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "1d60-d852-d45b-b982"}]
+      },
+      {
+        "name": "Relentless",
+        "id": "53dc-6451-ce86-81bf",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This model counts as **stationary** when shooting **Heavy** or **Ordnance weapons** and can still charge even if it has shot them or **Rapid Fire weapons**",
+            "typeId": "1d60-d852-d45b-b982"
+          }
+        ]
+      },
+      {
+        "name": "Inexorable",
+        "id": "9606-50f1-4a1a-6c14",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "A unit that only contains models with this can ignore modifiers to **leadership** when making **Morale** or **Pinning tests** excpet from: **Fear (X)**, **Corrupted** and **Anathema**. **Fearless** is used instead of this if both are present in a unit.",
+            "typeId": "1d60-d852-d45b-b982"
+          }
+        ]
+      },
+      {
+        "name": "Character",
+        "id": "44b1-d714-b6eb-e8f8",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Infantry Transport",
+        "id": "71b3-fc66-cc06-73d3",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "This model can not **transport** any models with the **Bulky (X)** rule", "typeId": "1d60-d852-d45b-b982"}]
+      },
+      {
+        "name": "X Access Points",
+        "id": "4ea8-c80d-bf3f-4f3d",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "This model has X number of **Access Points**. ", "typeId": "1d60-d852-d45b-b982"}]
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "Adamantium Will (X)",
+        "id": "1a68-225e-1622-714b",
+        "description": "This counts as an **Invulnerable Save** against wounds inflicted by a **weapon** with **Force** or **Psychic Focus** special rule and wounds inflicted by **Perils of the Warp**. ",
+        "hidden": false,
+        "alias": ["Adamantium Will (1+)", "Adamantium Will (2+)", "Adamantium Will (3+)", "Adamantium Will (4+)", "Adamantium Will (5+)", "Adamantium Will (6+)"]
+      },
+      {"name": "Apocalyptic Barrage", "id": "e9d7-66c4-89b4-b28b", "hidden": false},
+      {
+        "name": "Armourbane (X)",
+        "id": "2a17-21ef-d805-2fdd",
+        "description": "This rolls an additional D6 on **armour penetration tests** when targeting a **vehicle**. For attacks against **AUTOMATA** or **DREADNOUGHT** the deal an additional point of damage instead.\n- **Melta**: This attack only benefits from **Armourbane** when withing **half range** or when withing half the **Blast markers** range if its a **Blast** Weapon\n- **Ranged**: Only gets the benefits of this with **Ranged Attacks**\n- **Melee**: Only gets the benefits of this with **Melee Attacks**",
+        "hidden": false,
+        "alias": ["Armourbane (Melta)", "Armourbane (Ranged)", "Armourbane (Melee)"]
+      },
+      {
+        "name": "Assault Vehicle",
+        "id": "6766-134d-3b9e-dd4f",
+        "description": "When disembarking from this **vehicle** a unit can still **charge** in the same turn unless this **vehicle** has arrived from **reserves**",
+        "hidden": false
+      },
+      {
+        "name": "Barrage",
+        "id": "4657-e8fa-2b87-899b",
+        "description": "This weapon can fire without **line of sight** as long as the target is in range however when rolling **scatter dice** you do not subtract this models **BS**. When hitting a **vehicle** it is always resolved against the **side armour value**",
+        "hidden": false,
+        "alias": ["x"]
+      },
+      {
+        "name": "Battle-Hardened (X)",
+        "id": "0c98-e5cb-909c-8ec7",
+        "description": "Increase this models **toughness** by X to see if a **weapon** has a **strength** value **double the toughness** of this model for **Instant Death**. This does not effect the **wound roll**",
+        "hidden": false,
+        "alias": ["Battle-Hardened (1)", "Battle-Hardened (2)", "Battle-Hardened (3)"]
+      },
+      {
+        "name": "Battlesmith (X)",
+        "id": "6683-8d1b-e5a9-8dee",
+        "description": "If a model with this special rule is in **base contact** or is **embarked** in a **VEHICLE**, **DREADNOUGHT** or **AUTOMATA** during the **Shooting Phase**, they can preform a repair instead of shooting.\nRoll a D6 and if the result is equal to or exccedes the value in the bracket you can do one of these things:\n- Restore 1 lost Hull point/ Wound\n- Restore 1 **Destroyed weapon** [This still can not be fired this turn]\n- Fix an **Immobilised** result\nThis can not be done if this model is **pinned** or **Falling Back**",
+        "hidden": false,
+        "alias": ["Battlesmith (1+)", "Battlesmith (2+)", "Battlesmith (3+)", "Battlesmith (4+)", "Battlesmith (5+)", "Battlesmith (6+)"]
+      },
+      {
+        "name": "Blast (X\")",
+        "id": "0d25-1829-dfdc-2b11",
+        "hidden": false,
+        "alias": ["Blast (3\")", "Large Blast (5\")", "Massive Blast (7\")", "Apocalyptic Blast (10\")"]
+      },
+      {
+        "name": "Blind",
+        "id": "55ee-4f03-e755-89be",
+        "description": "When hit by 1 or more **weapons** with this a unit must take a **Initiative test** at the end of the phase. If it fails it has a **BS** and **WS** of 1 till the end of the next turn. If this was self inflicted it automatically passes the test.",
+        "hidden": false
+      },
+      {
+        "name": "Brutal (X)",
+        "id": "fa64-7c6c-b4a5-b978",
+        "description": "When a model is allocated a Wound inflicted by a weapon with this special rule, it must roll a number of saving throws equal to the value in the bracket instead of the usual 1. If any number of these saves are failed, the model suffers a single Wound.",
+        "hidden": false,
+        "alias": ["Brutal (2)", "Brutal (3)", "Brutal (4)", "Brutal (5)"]
+      },
+      {
+        "name": "Bulky (X)",
+        "id": "3f97-f24b-9021-5052",
+        "description": "This is the value a unit takes up in **Transport Capacity** and is the value of the unit for the purposes of **outnumbering**. For example a unit of 5 **Bulky (2)** models outnumbers 5 regular models as they count as 10 models.",
+        "hidden": false,
+        "alias": ["Bulky (2)", "Bulky (3)", "Bulky (4)", "Bulky (5)"]
+      },
+      {
+        "name": "Chosen Warrior",
+        "id": "2af1-46bc-0637-ef7a",
+        "description": "These models can issue and accept **Challenges** as if it had the **Character sub-type**.",
+        "hidden": false
+      },
+      {
+        "name": "Concussive (X)",
+        "id": "e37f-c070-0781-1e38",
+        "description": "A unit that suffers 1 or more wounds [even if saved] must take a **leadership test** at the end of the phase. If it failed then thier **WS** is reduced by the value in the bracket. If they are hit by several diffrent weapons with this uses the highest value.",
+        "hidden": false,
+        "alias": ["Concussive (1)", "Concussive (2)", "Concussive (3)", "Concussive (4)", "Concussive (5)"]
+      },
+      {
+        "name": "Counter-Attack (X)",
+        "id": "66ea-8cf7-fe91-acb0",
+        "description": "Every model in a unit that has been **charged** this turn gains a number of attacks in the bracket unless it is already in combat or has preformed **Hold the Line**.",
+        "hidden": false,
+        "alias": ["Counter-Attack (1)", "Counter-Attack (2)", "Counter-Attack (3)"]
+      },
+      {"name": "Crawling Fire", "id": "3624-fd1f-aebe-a444", "hidden": false},
+      {"name": "Crusader", "id": "3162-8537-404d-b26a", "hidden": false},
+      {
+        "name": "Cumbersome",
+        "id": "49c9-2ad8-ad63-ba39",
+        "description": "This models **Attack characteristic** and **WS** are set to 1 regardless of any modifiers.",
+        "hidden": false
+      },
+      {
+        "name": "Deadly Cargo",
+        "id": "90b6-1494-674b-eef8",
+        "description": "If a **vehicle** looses a **hull point** but is not **destroyed** you must roll a D6 and on a 6 it suffers an **Explodes** result on the **VDT**",
+        "hidden": false
+      },
+      {
+        "name": "Deflagrate",
+        "id": "87da-7c16-05a7-ce20",
+        "description": "For each **unsaved wound** a unit suffers from an attack with this it suffers an additional **automatic hit**. These hits do not benefit from this or any other special ruled possed by the attacking model.",
+        "hidden": false
+      },
+      {
+        "name": "Duellist's Edge (X)",
+        "id": "308c-dfc4-3096-1cde",
+        "description": "When in a **challenge** the user of this weapon gains a bonus to their **initiative** equal to the value in the brackets",
+        "hidden": false,
+        "alias": ["Duellist's Edge (1)", "Duellist's Edge (2)", "Duellist's Edge (3)"]
+      },
+      {
+        "name": "Eternal Warrior",
+        "id": "5819-b144-1181-f51a",
+        "description": "If a model with this suffers a unsaved wound from an attack with **Instant Death** it only looses 1 wound instead.",
+        "hidden": false
+      },
+      {
+        "name": "Exoshock (X)",
+        "id": "0bb0-6d78-86f8-b2cd",
+        "description": "For each **successful Penetrating Hit** roll a D6. If you get the value in bracket this weapon scores and second **Penetrating Hit** on the same target where no **cover save** may be taken.",
+        "hidden": false,
+        "alias": ["Exoshock (1+)", "Exoshock (2+)", "Exoshock (3+)", "Exoshock (4+)", "Exoshock (5+)", "Exoshock (6+)"]
+      },
+      {
+        "name": "Fear (X)",
+        "id": "7337-a55c-c56d-7eba",
+        "description": "All **enemy models** withing 12\" of a model with this reduce their leadership by the value in the bracket. This does not stack and only applies the highest possible value. If a unit is locked in combat it can only be effected by this if a unit it is fighting has it.",
+        "hidden": false
+      },
+      {
+        "name": "Fearless",
+        "id": "6e23-6152-607a-aab1",
+        "description": "Units with 1 or more **models** with this automatically pass **Pinning tests**, **Regroup tests** and **Moral Checks**. In addition, models with this ignore **Fear** however can not use any form of **Reaction** that grants any form of save  and cannot choose to fail a **Moral Check** due to **Our Weapons Are Useless** special rule.  If a unit gains this rule while **pinned** it is immediately **unpinned**.",
+        "hidden": false
+      },
+      {
+        "name": "Feel No Pain (X)",
+        "id": "2bb9-8ed7-9f85-13cd",
+        "description": "If a model with this suffers one or more **unsaved wounds** it can roll a D6 for each wound and if it rolled a the value in the bracket it is ignored. This counts as a *8Damage Mitigation roll** and can not be taken due to unsaved wounds from **instant death**.",
+        "hidden": false,
+        "alias": ["Feel No Pain (1+)", "Feel No Pain (2+)", "Feel No Pain (3+)", "Feel No Pain (4+)", "Feel No Pain (5+)", "Feel No Pain (6+)"]
+      },
+      {
+        "name": "Firing Protocols (X)",
+        "id": "74db-e553-3126-ca28",
+        "description": "A model with this can fire a number of weapons equal to the value in the bracket. It can not fire the same weapon more the once though.",
+        "hidden": false,
+        "alias": ["Firing Protocols (2)", "Firing Protocols (3)"]
+      },
+      {
+        "name": "Fleet (X)",
+        "id": "799d-1ba9-200b-4134",
+        "description": "A **unit** entierly composed of models with some form of this rule gains +X where x is the value in the bracket to their **Run**, **Charge rolls** and any moves from **Reactions**. If it has diffrent values in the unit use the lowest one.",
+        "hidden": false,
+        "alias": ["Fleet (1)", "Fleet (2)", "Fleet (3)", "Fleet (4)", "Fleet (5)"]
+      },
+      {
+        "name": "Fleshbane",
+        "id": "ec27-e638-859d-d024",
+        "description": "This **weapon** always wounds on 2+. This does not apply to **Vehicles** or **Buildings**",
+        "hidden": false
+      },
+      {
+        "name": "Force",
+        "id": "da37-9f8e-2cb1-bdba",
+        "description": "Ant **Psyker** with a weapon or ability with this can make a **psychic check** and if succsesful it doubles the **strength** value of the attack. If it failes it suffers **Perils in the Warp** but if it leaves it can still attack normally.",
+        "hidden": false
+      },
+      {
+        "name": "Furious Charge (X)",
+        "id": "f05c-483c-2485-3596",
+        "description": "When a model with this has made a charge it gains +X where X is the value in the bracket **strength** to all its melee weapons. If the charge was disorderly this has no effect.",
+        "hidden": false,
+        "alias": ["Furious Charge (1)", "Furious Charge (2)", "Furious Charge (3)", "Furious Charge (4)"]
+      },
+      {
+        "name": "Gets Hot",
+        "id": "317c-8480-e813-84ba",
+        "description": "When firing a weapon with this each unmodified hit roll after any **re-rolls** of 1 counts as a **Gets Hot** wound. If a weapon does not roll to hit before shooting it rolls a D6 and on a 1 it does not fire that weapon and isntead suffers 1 **Gets Hot wound**. If this weapon can re-roll hit rolls it can re-roll this D6.\n\n\nFor each **Gets Hot wound** it suffers 1 **automatic wound** at the AP of the weapon.\n**Vehicles** instead roll a D6 for each **Gets Hot wound** and for each 1,2 they suffer 1 **glancing hit**",
+        "hidden": false
+      },
+      {
+        "name": "Graviton Pulse",
+        "id": "3171-64d5-e99c-eddb",
+        "description": "Instead of rolling to **wound** normally with this weapon, any non-**VEHICLE**,**DREADNOUGHT** or **AUTOMAT** that suffers a hit from this weapon must insteard roll a D6 and  if it is at or above their **strength** value they suffer 1 wound. If this is a **Blast** weapon the area that the **Blast marker** covered is now **difficult** and **dangerous terrain** until the start of the next turn.",
+        "hidden": false
+      },
+      {
+        "name": "Guided Fire",
+        "id": "8939-271c-c413-c373",
+        "description": "This weapon can attack targets withing range but that are not withing **line of sight** of the attacker",
+        "hidden": false
+      },
+      {
+        "name": "Hammer of Wrath (X)",
+        "id": "388c-4667-1c47-8630",
+        "description": "Directly after this **model** makes a **charge**. The target of that **charge** suffers a number of **automatic hits** equal to the value in the brackets at **strength** of the model using this and AP -.",
+        "hidden": false,
+        "alias": ["Hammer of Wrath (1)", "Hammer of Wrath (2)", "Hammer of Wrath (3)", "Hammer of Wrath (4)", "Hammer of Wrath (5)"]
+      },
+      {
+        "name": "Hatred (X)",
+        "id": "615f-ca3e-6949-e58d",
+        "description": "You can **re-roll** all to **hit rolls** against X in the same **Assault phase** this unit charged in.",
+        "hidden": false,
+        "alias": ["Hatred (Everything)"]
+      },
+      {
+        "name": "Haywire",
+        "id": "311c-8044-c0ad-5a53",
+        "description": "Instead of rolling **to wound** and doing an **Armour penetration test** when this weapon **wounds** a **VEHICLE**,**DREADNOUGHT** or **AUTOMAT** roll 1D6:\n- 1: No effect\n- 2 to 5: The target suffers 1 wound/hull point [Glancing Hit] and only **Damage Mitigation rolls** or **Invulnerable Saves** may be taken against it\n- 6: The target suffers 1 wound/hull point [Penetrating Hit] and no **Damage Mitigation rolls** or **Saves** may be taken against it",
+        "hidden": false
+      },
+      {
+        "name": "Hit and Run",
+        "id": "00b5-fb92-82f3-35fa",
+        "description": "If a unit has atleast one mode with this it can take a **Iniaitive test** at the end of **Assault Phase**. If it passes the unit can leave combat and move 2D6\" plus its **movement characteristic**.",
+        "hidden": false
+      },
+      {"name": "Independent Charecter", "id": "215a-0337-f5d2-e306", "hidden": false},
+      {"name": "Multiple Barrage", "id": "0cb3-f1b3-526a-77ba", "hidden": false},
+      {
+        "name": "Infiltrate",
+        "id": "9c6f-9d10-5243-2f9c",
+        "description": "As long as every model in this unit has this rule it can be set up anywhere on the battlefeild thats further then 9\" from all enemy units that do not have **line of sight** of this unit or more then 12\" if they do. You can only deploy like this after every other unit is deployed by your opponent and yourself. These can still make **Scout** move aswell.\n\n\n- While embarked in a transport that transport gets this rule\n- This unit can not charge in the same turn it is deployed like this",
+        "hidden": false
+      },
+      {
+        "name": "Ignores Cover",
+        "id": "8dfd-ae27-39ff-c289",
+        "description": "**Cover Saves** and **Shroud rolls** can not be made against weapon with this.",
+        "hidden": false
+      },
+      {
+        "name": "Instant Death",
+        "id": "aa5f-6f38-3eb6-a730",
+        "description": "If a model suffers an **unsaved wound** from a weapon with this its wounds are reduced to 0",
+        "hidden": false
+      },
+      {
+        "name": "It will not Die (X)",
+        "id": "ccba-28ce-2615-70c0",
+        "description": "At the end of your turn roll a D6 for each model with this rule that has less then its starting wound amount one at a time. For each value you roll int the bracket that  model regains 1 wound.",
+        "hidden": false,
+        "alias": ["It will not Die (1+)", "It will not Die (2+)", "It will not Die (3+)", "It will not Die (4+)", "It will not Die (5+)", "It will not Die (6+)"]
+      },
+      {"name": "Lance", "id": "bd3c-6e3a-3cd2-93f7", "description": "This weapon takes the **Vehicle armour value** that is more then 12 as 12", "hidden": false},
+      {
+        "name": "Lingering Death",
+        "id": "4f29-307e-a427-a5c3",
+        "description": "After the **Blast weapon** has been resolved the area under the maker becomes **dangerous terrain** for all models with a **Toughness Value**.",
+        "hidden": false
+      },
+      {"name": "Master-Crafted", "id": "e266-6bcf-8e69-c639", "description": "This **weapon** can **re-roll** 1 **failed hit roll** per turn", "hidden": false},
+      {
+        "name": "Monster Hunter",
+        "id": "fbd3-5cec-c9a4-aa8d",
+        "description": "If at least 1 **model** in this **unit** has this then it can **re-roll** all failed **wound rolls** against **DREADNOUGHT**, **AUTOMATA** and **PRIMARCHS** models as well as any unit with the **Monstrous sub-type**",
+        "hidden": false
+      },
+      {
+        "name": "Move Through Cover",
+        "id": "86fa-00ec-9341-cfb0",
+        "description": "A unit with this does not suffer no penalty for **moving** or **charging** through **difficult terrain**",
+        "hidden": false
+      },
+      {
+        "name": "Murderous Strike (X)",
+        "id": "4f96-d163-316b-6a38",
+        "description": "Any wounds rolls caused by a weapon with this that are equal to the value in brackets or more gain **Instant Death** rule. These wounds are to be saved 1st in a seperate **wound pool**",
+        "hidden": false,
+        "alias": ["Murderous Strike (1+)", "Murderous Strike (2+)", "Murderous Strike (3+)", "Murderous Strike (4+)", "Murderous Strike (5+)", "Murderous Strike (6+)"]
+      },
+      {
+        "name": "Night Vision",
+        "id": "5244-551e-f4ec-a201",
+        "description": "A unit containing at least 1 model with this can ignore **Night Fighting** and no **Shroud rolls** can be made against the units attacks.",
+        "hidden": false
+      },
+      {
+        "name": "One Shot",
+        "id": "60d4-8970-964e-5d23",
+        "description": "This weapon can only be used **once per battle** and can not be **destroyed** by the **weapon destroyed** result on the **VDT**",
+        "hidden": false,
+        "alias": ["One Use"]
+      },
+      {"name": "Outflank", "id": "a0d9-9a35-d35d-404e", "hidden": false},
+      {
+        "name": "Pathfinder",
+        "id": "54ed-37a4-d497-da5a",
+        "description": "A unit with at least 1 **model** with this automatically pass **dangerous terrain tests**",
+        "hidden": false
+      },
+      {
+        "name": "Pinning",
+        "id": "1179-ed7c-7486-34ff",
+        "description": "After a **friendly unit** has fired all its weapons. Each **enemy unit** hit by a weapon in that unit that has this must take a **leadership test** [This test can be repeated for every unit but not for each model] and if it fails it is **pinned**. Units in combat, have **Fearless**, **Vehicles** or are already **pinned** automatically pass this.",
+        "hidden": false
+      },
+      {
+        "name": "Pinned",
+        "id": "3287-ad84-5a23-928c",
+        "description": "This unit can not **move**, **Run** or **charge** and all ranged attacks are **Snap Shooting**. This unit can also not make **Reactions**. This effect is removed at the end of the following turn it was applied or if the unit is forced to move for example due to **falling back**.",
+        "hidden": false
+      },
+      {
+        "name": "Poisoned (X)",
+        "id": "707d-8a87-b155-2d64",
+        "description": "This weapon always **wounds** on the value in the bracket unless its **strength** would make it wound on a better result. If the **strength** of this weapon is **higher** then the targets **toughness** then the **weilder** must **re-roll** all failed **wound rolls**",
+        "hidden": false
+      },
+      {
+        "name": "Power of the Machine Spirit",
+        "id": "b7d2-043e-5de6-515e",
+        "description": "This **vehicle** can target a diffrent unit with each of its **weapons** as long as they have **line of sight** and in range of each indvidual weapon.",
+        "hidden": false
+      },
+      {
+        "name": "Precision Shots (X)",
+        "id": "238a-727f-c2b7-ad3a",
+        "description": "**Ranged Hits rolls** of the value in the bracket made by a **ranged weapon** or **model** with this are **Precision Shots**. The controlling player can allocate witch model these shot go into. **Snap Shots**, **Scatter Weapons** or weapons that do not roll to hit can never be **Precision**.",
+        "hidden": false,
+        "alias": ["Precision Shots (1+)", "Precision Shots (2+)", "Precision Shots (3+)", "Precision Shots (4+)", "Precision Shots (5+)", "Precision Shots (6+)"]
+      },
+      {
+        "name": "Precision Strikes (X)",
+        "id": "79e6-4108-6203-04f2",
+        "description": "**Melee Hits rolls** of the value in the bracket made by a **Melee weapon** or **model** with this are **Precision Strikes**. The controlling player can allocate witch model these shot go into. **Snap Shots**, **Scatter Weapons** or weapons that do not roll to hit can never be **Precision**.",
+        "hidden": false,
+        "alias": ["Precision Strikes (1+)", "Precision Strikes (2+)", "Precision Strikes (3+)", "Precision Strikes (4+)", "Precision Strikes (5+)", "Precision Strikes (6+)"]
+      },
+      {
+        "name": "Preferred Enemy (X)",
+        "id": "230c-8724-6865-4eff",
+        "description": "If at least 1 model in this unit has this it can **re-roll** all failed **hit** and **wound rolls** of 1 against the target in brackets",
+        "hidden": false,
+        "alias": ["Preferred Enemy (Everything)"]
+      },
+      {
+        "name": "Assault X",
+        "id": "4bba-2193-f8fd-0bc2",
+        "description": "This model can shoot and charge in the same turn and can charge a different target. The number of shots a weapon has is determined by X",
+        "hidden": false,
+        "alias": ["Assault", "Assault 1", "Assault 2", "Assault 3", "Assault 4", "Assault 5"]
+      },
+      {
+        "name": "Heavy X",
+        "id": "ac9c-5dee-7746-814c",
+        "description": "If this model moves this weapons shooting attacks become **Snap Shooting**. If fired this model (and thus its unit) can not charge. This weapon has a number of shots indicated by X",
+        "hidden": false,
+        "alias": ["Heavy", "Heavy 1", "Heavy 2", "Heavy 3", "Heavy 4", "Heavy 5"]
+      },
+      {
+        "name": "Ordnance X",
+        "id": "fa04-e13f-4a89-7a43",
+        "description": "**Infantry** model can not move and shoot this weapon in the same turn and can not fire any other weapon this turn even if they have **Firing Protocol (X)**. This weapon can not make **Snap Shots**and if its an **infantry** it can not **charge**. When making **armour penetration test** this weapon rolls an additional dice and discard the lowest. This weapon has a number of shots indicated by X",
+        "hidden": false,
+        "alias": ["Ordnance", "Ordnance 1", "Ordnance 2", "Ordnance 3", "Ordnance 4", "Ordnance 5"]
+      },
+      {
+        "name": "Pistol X",
+        "id": "a1b7-a84b-9cf2-324b",
+        "description": "This weapon can be shot at in close quarters and can charge a diffrent target. This weapon has a number of shots indicated by X",
+        "hidden": false,
+        "alias": ["Pistol", "Pistol 1", "Pistol 2", "Pistol 3", "Pistol 4", "Pistol 5"]
+      },
+      {
+        "name": "Rapid Fire",
+        "id": "3f19-27ec-399e-f78f",
+        "description": "This weapon can fire 2 shots at a target that is at or withing half range or 1 if it is above half range. **Infantry** units can not charge and shoot this weapon.",
+        "hidden": false
+      },
+      {
+        "name": "Destroyer X",
+        "id": "7439-4190-26e8-efe6",
+        "description": "This model can charge a different unit then it shot with this weapon. When making an **armour penetration test** roll 2 additional dice and discard the lowest. This weapon has a number of shots indicated by X",
+        "hidden": false,
+        "alias": ["Destroyer 1", "Destroyer 2", "Destroyer 3"]
+      },
+      {
+        "name": "Rad-phage",
+        "id": "bc19-1909-c2ce-9320",
+        "description": "A model that looses 1 or more wounds due to a weapon with this has -1 **toughness** for the rest of the battle. It can not stack with itself but can stack with other effects that reduce **toughness**. ",
+        "hidden": false
+      },
+      {
+        "name": "Rage (X)",
+        "id": "05ff-9be4-a951-2e95",
+        "description": "When a model with this makes a charge it gains a number of melee attacks equal to the value in brackets rather then the standard +1 unless the charge is **disorderly**.",
+        "hidden": false,
+        "alias": ["Rage (2)", "Rage (3)", "Rage (4)", "Rage (5)", "Rage (6)"]
+      },
+      {
+        "name": "Rampage (X)",
+        "id": "2e91-2e02-85fd-63e1",
+        "description": "While a model with this is **outnumbered** it gains a number of **melee attacks** equal to the number in the bracket unless this model made a **disorderly charge** this turn.",
+        "hidden": false
+      },
+      {
+        "name": "Relentless",
+        "id": "df0b-d210-eaad-49ea",
+        "description": "This model counts as being stationary for firing **heavy** and **ordnance weapons and can charge still even if the fired weapons.",
+        "hidden": false
+      },
+      {
+        "name": "Rending (X)",
+        "id": "c059-1a34-f33d-28f0",
+        "description": "Any wound roll made by a weapon with this that is equal to or greater then the value in the brackets becomes AP 2. Against vehicles this weapon automatically gets an additional D3 to **armour penetration tests**.",
+        "hidden": false,
+        "alias": ["Rending (1+)", "Rending (2+)", "Rending (3+)", "Rending (4+)", "Rending (5+)", "Rending (6+)"]
+      },
+      {
+        "name": "Shell Shock (X)",
+        "id": "7c00-2871-ce7c-77bd",
+        "description": "When making a **Pinning test** due to this weapon reduce its leadership by the value in brackets",
+        "hidden": false,
+        "alias": ["Shell Shock (1)", "Shell Shock (2)", "Shell Shock (3)"]
+      },
+      {
+        "name": "Shock Pulse",
+        "id": "4443-7fd6-deed-3b43",
+        "description": "**Vehicles**, **Dreadnoughts** and **Automata** that suffer an unsaved **penetrating hit** or unsaved wound from this weapon may only make **Snap Shots** for its next shooting attack or **Reaction**",
+        "hidden": false
+      },
+      {"name": "Shred", "id": "ff2b-1a30-9a51-6c92", "description": "This weapon can **re-roll failed wound rolls**", "hidden": false},
+      {"name": "Scout", "id": "d34a-559d-65fe-03be", "hidden": false},
+      {
+        "name": "Shrouded (X)",
+        "id": "2fbf-44bb-b35a-25eb",
+        "description": "When a model with this suffers an **unsaved wound**,**glancing** or **penetrating hit** it can make a **Shroud roll** to ignore it. This is a **damage mitigation** and not a **Save**. It can not be made against **Melee attacks**, attacks with **ignore cover** or if this unit has **Fearless** excluding **PRIMARCHS**.\n\n\nA **Shroud roll** is rolling 1D6 and if you roll the value in the bracket or higher you can ignore the  **unsaved wound**,**glancing** or **penetrating hit**.",
+        "hidden": false,
+        "alias": ["Shrouded (1+)", "Shrouded (2+)", "Shrouded (3+)", "Shrouded (4+)", "Shrouded (5+)", "Shrouded (6+)"]
+      },
+      {
+        "name": "Skyfire",
+        "id": "fba3-f267-88ba-c27a",
+        "description": "This weapon hits **FLYERS** and **Skimmers** at normal **BS** but **Snap shoots** other targets.",
+        "hidden": false
+      },
+      {
+        "name": "Slow and Purposeful",
+        "id": "6646-0ed8-7aef-dfd3",
+        "description": "This unit can not **Run**, making a **Sweeping Advance** or a **Reaction** however this model counts as being stationary for firing **heavy** and **ordnance weapons** and it can still **charge**",
+        "hidden": false
+      },
+      {"name": "Sniper", "id": "225a-f4b3-5d5b-ecce", "description": "All **ranged hits** count as **precision shots**", "hidden": false},
+      {
+        "name": "Specialist Weapon",
+        "id": "a69e-73a0-b3b7-c28e",
+        "description": "You can only benefit from **duel weapon** bonus if both weapons have this.",
+        "hidden": false
+      },
+      {"name": "Split fire", "id": "cbf1-427b-0644-8e35", "description": "Models with this can target a different unit then the rest of its unit.", "hidden": false},
+      {
+        "name": "Sunder",
+        "id": "b08e-8000-e4f6-c6ba",
+        "description": "This weapon can **re-roll** failed **armour penetration tests** or **Glancing Hits** against **vehicles** and **building**",
+        "hidden": false
+      },
+      {"name": "Strafing Run (X)", "id": "86f7-99f4-0909-22e7", "hidden": false},
+      {
+        "name": "Stubborn",
+        "id": "313a-aecc-e3f3-8800",
+        "description": "If a unit has at least 1 model with this ignore negative **leadership** modifiers to **Morale checks** or **Pinning tests**. **Fearless** takes **priority**",
+        "hidden": false
+      },
+      {"name": "Support Squad", "id": "c3c6-512e-9f47-e7fe", "hidden": false},
+      {
+        "name": "Swarm",
+        "id": "277f-b679-be56-58eb",
+        "description": "This model suffers double the wounds from **Blast** and **Template** weapons that do not have **Instant death**",
+        "hidden": false
+      },
+      {"name": "Template", "id": "cb49-1b83-c42b-4553", "hidden": false},
+      {
+        "name": "Torrent (X\")",
+        "id": "e5d9-c07b-af9f-8b17",
+        "description": "This weapon can place the narrow end of the **Template** withing the distance as stated in the bracket. The wide end can not be closer to the weapon then the narrow end.",
+        "hidden": false,
+        "alias": ["Torrent (18\")"]
+      },
+      {"name": "Twin-linked", "id": "fee2-c10f-23e9-e9cc", "description": "This weapon can **re-roll** failed **hit rolls**", "hidden": false},
+      {"name": "Two-Handed", "id": "69b5-b16e-d65e-94eb", "description": "This weapon can never get the **Duel melee weapon** bonus", "hidden": false},
+      {
+        "name": "Unwieldy",
+        "id": "bb4c-a52c-9605-2b4e",
+        "description": "This model has **initiative** 1 unless it has the **Dreadnought** or **Monstrous** keyword",
+        "hidden": false
+      },
+      {
+        "name": "Breaching (X)",
+        "id": "1813-1e6e-92ea-7351",
+        "description": "Any wound roll made by a weapon with this that is equal to or greater then the value in the brackets becomes AP 2. This has no effect against **Vehicles**.",
+        "hidden": false
+      },
+      {
+        "name": "Graviton Crusher",
+        "id": "9b2a-7341-781f-c5a8",
+        "description": "Instead of rolling to **wound** normally with this weapon roll 2D6. On a value equal to or less then the targets strength it suffers a wound however **shroud rolls** can not be taken against this. For models with a **armour value** roll 4D6 for the armour penetration test instead.",
+        "hidden": false
+      },
+      {
+        "name": "Torsion Crusher",
+        "id": "ec53-c46d-994f-3014",
+        "description": "When a model with an **armour value** is struck by a **weapon** with this it suffers double the hull points as damage.",
+        "hidden": false
+      },
+      {
+        "name": "Feedback",
+        "id": "f200-b10f-291b-619e",
+        "description": "For each hit that failed to wound/ failed its **armour penetration** against any model roll a D6 and for each1 this model looses 1 wound/hull point",
+        "hidden": false
+      },
+      {
+        "name": "Limited Ammunition",
+        "id": "5d1f-8421-90c7-9cd1",
+        "description": "After this weapon has fired roll a D6 adding 1 for each time this weapon was fired this battle. On a 6+ this weapon counts as being a **used One Shot weapon**",
+        "hidden": false
+      },
+      {"name": "Neutron-flux", "id": "b443-6e9e-4495-e5bf", "description": "This weapon has **Instant Death** when targeting **AUTOMATA** models", "hidden": false},
+      {
+        "name": "Rocket Barrage",
+        "id": "aab3-d9bc-fb4a-5fe5",
+        "description": "If a model that has a **weapon** remians stationary this turn this **weapon** gains **Pinning** and **Rending (4+)**",
+        "hidden": false
+      },
+      {
+        "name": "Plasma Burn",
+        "id": "be26-139f-a41a-cf14",
+        "description": "When a **Vehicle** looses 1 or more **hull points** from a **weapon** with this roll one D6 and on a 4+ it looses an additional D3 **hull points** with no save of any kind.",
+        "hidden": false
+      },
+      {"name": "Heavy Beam", "id": "753a-80a8-6427-87ec", "hidden": false},
+      {
+        "name": "Reach (X)",
+        "id": "bdcc-6a19-7072-7076",
+        "description": "If a **model** with this **weapon** preforms a **charge** this turn if it uses this **weapon** for combat then improve the **initiative** by the value in the bracket.",
+        "hidden": false,
+        "alias": ["Reach (1)", "Reach (2)", "Reach (3)"]
+      },
+      {
+        "name": "Twin Claws",
+        "id": "b11b-731f-db9b-aa01",
+        "description": "If you have equipped 2 weapons with this instead of getting +1 attacks from **Duel Weapons** you get +2",
+        "hidden": false
+      },
+      {"name": "Detonation", "id": "9866-35ee-1201-98f8", "hidden": false},
+      {"name": "Deep Strike", "id": "a1ce-fefd-2364-fb55", "hidden": false},
+      {
+        "name": "Reaping Blow (X)",
+        "id": "41a2-945d-ed22-00ab",
+        "description": "If this **model** is in combat with more then 1 **enemy model** at the start of the **fight sub-phase** this **weapon** gains the number of attacks listed in the bracket.",
+        "hidden": false,
+        "alias": ["Reaping Blow (1)", "Reaping Blow (2)", "Reaping Blow (3)"]
+      },
+      {
+        "name": "Malfunction",
+        "id": "6bcb-29c0-517d-5bb4",
+        "description": "This weapon has the **Gets Hot** rule when making a **shooting attack** as part of a **Reaction**",
+        "hidden": false
+      },
+      {"name": "Dragon's Breath", "id": "4afb-7927-c195-a443", "description": "Use D6 instead of D3 for **Wall of Death**", "hidden": false}
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Warlord",
+        "id": "17f4-7297-42a4-8a5e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {"id": "e058-72e0-3a27-6073", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
+          {"id": "7d0c-d724-b7c6-3624", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ]
+      }
+    ]
+  }
+}

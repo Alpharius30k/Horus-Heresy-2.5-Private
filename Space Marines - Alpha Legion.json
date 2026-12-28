@@ -1,0 +1,13 @@
+{
+  "catalogue": {
+    "name": "Space Marines - Alpha Legion ",
+    "id": "b178-8004-1976-2a9e",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-f64d-4d73-3ef5-aaea",
+    "gameSystemRevision": 1,
+    "library": false,
+    "revision": 1,
+    "type": "catalogue",
+    "catalogueLinks": [{"name": "Space Marine - Basic Unit and RoW", "id": "eef2-8a8b-3061-23fb", "importRootEntries": true, "targetId": "a33c-37c2-2b2c-3796", "type": "catalogue"}]
+  }
+}
