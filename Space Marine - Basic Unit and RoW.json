@@ -74,7 +74,10 @@
       {"name": "Saturnine Terminator Squad", "id": "18b7-31e3-6ebd-252e", "hidden": false},
       {"name": "Saturnine Centurion", "id": "699d-c443-df50-bf48", "hidden": false},
       {"name": "Saturnine Command Squad", "id": "e6e1-615d-2fd6-87e4", "hidden": false},
-      {"name": "Saturnine Dreadnought", "id": "5564-1f83-ef6e-fd7e", "hidden": false}
+      {"name": "Saturnine Dreadnought", "id": "5564-1f83-ef6e-fd7e", "hidden": false},
+      {"name": "Araknae Quad Accelerator Platform", "id": "bf30-b2c3-e780-e506", "hidden": false},
+      {"name": "Assault Squad", "id": "5ea1-e834-6541-e4ca", "hidden": false},
+      {"name": "Breacher Squad", "id": "f9e7-d03d-1654-9579", "hidden": false}
     ],
     "sharedSelectionEntries": [
       {
@@ -6865,6 +6868,7 @@
               {
                 "name": "Weapons",
                 "id": "9106-ef5a-770e-7853",
+                "collective": true,
                 "hidden": false,
                 "entryLinks": [
                   {
@@ -6967,7 +6971,7 @@
               {
                 "name": "Weapons",
                 "id": "3339-235b-fa1b-e1d4",
-                "defaultSelectionEntryId": "1126-bb84-d048-79c2",
+                "defaultSelectionEntryId": "none",
                 "hidden": false,
                 "constraints": [
                   {"id": "e581-de8e-4dda-8e6c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -6977,10 +6981,55 @@
                   {
                     "name": "Gravis Heavy Bolter Battery",
                     "id": "1126-bb84-d048-79c2",
+                    "collapsible": true,
                     "hidden": false,
                     "import": true,
                     "targetId": "630f-0def-57e8-fcfd",
-                    "type": "selectionEntry"
+                    "type": "selectionEntry",
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7278-95c6-9494-d48d",
+                                "childName": "Graviton Cannon",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "08e3-c3f8-1ccf-43cf",
+                                "childName": "Laser Destroyer",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "fd39-d2bf-df76-1942",
+                                "childName": "Quad Launcher",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
                     "name": "Laser Destroyer",
@@ -6989,16 +7038,105 @@
                     "import": true,
                     "targetId": "08e3-c3f8-1ccf-43cf",
                     "type": "selectionEntry",
-                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}]
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7278-95c6-9494-d48d",
+                                "childName": "Graviton Cannon",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "630f-0def-57e8-fcfd",
+                                "childName": "Gravis Heavy Bolter Battery",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "fd39-d2bf-df76-1942",
+                                "childName": "Quad Launcher",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
                     "name": "Graviton Cannon",
                     "id": "2d0d-76ce-0370-4233",
+                    "collapsible": true,
                     "hidden": false,
                     "import": true,
                     "targetId": "7278-95c6-9494-d48d",
                     "type": "selectionEntry",
-                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}]
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "630f-0def-57e8-fcfd",
+                                "childName": "Gravis Heavy Bolter Battery",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "08e3-c3f8-1ccf-43cf",
+                                "childName": "Laser Destroyer",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "fd39-d2bf-df76-1942",
+                                "childName": "Quad Launcher",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
                     "name": "Quad Launcher",
@@ -7007,7 +7145,51 @@
                     "import": true,
                     "targetId": "fd39-d2bf-df76-1942",
                     "type": "selectionEntry",
-                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}]
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7278-95c6-9494-d48d",
+                                "childName": "Graviton Cannon",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "08e3-c3f8-1ccf-43cf",
+                                "childName": "Laser Destroyer",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "630f-0def-57e8-fcfd",
+                                "childName": "Gravis Heavy Bolter Battery",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -11103,7 +11285,9 @@
             "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
           },
           {"name": "Move Through Cover", "id": "e21d-fa59-5cb7-17d9", "hidden": false, "targetId": "86fa-00ec-9341-cfb0", "type": "rule"},
-          {"name": "Fearless", "id": "61e4-bd57-49cd-9a8a", "hidden": false, "targetId": "6e23-6152-607a-aab1", "type": "rule"}
+          {"name": "Fearless", "id": "61e4-bd57-49cd-9a8a", "hidden": false, "targetId": "6e23-6152-607a-aab1", "type": "rule"},
+          {"name": "Heavy", "id": "fec5-8f83-97c9-9a2a", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
+          {"name": "DREADNOUGHT", "id": "230d-e45e-0f33-973a", "hidden": false, "targetId": "a2d4-1ccf-89df-35a2", "type": "profile"}
         ],
         "profiles": [
           {
@@ -11308,6 +11492,1363 @@
                 "constraints": [
                   {"id": "b41d-2d19-65b1-1576", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "df05-63bb-c5d4-9942", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Araknae Quad Accelerator Platform",
+        "id": "2af8-dedc-a26c-a596",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Heavy Support", "id": "0cd9-d68b-dc11-86ad", "hidden": false, "primary": true, "targetId": "649f-c7c4-9317-2f16"},
+          {"name": "Unit Type: VEHICLE", "id": "ab79-a397-a086-2a1a", "hidden": false, "primary": false, "targetId": "0312-7160-e47f-b5a0"},
+          {"name": "Legion Astartes", "id": "acdc-a8f1-dd90-0489", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Araknae Quad Accelerator Platform", "id": "8ee9-e725-f5e0-236e", "hidden": false, "primary": false, "targetId": "bf30-b2c3-e780-e506"}
+        ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 125}],
+        "entryLinks": [
+          {
+            "name": "Quad Accelertor Autocannon",
+            "id": "35d9-b7b2-ce2c-6119",
+            "hidden": false,
+            "import": true,
+            "targetId": "3a56-0f26-b1d5-4170",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "be15-8652-a163-5bdc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "01d6-7e4b-4b13-8d67", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Rapid Tracking", "id": "6ac5-daa5-470b-bb7b", "hidden": false, "targetId": "8418-7bd5-0c28-2cb2", "type": "rule"},
+          {"name": "VEHICLE", "id": "2736-7265-fdec-8f15", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}
+        ],
+        "profiles": [
+          {
+            "name": "Araknae Quad Accelerator Platform",
+            "id": "3770-e465-d623-5771",
+            "hidden": false,
+            "typeId": "3642-87ec-f124-00d3",
+            "typeName": "Vehicle",
+            "characteristics": [
+              {"name": "Movement", "$text": "-", "typeId": "70a3-6a68-69b6-3c85"},
+              {"name": "Ballistic Skill", "$text": "4", "typeId": "4635-11e5-6eaf-1555"},
+              {"name": "Front Armour", "$text": "12", "typeId": "e65e-67ee-bbd0-add0"},
+              {"name": "Side Armour", "$text": "12", "typeId": "4c7e-b1a1-a5cb-5086"},
+              {"name": "Rear Armour", "$text": "12", "typeId": "db61-ec18-26f3-bc60"},
+              {"name": "Hull Points", "$text": "3", "typeId": "4bd0-e376-5510-aebe"},
+              {"name": "Transport Capacity", "$text": "-", "typeId": "f2dc-a6f1-483e-7a2f"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "6dc6-16f4-4ea2-f239",
+            "hidden": false,
+            "sortIndex": 1,
+            "entryLinks": [
+              {
+                "name": "Atomantic Shield Bubble",
+                "id": "250f-d1a3-fdca-558f",
+                "hidden": false,
+                "import": true,
+                "targetId": "eea8-0631-64c6-16af",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "5e69-a0a5-9d34-f7dc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3b24-7d9a-2d5f-383d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Assault Squad",
+        "id": "e21c-aa6e-802d-a49b",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Troops", "id": "f197-39a3-094b-6085", "hidden": false, "primary": true, "targetId": "a283-6f38-6a9e-45ad"},
+          {"name": "Compulsory Troop", "id": "2cd6-859a-b42b-5ce7", "hidden": false, "primary": false, "targetId": "05fd-a5d9-42d1-0996"},
+          {"name": "Unit Type: INFANTRY", "id": "4392-acf3-3e87-0527", "hidden": false, "primary": false, "targetId": "d9d0-8f5d-0a3e-d5b1"},
+          {"name": "Unit Sub-Type: Line", "id": "1d0d-b617-ba9d-d6bf", "hidden": false, "primary": false, "targetId": "8de5-2f8b-4f47-60f7"},
+          {"name": "Legion Astartes", "id": "04cd-21b3-78ba-2dc3", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Assault Squad", "id": "c55c-62d0-255b-fec3", "hidden": false, "primary": false, "targetId": "5ea1-e834-6541-e4ca"}
+        ],
+        "infoLinks": [
+          {"name": "Line", "id": "b816-a063-2b9e-b58a", "hidden": false, "targetId": "d41b-8cfa-7866-59e3", "type": "profile"},
+          {"name": "INFANTRY", "id": "fb62-ecb3-218a-7201", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Legion Assault Sergeant",
+            "id": "39ea-694d-6300-a7a9",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "model",
+            "categoryLinks": [{"name": "Unit Sub-Type: Character", "id": "59b1-fa96-f3b7-4b7a", "hidden": false, "primary": false, "targetId": "a038-dc7d-abdb-d89d"}],
+            "constraints": [
+              {"id": "71cc-36c1-79b5-1588", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "115b-f840-68c1-e20f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 37}],
+            "infoLinks": [{"name": "Character", "id": "8d1f-3c6b-6430-7d7b", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
+            "profiles": [
+              {
+                "name": "Legion Assault Sergeant",
+                "id": "c6bb-9e80-659c-0a05",
+                "hidden": false,
+                "typeId": "e678-c8fe-a565-93c5",
+                "typeName": "Infantry",
+                "characteristics": [
+                  {"name": "Movement", "$text": "7\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+                  {"name": "Weapon Skill", "$text": "4", "typeId": "a0ba-c01d-fe3a-23f3"},
+                  {"name": "Ballistic Skill", "$text": "4", "typeId": "4ba7-47e3-759a-1a7d"},
+                  {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+                  {"name": "Toughness", "$text": "4", "typeId": "aaf7-d7f2-1be3-7f0d"},
+                  {"name": "Wounds", "$text": "1", "typeId": "df62-8307-9e6b-9242"},
+                  {"name": "Inniative", "$text": "4", "typeId": "61c9-e4cb-715a-b5ea"},
+                  {"name": "Attacks", "$text": "2", "typeId": "645f-3e2d-efa2-0aac"},
+                  {"name": "Leadership", "$text": "8", "typeId": "0abd-4286-85ca-5d60"},
+                  {"name": "Save", "$text": "3+", "typeId": "1630-7260-a597-34c5"},
+                  {"name": "Invulnerable Save", "$text": "", "typeId": "c306-61ec-2149-e58f"},
+                  {"name": "Base Size", "$text": "32mm", "typeId": "8a2a-13bb-abf5-f67a"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Wargear",
+                "id": "91ed-3a22-d8eb-8775",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Warhawk Jump Pack",
+                    "id": "8e87-2482-4edf-0783",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5375-f848-b0f8-effc",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "bb11-a412-6c0f-ca52", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "3c13-9d05-1597-56f4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Frag Grenades",
+                    "id": "90bd-b3a5-8848-9661",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1a56-ac3c-269d-e0c9",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "2513-4176-4729-3bc6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "30d7-b8a0-83a1-4cbf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Krak Grenades",
+                    "id": "7f4f-0143-c56c-eb27",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "bd7d-b651-3932-addb",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "daca-a3a2-57de-140d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "626d-80c4-489d-c3c9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Optional",
+                    "id": "eb9c-2116-c1f7-93f9",
+                    "hidden": false,
+                    "entryLinks": [
+                      {
+                        "name": "Combat Sheild",
+                        "id": "f424-0f2c-7cc3-ee07",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "55ae-567a-6a79-1e0a",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "9eaf-32e7-d722-6387", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                      },
+                      {
+                        "name": "Melta Bomb",
+                        "id": "51ab-6f7d-3681-fb56",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8436-a1d6-1789-bdbc",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "ef54-d5f9-70a2-df39", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      },
+                      {
+                        "name": "Artifcer Armour",
+                        "id": "28ed-1884-4e98-c767",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "0203-e548-8515-59c2",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "1749-c95f-7f13-ce02", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons",
+                "id": "5ae8-9f3b-c4f0-0594",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol",
+                    "id": "de2e-cd2e-5849-a9a7",
+                    "defaultSelectionEntryId": "1bed-a47e-1609-61b5",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "79ac-26ac-b349-4935", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "73b5-105a-82b4-c294", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Charnabal Glaive",
+                        "id": "0119-1df1-2d4e-2ba1",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1284-d65d-0644-a1bd",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Charnabal Sabre",
+                        "id": "1555-abf3-c81f-beee",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "cf5f-bd06-d7d2-10e7",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Charnabal Tabar",
+                        "id": "cf2e-efec-98d9-5d24",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3576-aaf3-a58a-4aa3",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Hand Flamer",
+                        "id": "3d13-b5df-1138-7918",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "f7e3-2fb1-f8d1-be33",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                      },
+                      {
+                        "name": "Heavy Chainsword",
+                        "id": "de21-a0bb-45d0-732e",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1dc0-a891-609a-c2b9",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Lightning Claw",
+                        "id": "3622-e798-9588-930a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1718-5786-3016-d984",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [
+                          {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4},
+                          {
+                            "field": "568f-e27e-6992-5f7e",
+                            "type": "decrement",
+                            "value": 5,
+                            "conditions": [
+                              {
+                                "childId": "1718-5786-3016-d984",
+                                "childName": "Lightning Claw",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "model-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Plasma Pistol",
+                        "id": "cc0a-e11d-0a65-9edd",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "17c8-be8b-5312-de40",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      },
+                      {
+                        "name": "Power Axe",
+                        "id": "9e35-aa0f-8fe0-e0f3",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "ffbc-a5c9-0b6a-8e4d",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power fist",
+                        "id": "695f-934d-baf0-e334",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                      },
+                      {
+                        "name": "Power Lance",
+                        "id": "304f-75f3-7e33-8446",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "37b3-7f10-eff6-b1d2",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Maul",
+                        "id": "4320-2542-e599-c2ef",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c823-44d7-9b0a-f62c",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Sword",
+                        "id": "bfc4-ddfc-8bac-5adc",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "30bc-ac22-efce-7935",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Volkite Serpenta",
+                        "id": "5f72-d4c9-3fde-917f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "454a-73ef-bf83-4c6b",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                      },
+                      {"name": "Bolt Pistol", "id": "1bed-a47e-1609-61b5", "hidden": false, "import": true, "targetId": "6f6c-1233-1768-dc2f", "type": "selectionEntry"}
+                    ]
+                  },
+                  {
+                    "name": "Melee",
+                    "id": "1551-9adf-7b0e-b353",
+                    "defaultSelectionEntryId": "d51e-e752-f97f-0588",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "1603-030e-fa01-cb85", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "70c8-5b80-67f0-5225", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Chainsword",
+                        "id": "d51e-e752-f97f-0588",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3595-efbe-d50c-0bd5",
+                        "type": "selectionEntry",
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Plasma Pistol",
+                        "id": "d3a7-df7c-6401-00fa",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "17c8-be8b-5312-de40",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      },
+                      {
+                        "name": "Hand Flamer",
+                        "id": "87b6-6f76-110f-bc9a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "f7e3-2fb1-f8d1-be33",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                      },
+                      {
+                        "name": "Volkite Serpenta",
+                        "id": "f01a-134c-08db-b841",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "454a-73ef-bf83-4c6b",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                      },
+                      {
+                        "name": "Heavy Chainsword",
+                        "id": "317c-f9f7-874d-c4af",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1dc0-a891-609a-c2b9",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Axe",
+                        "id": "6092-1ef6-395f-68c5",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "ffbc-a5c9-0b6a-8e4d",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Sword",
+                        "id": "cddf-f652-8b8c-9e5b",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "30bc-ac22-efce-7935",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Maul",
+                        "id": "a014-9d42-aff3-b8da",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c823-44d7-9b0a-f62c",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Lance",
+                        "id": "21d8-7cae-8fa5-a4f9",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "37b3-7f10-eff6-b1d2",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Charnabal Tabar",
+                        "id": "c1ab-ffc7-2c99-a819",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3576-aaf3-a58a-4aa3",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Charnabal Glaive",
+                        "id": "d5ef-3725-a962-ba78",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1284-d65d-0644-a1bd",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Charnabal Sabre",
+                        "id": "534f-5b32-e1c4-444a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "cf5f-bd06-d7d2-10e7",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Lightning Claw",
+                        "id": "cec8-391d-4f29-9782",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1718-5786-3016-d984",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power fist",
+                        "id": "91d8-6712-33b9-1654",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legionaries",
+            "id": "2c12-264c-a493-2ecb",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "d2cf-bb43-621e-cfac", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 9},
+              {"id": "45bc-0205-8b3d-3b2f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 19}
+            ],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 12}],
+            "profiles": [
+              {
+                "name": "Legionaries",
+                "id": "1106-0dfd-d4e4-80e3",
+                "hidden": false,
+                "typeId": "e678-c8fe-a565-93c5",
+                "typeName": "Infantry",
+                "characteristics": [
+                  {"name": "Movement", "$text": "7\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+                  {"name": "Weapon Skill", "$text": "4", "typeId": "a0ba-c01d-fe3a-23f3"},
+                  {"name": "Ballistic Skill", "$text": "4", "typeId": "4ba7-47e3-759a-1a7d"},
+                  {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+                  {"name": "Toughness", "$text": "4", "typeId": "aaf7-d7f2-1be3-7f0d"},
+                  {"name": "Wounds", "$text": "1", "typeId": "df62-8307-9e6b-9242"},
+                  {"name": "Inniative", "$text": "4", "typeId": "61c9-e4cb-715a-b5ea"},
+                  {"name": "Attacks", "$text": "1", "typeId": "645f-3e2d-efa2-0aac"},
+                  {"name": "Leadership", "$text": "7", "typeId": "0abd-4286-85ca-5d60"},
+                  {"name": "Save", "$text": "3+", "typeId": "1630-7260-a597-34c5"},
+                  {"name": "Invulnerable Save", "$text": "", "typeId": "c306-61ec-2149-e58f"},
+                  {"name": "Base Size", "$text": "32mm", "typeId": "8a2a-13bb-abf5-f67a"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Wargear",
+                "id": "60e7-d0d6-3eb3-c979",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Warhawk Jump Pack",
+                    "id": "dad3-553e-96d3-e2c9",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5375-f848-b0f8-effc",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "84ae-ee6c-07b3-2e1c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "6c42-5d09-7be4-c728", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Frag Grenades",
+                    "id": "825b-5622-a7c2-a878",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1a56-ac3c-269d-e0c9",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "7e76-0321-bfad-48ed", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "8514-e6db-f907-cc30", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Krak Grenades",
+                    "id": "c507-1389-f4f1-ca2a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "bd7d-b651-3932-addb",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "9415-8b89-a2cf-5637", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "14bc-5329-20ae-c958", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Optional",
+                    "id": "5f8c-0cdd-90d7-4e21",
+                    "hidden": false,
+                    "entryLinks": [
+                      {
+                        "name": "Combat Sheild",
+                        "id": "192e-e033-87d5-0730",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "55ae-567a-6a79-1e0a",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "24c3-b933-11e3-160b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons",
+                "id": "b538-acad-98d0-1012",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Melee",
+                    "id": "7183-85c1-f88b-ad0f",
+                    "defaultSelectionEntryId": "3eb5-18f5-97b0-df8b",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "8139-3b5d-c121-34a4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "47dc-9f17-7404-2fc3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Chainsword",
+                        "id": "3eb5-18f5-97b0-df8b",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3595-efbe-d50c-0bd5",
+                        "type": "selectionEntry",
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": ""}]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "1 in 5",
+                        "id": "bb59-533a-a7b3-1ebf",
+                        "hidden": false,
+                        "constraints": [{"id": "d9ed-1ff5-53e4-6f66", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                        "entryLinks": [
+                          {
+                            "name": "Charnabal Glaive",
+                            "id": "99e3-b31e-9a96-d804",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "1284-d65d-0644-a1bd",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                          },
+                          {
+                            "name": "Charnabal Sabre",
+                            "id": "7c9a-cd41-4697-c8f9",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "cf5f-bd06-d7d2-10e7",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                          },
+                          {
+                            "name": "Charnabal Tabar",
+                            "id": "d8ab-98a2-0c96-2efd",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "3576-aaf3-a58a-4aa3",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                          },
+                          {
+                            "name": "Power Axe",
+                            "id": "67a6-7c44-74c4-8ffd",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "ffbc-a5c9-0b6a-8e4d",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                          },
+                          {
+                            "name": "Power Lance",
+                            "id": "6def-baff-113f-4cb1",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "37b3-7f10-eff6-b1d2",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                          },
+                          {
+                            "name": "Power Maul",
+                            "id": "a3de-715c-a879-820b",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "c823-44d7-9b0a-f62c",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                          },
+                          {
+                            "name": "Power Sword",
+                            "id": "9d44-6e29-c69e-767f",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "30bc-ac22-efce-7935",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                          },
+                          {
+                            "name": "Heavy Chainsword",
+                            "id": "9007-01ea-1cf1-4105",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "1dc0-a891-609a-c2b9",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}],
+                            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "d9ed-1ff5-53e4-6f66",
+                            "type": "increment",
+                            "value": 1,
+                            "repeats": [
+                              {
+                                "childId": "model",
+                                "childName": "model",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "repeats": 1,
+                                "roundUp": false,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "value": 5
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ranged",
+                    "id": "64f6-bec7-d337-a790",
+                    "defaultSelectionEntryId": "f44f-8ad9-c403-d2e2",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "b531-f160-90dd-e6c5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "b353-5a8e-1061-ec1e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [{"name": "Bolt Pistol", "id": "f44f-8ad9-c403-d2e2", "hidden": false, "import": true, "targetId": "6f6c-1233-1768-dc2f", "type": "selectionEntry"}],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "1 in 5",
+                        "id": "cebe-344e-97be-11ba",
+                        "hidden": false,
+                        "constraints": [{"id": "32c8-8f2f-eb19-aa20", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                        "entryLinks": [
+                          {
+                            "name": "Hand Flamer",
+                            "id": "acf7-8319-08f4-1a33",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "f7e3-2fb1-f8d1-be33",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                          },
+                          {
+                            "name": "Plasma Pistol",
+                            "id": "9fa4-3e0d-7d4b-b844",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "17c8-be8b-5312-de40",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                          },
+                          {
+                            "name": "Volkite Serpenta",
+                            "id": "95ac-f95a-ddbe-ef4c",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "454a-73ef-bf83-4c6b",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "32c8-8f2f-eb19-aa20",
+                            "type": "increment",
+                            "value": 1,
+                            "repeats": [
+                              {
+                                "childId": "model",
+                                "childName": "model",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "repeats": 1,
+                                "roundUp": false,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "value": 5
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Breacher Squad",
+        "id": "94bd-7065-eeda-43af",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Troops", "id": "5a21-f525-d51d-424d", "hidden": false, "primary": true, "targetId": "a283-6f38-6a9e-45ad"},
+          {"name": "Compulsory Troop", "id": "cf9e-cbc5-2963-3e90", "hidden": false, "primary": false, "targetId": "05fd-a5d9-42d1-0996"},
+          {"name": "Unit Type: INFANTRY", "id": "dd5e-0239-2293-6dab", "hidden": false, "primary": false, "targetId": "d9d0-8f5d-0a3e-d5b1"},
+          {"name": "Unit Sub-Type: Light", "id": "9468-d4bb-33ed-639f", "hidden": false, "primary": false, "targetId": "1278-cdb9-af10-2793"},
+          {"name": "Unit Sub-Type: Heavy", "id": "c14b-57e7-437a-d114", "hidden": false, "primary": false, "targetId": "a192-797d-f120-0d04"},
+          {"name": "Legion Astartes", "id": "43a5-f4fd-6dd4-4580", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Breacher Squad", "id": "7619-64de-d8a3-41f0", "hidden": false, "primary": false, "targetId": "f9e7-d03d-1654-9579"}
+        ],
+        "infoLinks": [
+          {"name": "INFANTRY", "id": "5f6d-3367-cc29-6021", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
+          {"name": "Line", "id": "67c1-746e-694b-dcf3", "hidden": false, "targetId": "d41b-8cfa-7866-59e3", "type": "profile"},
+          {"name": "Heavy", "id": "135b-cdb9-1041-7703", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Legion Breacher Sergeant",
+            "id": "6023-afa2-2866-c6d7",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Unit Sub-Type: Character", "id": "280c-b458-3ba5-bd95", "hidden": false, "primary": false, "targetId": "a038-dc7d-abdb-d89d"}],
+            "constraints": [
+              {"id": "7103-d178-592f-a2c9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4416-98f9-2b38-195e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}],
+            "infoLinks": [{"name": "Character", "id": "491f-65ca-329c-9004", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
+            "selectionEntryGroups": [
+              {
+                "name": "Wargear",
+                "id": "a1ae-c761-4ab3-94ba",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Frag Grenades",
+                    "id": "9459-60e7-9c80-3622",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1a56-ac3c-269d-e0c9",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "d95e-ae3c-bcbe-b6bd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "6081-5ddc-066b-c8f8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Krak Grenades",
+                    "id": "cd9e-6abe-47f9-f87c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "bd7d-b651-3932-addb",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "6017-e833-300c-b545", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "0458-87ea-7d2c-746b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Boarding Sheild",
+                    "id": "dfb6-88e5-954c-ea8f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "038c-5b3c-9e25-53bf",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "16ce-404c-3fef-456e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "72f7-1f05-b340-df5d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Breaching Charge",
+                    "id": "4e64-dc33-acb0-32e1",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "3162-b6d9-f05b-a634",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "ffee-855e-d8a7-17dd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "59dd-bef0-135c-1c6e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Optional",
+                    "id": "d602-292d-4838-721c",
+                    "hidden": false,
+                    "entryLinks": [
+                      {
+                        "name": "Melta Bomb",
+                        "id": "7f0c-da2a-7712-35ea",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8436-a1d6-1789-bdbc",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "0b3e-20d7-7b80-51e6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      },
+                      {
+                        "name": "Artifcer Armour",
+                        "id": "c0d2-175c-6ec6-07f0",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "0203-e548-8515-59c2",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "09a6-3edc-722d-5511", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons",
+                "id": "8e22-ab3e-8e8b-e2ef",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol",
+                    "id": "4fb6-2929-f7db-2d9b",
+                    "defaultSelectionEntryId": "85ee-2df6-b7f5-7f83",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "80a2-4976-6629-440f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "686b-69b0-43db-62bb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Bolt Pistol", "id": "85ee-2df6-b7f5-7f83", "hidden": false, "import": true, "targetId": "6f6c-1233-1768-dc2f", "type": "selectionEntry"},
+                      {
+                        "name": "Plasma Pistol",
+                        "id": "e981-5b7f-a86b-1a54",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "17c8-be8b-5312-de40",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Primary",
+                    "id": "14b2-ec61-6b88-67c6",
+                    "defaultSelectionEntryId": "118d-bac7-4be3-a743",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "cdb4-b372-a44f-9365", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "1803-0879-ab8e-048c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Bolter", "id": "118d-bac7-4be3-a743", "hidden": false, "import": true, "targetId": "6053-d331-0827-925f", "type": "selectionEntry"},
+                      {
+                        "name": "Combi-flamer",
+                        "id": "0191-ab87-f898-a968",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "ed24-6ff9-f708-2e42",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                      },
+                      {
+                        "name": "Combi-Grenade Laucher",
+                        "id": "5536-6bb2-4d2f-4bc6",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "dd2c-0981-4119-61c1",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                      },
+                      {
+                        "name": "Combi-Meltagun",
+                        "id": "f3a3-9e9d-645c-4ba9",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "92cc-b3c6-e0c6-d0c9",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      },
+                      {
+                        "name": "Combi-Plasma Gun",
+                        "id": "ca28-b308-8aa0-af08",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "6de3-da27-f919-cfa2",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      },
+                      {
+                        "name": "Combi-Volkite Charger",
+                        "id": "aacc-3ade-b4c6-cdb3",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "241c-4838-78ae-4032",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                      },
+                      {
+                        "name": "Volkite Charger",
+                        "id": "3cbb-8066-d72f-077a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2c1e-d23d-3080-b754",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Melee",
+                    "id": "5034-519a-1df2-04b6",
+                    "defaultSelectionEntryId": "none",
+                    "hidden": false,
+                    "constraints": [{"id": "3114-737e-eb36-ff8b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "entryLinks": [
+                      {
+                        "name": "Chainsword",
+                        "id": "7ad2-0877-75b3-2c5f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3595-efbe-d50c-0bd5",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Maul",
+                        "id": "d018-5249-c3fb-caa5",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c823-44d7-9b0a-f62c",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Lance",
+                        "id": "83e3-2478-bc55-0f48",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "37b3-7f10-eff6-b1d2",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Axe",
+                        "id": "ef07-2f12-57a1-b8ca",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "ffbc-a5c9-0b6a-8e4d",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power Sword",
+                        "id": "eac9-e80b-e45f-cd62",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "30bc-ac22-efce-7935",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Power fist",
+                        "id": "86d7-960f-aa38-8fdc",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                      },
+                      {
+                        "name": "Lightning Claw",
+                        "id": "a309-5a43-343a-d265",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1718-5786-3016-d984",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                      },
+                      {
+                        "name": "Thunder Hammer",
+                        "id": "7f7d-8724-f739-a11e",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "6f09-4897-49c1-dc20",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legion Breacher",
+            "id": "30a2-e33a-8f5c-dc80",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "8f31-c510-4776-d804", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 9},
+              {"id": "a97a-3830-04ae-97d7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 19}
+            ],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "7c30-79ae-5698-ebbb",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol",
+                    "id": "044a-9558-8686-799a",
+                    "defaultSelectionEntryId": "5794-0c17-ae2e-2674",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "9389-cd17-6eb8-4e17", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "561f-0c82-bb84-c690", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [{"name": "Bolt Pistol", "id": "5794-0c17-ae2e-2674", "hidden": false, "import": true, "targetId": "6f6c-1233-1768-dc2f", "type": "selectionEntry"}]
+                  },
+                  {
+                    "name": "Primary",
+                    "id": "986b-9e97-3a9d-4fd4",
+                    "defaultSelectionEntryId": "6cc9-0aae-17ad-bdcf",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "fb8c-d7bb-b483-7e7d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "4aec-e910-67b6-60c8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Bolter", "id": "6cc9-0aae-17ad-bdcf", "hidden": false, "import": true, "targetId": "6053-d331-0827-925f", "type": "selectionEntry"},
+                      {
+                        "name": "Volkite Charger",
+                        "id": "cb28-91fc-628e-ca49",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2c1e-d23d-3080-b754",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "1 in 5",
+                        "id": "e49b-4921-69bf-ff7c",
+                        "hidden": false,
+                        "constraints": [{"id": "a801-be26-d9ab-9c4a", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                        "entryLinks": [
+                          {
+                            "name": "Flamer",
+                            "id": "f4b5-94d1-942a-1a2f",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "1780-9e19-d46c-6417",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                          },
+                          {
+                            "name": "Meltagun",
+                            "id": "bb69-9281-a606-448c",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "c42a-2625-ee6a-7696",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}]
+                          },
+                          {
+                            "name": "Graviton Gun",
+                            "id": "3a54-a1cc-6645-b10a",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "39a0-e77f-dd26-8807",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}]
+                          },
+                          {
+                            "name": "Lascutter",
+                            "id": "432d-722b-3a65-73f7",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "60dd-cb60-62dc-f139",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}]
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "a801-be26-d9ab-9c4a",
+                            "type": "increment",
+                            "value": 1,
+                            "repeats": [
+                              {
+                                "childId": "model",
+                                "childName": "model",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "repeats": 1,
+                                "roundUp": false,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "value": 5
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Wargear",
+                "id": "d76d-e81f-f569-26e2",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Frag Grenades",
+                    "id": "4db9-2ee6-ff22-1bfe",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1a56-ac3c-269d-e0c9",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "4843-544b-589c-e416", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "7720-59dc-255d-e155", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Krak Grenades",
+                    "id": "1599-2314-fed8-6908",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "bd7d-b651-3932-addb",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "5a6f-e008-6c87-7244", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "44a6-3db8-568f-1b48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Boarding Sheild",
+                    "id": "620f-faa3-b1be-58ef",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "038c-5b3c-9e25-53bf",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "0e80-e0c7-d04d-2efc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "61aa-5c98-992b-39ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Breaching Charge",
+                    "id": "9b4b-7c0e-9000-9d4a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "3162-b6d9-f05b-a634",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "0a2f-3424-a41b-00c0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "88a6-b92b-5c19-6938", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Optional",
+                    "id": "2752-ed08-fa38-4b3f",
+                    "hidden": false,
+                    "entryLinks": [
+                      {
+                        "name": "Nuncio-vox",
+                        "id": "a24b-e498-d264-bd19",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "6d4f-3daa-835d-d3ee",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "8496-e865-1e88-4b41", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      },
+                      {
+                        "name": "Legion Vexilla",
+                        "id": "d21f-b755-0c88-88f1",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1ee1-e78d-562c-37b5",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "b3e9-c6cf-d771-6c70", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      },
+                      {
+                        "name": "Augury Scanner",
+                        "id": "7f81-f85c-1723-6048",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4577-107f-7f5e-4ac8",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "a4a9-2ca5-59e2-0c92", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      }
+                    ]
+                  }
                 ]
               }
             ]

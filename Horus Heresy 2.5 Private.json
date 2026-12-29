@@ -30,7 +30,8 @@
       {"name": "Unit Sub-Type: Hover", "id": "4a89-844e-e142-df7d", "hidden": false},
       {"name": "Unit Sub-Type: Lumbering", "id": "e706-4efb-74f4-76f0", "hidden": false},
       {"name": "Unit Sub-Type: Character", "id": "a038-dc7d-abdb-d89d", "hidden": false},
-      {"name": "Unit Sub-Type: Unique", "id": "d632-c73e-decc-3a55", "hidden": false}
+      {"name": "Unit Sub-Type: Unique", "id": "d632-c73e-decc-3a55", "hidden": false},
+      {"name": "Unit Sub-Type: Cybernetica", "id": "a94b-fab4-93a7-bb85", "hidden": false}
     ],
     "costTypes": [{"name": "Points", "id": "568f-e27e-6992-5f7e", "defaultCostLimit": -1}],
     "profileTypes": [

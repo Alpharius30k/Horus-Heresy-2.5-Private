@@ -1642,6 +1642,236 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Atomantic Shield Bubble",
+        "id": "eea8-0631-64c6-16af",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "rules": [
+          {
+            "name": "Atomantic Shield Bubble",
+            "id": "2f91-8a75-4da9-206e",
+            "description": "Models withing 3\" of this model have a 5+ **Invulnerable save** against **shooting attacks**",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Sonic Shriekers",
+        "id": "5ef4-3716-ee69-b953",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4e18-adcb-b563-eef8",
+                "childName": "Emperor's Children",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Sonic Shriekers",
+            "id": "6f38-4e18-f8f1-049d",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this model charges or is charged for the rest of the turn all **enemy units locked in combat** with this model or its unit suffer -1 **hit rolls** unless its immune to **Fear (X)**",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sub-sonic Pulser",
+        "id": "f0f4-b261-7945-3915",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4e18-adcb-b563-eef8",
+                "childName": "Emperor's Children",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Sub-sonic Pulser",
+            "id": "7f5b-e0c9-223c-fecc",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model and its unit are immune to the negative **BS** and **leadership** modifiers due to **night fighting**",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sonic Lance",
+        "id": "f299-4107-14c2-55cd",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "8381-7f98-cc12-2f7f", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Assault X",
+            "id": "5d16-2938-7ba1-f0d2",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "86e4-b84d-291a-0535",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Pinning", "id": "c451-5929-06ea-83ad", "hidden": false, "targetId": "1179-ed7c-7486-34ff", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4e18-adcb-b563-eef8",
+                "childName": "Emperor's Children",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Sonic Lance",
+            "id": "6441-b16f-0f30-2013",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "2", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "-", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Breaching (6+), Pinning", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Sonic", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Warsmith",
+        "id": "9fb0-8234-f3e7-bb5e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Cortex Controller",
+            "id": "0661-7b65-d4a5-4121",
+            "hidden": false,
+            "import": true,
+            "targetId": "3102-ecd9-a907-3487",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "30cd-f025-c610-d7a5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "c2a4-7891-9b66-29ce", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Servo-arm",
+            "id": "d579-79f3-6b1a-50a1",
+            "hidden": false,
+            "import": true,
+            "targetId": "d244-85aa-4770-43f9",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "3656-7d02-dcbf-429a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "e864-a142-af38-2a87", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Battlesmith (X)",
+            "id": "5ad0-c840-0278-b171",
+            "hidden": false,
+            "targetId": "6683-8d1b-e5a9-8dee",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3+"}]
+          },
+          {"name": "Master of Automata", "id": "7557-49d3-4344-cac3", "hidden": false, "targetId": "9f13-b4fb-02cd-f65a", "type": "profile"}
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "name", "scope": "model-self", "type": "set", "value": "Warsmith"},
+          {"affects": "self.entries.recursive", "field": "name", "scope": "model-self", "type": "set", "value": "Warsmith"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "201d-65a0-1e8a-2aeb",
+                "childName": "Iron Warriors",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
       }
     ]
   }

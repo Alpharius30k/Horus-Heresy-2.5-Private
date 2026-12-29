@@ -544,6 +544,34 @@
         "typeId": "49eb-358f-9832-ca84",
         "typeName": "Abilities",
         "characteristics": [{"name": "Description", "$text": "This model has X number of **Access Points**. ", "typeId": "1d60-d852-d45b-b982"}]
+      },
+      {
+        "name": "Master of Automata",
+        "id": "9f13-b4fb-02cd-f65a",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This model can lead **AUTOMATA** units and gains **Fearless** but cant make **Reactions** as part of the unit. In addition the unit can ignore **Programmed Behavior provision**",
+            "typeId": "1d60-d852-d45b-b982"
+          }
+        ]
+      },
+      {
+        "name": "Cybernetica",
+        "id": "662d-5d5c-079b-f07e",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "- A **model/unit** with only this **Sub-Type** can ignore the effects of all **terrain** it passes over during ***movement**, including **vertical** and **impassable terrain** without penalty or restriction. However cant start or end its **movement** on **Impassable terrain** and must still take **dangerous terrain** test if it started or ended on them.\n- Models with this may never benefit from **Cover Save** of any kind",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
       }
     ],
     "sharedRules": [
@@ -1109,7 +1137,13 @@
       },
       {"name": "Dragon's Breath", "id": "4afb-7927-c195-a443", "description": "Use D6 instead of D3 for **Wall of Death**", "hidden": false},
       {"name": "Dreadnought Talon", "id": "cc63-09e6-9591-e09c", "hidden": false},
-      {"name": "Bitter Duty", "id": "25f1-b06b-74ba-5cec", "hidden": false}
+      {"name": "Bitter Duty", "id": "25f1-b06b-74ba-5cec", "hidden": false},
+      {
+        "name": "Rapid Tracking",
+        "id": "8418-7bd5-0c28-2cb2",
+        "description": "When this unit makes a **Intercept Advance Reaction**, this model can shoot all weapons equipped even if they are not **Defensive Weapon**.",
+        "hidden": false
+      }
     ],
     "sharedSelectionEntries": [
       {

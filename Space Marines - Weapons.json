@@ -8242,6 +8242,382 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Quad Accelertor Autocannon",
+        "id": "3a56-0f26-b1d5-4170",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "d206-d62c-a1e4-8423", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Exoshock (X)",
+            "id": "32fd-dc46-45fb-d7b5",
+            "hidden": false,
+            "targetId": "0bb0-6d78-86f8-b2cd",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Heavy X",
+            "id": "ba01-22c3-cd02-58d9",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "8"}]
+          },
+          {
+            "name": "Rending (X)",
+            "id": "2699-35ee-a6d7-373e",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Skyfire", "id": "b67f-8547-d1d9-69a5", "hidden": false, "targetId": "fba3-f267-88ba-c27a", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Quad Accelerator autocannon",
+            "id": "fae6-4e19-4823-c746",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "7", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 10, Skyfire, Rending (6+), Exoshock (6+)", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Auto", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Phoenix Rapier",
+        "id": "a7e6-875f-36e0-7832",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "8f6a-c913-3a95-7bf0", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "cf7d-4b61-e9a8-68ef",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Rending (X)",
+            "id": "524b-e520-d29f-48ee",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Phoenix Rapier",
+            "id": "d6f0-76bb-b0ca-a040",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Murderous Strike (6+), Rending (6+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Phoenix Power Spear",
+        "id": "a885-5d0e-de87-833a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "fe6c-ea72-e330-338f", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "289c-0fc2-2d52-4bb2",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "5fa8-f5bd-ab87-0929",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Reach (X)",
+            "id": "a5e1-7bf6-7ed5-9b9c",
+            "hidden": false,
+            "targetId": "bdcc-6a19-7072-7076",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Two-Handed", "id": "78c1-99b1-7a39-b332", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Phoenix Power Spear",
+            "id": "b723-3106-c5e8-62dd",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Murderous Strike (6+), Breaching (6+), Reach (1), Two-Handed", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Graviton Mace",
+        "id": "3658-d6ca-a845-1dda",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "880a-ff11-26cb-a8f4", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [{"name": "Haywire", "id": "10be-5386-e099-a451", "hidden": false, "targetId": "311c-8044-c0ad-5a53", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Graviton Mace",
+            "id": "c7fd-3cc4-f23a-7d91",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "0", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Haywire", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Graviton, Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Graviton Crusher",
+        "id": "f9b6-5a82-1ec2-c70c",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "a554-83a7-7f59-2116", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {"name": "Unwieldy", "id": "5a79-b975-bb1d-8b10", "hidden": false, "targetId": "bb4c-a52c-9605-2b4e", "type": "rule"},
+          {"name": "Two-Handed", "id": "0832-3aa4-f33d-cc95", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"},
+          {"name": "Haywire", "id": "300c-41bc-8f87-3d08", "hidden": false, "targetId": "311c-8044-c0ad-5a53", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Graviton Crusher",
+            "id": "08b4-8a05-5c80-461c",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Unwieldy, Two-Handed, Haywire", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Graviton, Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Graviton Maul",
+        "id": "db03-06ab-b7fb-105e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "b3ec-5f15-fa2a-1b81", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Brutal (X)",
+            "id": "ae7a-48ef-35a5-deac",
+            "hidden": false,
+            "targetId": "fa64-7c6c-b4a5-b978",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "Haywire", "id": "5b19-10ae-1c07-64c3", "hidden": false, "targetId": "311c-8044-c0ad-5a53", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Graviton Maul",
+            "id": "5cb7-d6eb-2c47-1f07",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Brutal (2), Haywire", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Graviton, Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shrapnel Pistol",
+        "id": "d3bc-2c87-3dae-8e22",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "5b70-fe51-8539-dcc3", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Pistol X",
+            "id": "f64a-4de2-bf97-3b2b",
+            "hidden": false,
+            "targetId": "a1b7-a84b-9cf2-324b",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Pinning", "id": "e7e7-ca76-c0df-5073", "hidden": false, "targetId": "1179-ed7c-7486-34ff", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Shrapnel Pistol",
+            "id": "f5ed-b23d-acc6-611d",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "-", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Pistol 1, Pinning", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gravis Shrapnel Cannon",
+        "id": "4273-245e-a7c8-166d",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "e1cc-bab1-b5e2-5ef5", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Heavy X",
+            "id": "7f0a-eecc-eba2-1633",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5"}]
+          },
+          {"name": "Pinning", "id": "3c9c-a5ea-ff95-3630", "hidden": false, "targetId": "1179-ed7c-7486-34ff", "type": "rule"},
+          {"name": "Twin-linked", "id": "db46-d034-b5ff-d0a9", "hidden": false, "targetId": "fee2-c10f-23e9-e9cc", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Gravis Shrapnel Cannon",
+            "id": "dbc9-de6a-fe0c-5330",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "5", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 5, Twin-linked, Pinning", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shrapnel Cannon",
+        "id": "42fb-402c-f918-269a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "cd51-1abc-7dd0-7779", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Heavy X",
+            "id": "24df-b8b6-fedc-1f5d",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          },
+          {"name": "Pinning", "id": "899c-0e2e-b442-709c", "hidden": false, "targetId": "1179-ed7c-7486-34ff", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Shrapnel Cannon",
+            "id": "15be-dac2-0cf5-684e",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "5", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "6", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 4, Pinning", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shrapnel Bolter",
+        "id": "baeb-abbc-a3a0-adb1",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "6965-fd59-2c22-1b49", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {"name": "Rapid Fire", "id": "a797-0c9d-6cda-3e93", "hidden": false, "targetId": "3f19-27ec-399e-f78f", "type": "rule"},
+          {"name": "Pinning", "id": "db5d-f6c3-a83c-c33a", "hidden": false, "targetId": "1179-ed7c-7486-34ff", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Shrapnel Bolter",
+            "id": "50ad-d0a8-76f6-caca",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Rapid Fire, Pinning", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -8253,6 +8629,7 @@
           {
             "name": "Incendiary",
             "id": "48e8-7569-fec3-da06",
+            "collective": true,
             "hidden": false,
             "import": true,
             "type": "upgrade",
@@ -8262,6 +8639,7 @@
           {
             "name": "Shatter",
             "id": "d7fc-0a1f-5b34-427c",
+            "collective": true,
             "hidden": false,
             "import": true,
             "type": "upgrade",
@@ -8271,6 +8649,7 @@
           {
             "name": "Splinter",
             "id": "9871-5099-1530-521c",
+            "collective": true,
             "hidden": false,
             "import": true,
             "type": "upgrade",

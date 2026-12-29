@@ -121,7 +121,17 @@
         "import": true,
         "targetId": "31fb-a0c2-2cdc-2b34",
         "type": "selectionEntry"
-      }
+      },
+      {
+        "name": "Araknae Quad Accelerator Platform",
+        "id": "5cd2-cf66-702c-a1e0",
+        "hidden": false,
+        "import": true,
+        "targetId": "2af8-dedc-a26c-a596",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Assault Squad", "id": "cadd-4151-fa77-72d5", "hidden": false, "import": true, "targetId": "e21c-aa6e-802d-a49b", "type": "selectionEntry"},
+      {"name": "Legion Breacher Squad", "id": "8465-4cba-e0bf-9d0a", "hidden": false, "import": true, "targetId": "94bd-7065-eeda-43af", "type": "selectionEntry"}
     ]
   }
 }
