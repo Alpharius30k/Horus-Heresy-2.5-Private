@@ -31,7 +31,12 @@
       {"name": "Unit Sub-Type: Lumbering", "id": "e706-4efb-74f4-76f0", "hidden": false},
       {"name": "Unit Sub-Type: Character", "id": "a038-dc7d-abdb-d89d", "hidden": false},
       {"name": "Unit Sub-Type: Unique", "id": "d632-c73e-decc-3a55", "hidden": false},
-      {"name": "Unit Sub-Type: Cybernetica", "id": "a94b-fab4-93a7-bb85", "hidden": false}
+      {"name": "Unit Sub-Type: Cybernetica", "id": "a94b-fab4-93a7-bb85", "hidden": false},
+      {"name": "Unit Sub-Type: Skirmish", "id": "552b-6f54-76b5-b437", "hidden": false},
+      {"name": "Unit Sub-Type: Bombard", "id": "0165-9cdb-ec5b-b219", "hidden": false},
+      {"name": "Unit Sub-Type: Reinforced", "id": "3467-67eb-4de1-9c34", "hidden": false},
+      {"name": "Unit Sub-Type: Corrupted", "id": "9a2f-7431-95f2-cc85", "hidden": false},
+      {"name": "Unit Sub-Type: Psy-Automata", "id": "6777-ae89-4d73-4cd2", "hidden": false}
     ],
     "costTypes": [{"name": "Points", "id": "568f-e27e-6992-5f7e", "defaultCostLimit": -1}],
     "profileTypes": [

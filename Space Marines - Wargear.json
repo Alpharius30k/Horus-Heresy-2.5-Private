@@ -1872,6 +1872,177 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Lords of Murder",
+        "id": "4e78-a256-adec-6ee4",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Bloody Murder", "id": "9784-f5d7-4405-883b", "hidden": false, "targetId": "904b-e3b0-fa94-7800", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "460c-dc9e-adab-b126",
+                "childName": "Night Lords",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prey Sight",
+        "id": "b3a3-115b-9472-7814",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Night Vision", "id": "3cc4-1705-23b1-4f57", "hidden": false, "targetId": "5244-551e-f4ec-a201", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "460c-dc9e-adab-b126",
+                "childName": "Night Lords",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trophies of Judgement",
+        "id": "94b7-3429-be3a-ae27",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "460c-dc9e-adab-b126",
+                "childName": "Night Lords",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Trophies of Judgement",
+            "id": "a73a-877d-d303-1095",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model gains **Fear (1)** or if it already has it then improve it by 1\n\n[THIS SHOULD BE ALREADY APPLIED]",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Beserker",
+        "id": "8882-870d-edd7-8088",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 12,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Ravening Madmen", "id": "59cb-abb3-41ad-7bbc", "hidden": false, "targetId": "b5cd-c70f-637c-7188", "type": "profile"}],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "645f-3e2d-efa2-0aac", "scope": "model-self", "type": "increment", "value": 1},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "3d5a-925e-70f1-34df",
+                "childName": "World Eaters",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Toxin Bombs",
+        "id": "a843-e2a3-b26c-2bdc",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "e6f4-13c7-05a5-cef5",
+                "childName": "Death Guard",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Toxin Bombs",
+            "id": "2a72-abf9-b8e8-3b5f",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this model's unit is charged roll a D6 for each model in the charging unit. For each 1 that unit suffers 1 **wound** that can only be saved via **Invulnerable Saves**.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
       }
     ]
   }

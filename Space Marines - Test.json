@@ -131,7 +131,18 @@
         "type": "selectionEntry"
       },
       {"name": "Legion Assault Squad", "id": "cadd-4151-fa77-72d5", "hidden": false, "import": true, "targetId": "e21c-aa6e-802d-a49b", "type": "selectionEntry"},
-      {"name": "Legion Breacher Squad", "id": "8465-4cba-e0bf-9d0a", "hidden": false, "import": true, "targetId": "94bd-7065-eeda-43af", "type": "selectionEntry"}
+      {"name": "Legion Breacher Squad", "id": "8465-4cba-e0bf-9d0a", "hidden": false, "import": true, "targetId": "94bd-7065-eeda-43af", "type": "selectionEntry"},
+      {"name": "Legion Despoiler Squad", "id": "a716-9b4e-9d80-9dae", "hidden": false, "import": true, "targetId": "773a-68df-c62a-3b36", "type": "selectionEntry"},
+      {
+        "name": "Legion Reconnaissance Squad",
+        "id": "16bc-14e8-fcea-9e2f",
+        "hidden": false,
+        "import": true,
+        "targetId": "230d-f49c-7f37-887d",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Scout Squad", "id": "b2fe-833c-a122-ec36", "hidden": false, "import": true, "targetId": "afa6-c27c-5152-6734", "type": "selectionEntry"},
+      {"name": "Legion Tactical Squad", "id": "a630-eeb4-80ef-5dfa", "hidden": false, "import": true, "targetId": "6e02-9b69-b644-6bce", "type": "selectionEntry"}
     ]
   }
 }

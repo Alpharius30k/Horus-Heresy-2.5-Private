@@ -8618,6 +8618,966 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Chainblade",
+        "id": "151d-139f-cfec-8431",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "2614-7ca0-ce37-dec0", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "8e47-919f-9753-4729",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Shred", "id": "dac9-b805-b4fe-9c2a", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Chainblade",
+            "id": "e7ed-9dd3-5f04-b417",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "1", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Shred, Breaching (6+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Escaton Power Claw",
+        "id": "2998-732c-885b-f562",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "bffd-efa4-e3e2-5859", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "4fff-180a-874a-2312",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Specialist Weapon", "id": "8a35-d13c-3395-a56d", "hidden": false, "targetId": "a69e-73a0-b3b7-c28e", "type": "rule"},
+          {"name": "Shred", "id": "f92e-ba5a-546c-08d3", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"},
+          {"name": "Unwieldy", "id": "d7b6-5045-f6f3-2cc1", "hidden": false, "targetId": "bb4c-a52c-9605-2b4e", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Escaton Power Claw",
+            "id": "53b6-f6e3-4edf-344f",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Shred, Murderous Strike (6+), Unwieldy, Specialist Weapon", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Headsman's axe",
+        "id": "c1ae-cc79-f367-bc91",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "792a-f000-c79e-1f68", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "1d2b-470d-6328-6cfc",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Shred", "id": "56fc-4a3d-adbd-e060", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"},
+          {"name": "Two-Handed", "id": "dce2-035c-90c7-4f03", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Headsman's Axe",
+            "id": "1f6e-f6a0-32a3-2e98",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Two-handed, Shred, Breaching (6+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chainglaive",
+        "id": "632a-7239-a374-c6e5",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "8ae1-24f8-3c40-e3a5", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "fe28-aa71-5195-f655",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Shred", "id": "4483-cd1e-84d9-f092", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"},
+          {"name": "Two-Handed", "id": "e8c6-731c-9566-b0b2", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Chainglaive",
+            "id": "ffa9-3356-04ba-3ae1",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Two-handed, Shred, Breaching (6+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Meteor Hammer",
+        "id": "5382-0cc8-aeeb-5b8a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 12,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "32ab-ebc7-b88e-2e97", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {"name": "Two-Handed", "id": "4d5e-ff19-619b-b4a2", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"},
+          {
+            "name": "Reach (X)",
+            "id": "acf8-afe2-7350-e2f8",
+            "hidden": false,
+            "targetId": "bdcc-6a19-7072-7076",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "d7aa-6e76-259e-ce07",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Meteor Hammer",
+            "id": "f0ba-fd23-8f39-7914",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Two-handed, Reach (1), Breaching (5+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Excoriator Chainaxe",
+        "id": "6381-d6ce-410c-a396",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 12,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "ea79-56c2-393e-5d4d", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "a5a0-2628-c7cd-fc34",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          },
+          {"name": "Unwieldy", "id": "eb17-bd92-b2d2-d5e3", "hidden": false, "targetId": "bb4c-a52c-9605-2b4e", "type": "rule"},
+          {"name": "Shred", "id": "bdf0-3599-3654-a821", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"},
+          {"name": "Two-Handed", "id": "9261-1407-8301-3e90", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Excoriator Chainaxe",
+            "id": "4909-be6c-d1fe-c18e",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Two-Handed, Shred, Murderous Strike (5+), Unwieldy", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Falaz blade",
+        "id": "5020-d399-28b8-1773",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 12,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "0d0a-d22d-ad07-0b39", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Rending (X)",
+            "id": "9115-6599-aa3c-153e",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          },
+          {
+            "name": "Duellist's Edge (X)",
+            "id": "d238-9d3c-954c-ba0e",
+            "hidden": false,
+            "targetId": "308c-dfc4-3096-1cde",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Specialist Weapon", "id": "92e4-8265-62c1-cac4", "hidden": false, "targetId": "a69e-73a0-b3b7-c28e", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Falaz blade",
+            "id": "a31d-6b9a-4920-97ff",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "1", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Specialist Weapons, Rending (4+), Duelist's Edge (1)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Barb-hook lash",
+        "id": "6423-9b75-4669-994c",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 12,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "781c-b61d-8a80-a861", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {"name": "Two-Handed", "id": "ce5e-86c1-0634-5747", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"},
+          {
+            "name": "Rending (X)",
+            "id": "8107-d08e-a273-3821",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Reach (X)",
+            "id": "7090-4fa9-5a92-5195",
+            "hidden": false,
+            "targetId": "bdcc-6a19-7072-7076",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Fleshbane", "id": "682e-a469-cae2-ffab", "hidden": false, "targetId": "ec27-e638-859d-d024", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Barb-hook lash",
+            "id": "41ca-9ebb-87e2-14ee",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "0", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Two-Handed, Fleshbane, Reach (1), Rending (6+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alchem Pistol",
+        "id": "7b90-912b-aa41-470f",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "7832-f347-12d6-394e", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Pistol X",
+            "id": "4560-b251-1f2c-af63",
+            "hidden": false,
+            "targetId": "a1b7-a84b-9cf2-324b",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Fleshbane", "id": "7024-aa5a-8e0c-db6f", "hidden": false, "targetId": "ec27-e638-859d-d024", "type": "rule"},
+          {"name": "Gets Hot", "id": "7727-47fa-53cc-e16d", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {"name": "Template", "id": "68bf-82a0-bd31-7d0c", "hidden": false, "targetId": "cb49-1b83-c42b-4553", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Alchem Pistol",
+            "id": "8fb5-e7f7-d089-462e",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "3", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "-", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Pistol 1, Fleshbane, Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Flame", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alchem Flamer",
+        "id": "9dfe-71ec-f8d5-b93a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "da46-e523-e423-1ed1", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Assault X",
+            "id": "b253-a390-84ee-69f2",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Fleshbane", "id": "fa14-3d7b-522a-3b07", "hidden": false, "targetId": "ec27-e638-859d-d024", "type": "rule"},
+          {"name": "Gets Hot", "id": "664a-0e9e-0060-1c8d", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {"name": "Template", "id": "3e3b-44f3-4d01-98f7", "hidden": false, "targetId": "cb49-1b83-c42b-4553", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Alchem Flamer",
+            "id": "c69f-0c85-2e3d-4e5e",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Fleshbane, Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Flame", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alchem combi-flamer",
+        "id": "d3d8-9811-4508-ebb2",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "8c95-4c62-65f8-11fa", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Assault X",
+            "id": "c8e8-7d7d-a6b4-f004",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Fleshbane", "id": "f025-f189-7dbd-bef7", "hidden": false, "targetId": "ec27-e638-859d-d024", "type": "rule"},
+          {"name": "Gets Hot", "id": "8b22-d38a-cdd9-db58", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {"name": "Template", "id": "7253-e636-8aa7-706f", "hidden": false, "targetId": "cb49-1b83-c42b-4553", "type": "rule"},
+          {"name": "Rapid Fire", "id": "5ccf-9d24-fde5-04ed", "hidden": false, "targetId": "3f19-27ec-399e-f78f", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "➤ Alchem Flamer - Secondary",
+            "id": "bec8-f4ec-a12b-a048",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Fleshbane, Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Flame", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          },
+          {
+            "name": "➤ Bolter - Primary",
+            "id": "98b5-50de-2124-0000",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Rapid Fire", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heavy Alchem Flamer",
+        "id": "a2dd-7f4b-154b-c0ed",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "e786-b20c-555e-5b2e", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Assault X",
+            "id": "63a6-00f6-8224-fd4e",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Fleshbane", "id": "8f1b-9c6f-96d2-5f08", "hidden": false, "targetId": "ec27-e638-859d-d024", "type": "rule"},
+          {"name": "Gets Hot", "id": "91e6-9b2c-6124-656e", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {"name": "Template", "id": "279a-09eb-801f-b928", "hidden": false, "targetId": "cb49-1b83-c42b-4553", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Heavy Alchem Flamer",
+            "id": "0adb-d298-8439-5ef6",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "5", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Fleshbane, Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Flame", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alchem Cannon",
+        "id": "9b86-c506-c45a-95eb",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "2319-5050-bd2a-371a", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Heavy X",
+            "id": "e08c-8c61-5046-db3c",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Fleshbane", "id": "7cbd-f500-7082-70b6", "hidden": false, "targetId": "ec27-e638-859d-d024", "type": "rule"},
+          {"name": "Gets Hot", "id": "c5f8-7f78-28ae-7706", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {"name": "Template", "id": "3d78-9a7b-a923-8f09", "hidden": false, "targetId": "cb49-1b83-c42b-4553", "type": "rule"},
+          {
+            "name": "Torrent (X\")",
+            "id": "74d7-c0a2-2a1b-9b87",
+            "hidden": false,
+            "targetId": "e5d9-c07b-af9f-8b17",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "18"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Alchem Cannon",
+            "id": "26e7-46fa-9c49-8b84",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Fleshbane, Gets Hot, Template (18\")", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Flame", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Power Scythe",
+        "id": "c261-f097-6737-f79d",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "260b-a075-ffc3-9999", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Reaping Blow (X)",
+            "id": "bbdb-9458-9511-34f3",
+            "hidden": false,
+            "targetId": "41a2-945d-ed22-00ab",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Rending (X)",
+            "id": "23a2-a986-8a29-64f8",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Two-Handed", "id": "71aa-2985-0223-7ec9", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Power Scythe",
+            "id": "c954-8ab8-de51-3cee",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Rending (6+), Two-handed, Reaping Blow (1)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Æther-fire Pistol",
+        "id": "52d8-6453-088c-b464",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 15,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "789d-79a6-90ff-30a2", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Rending (X)",
+            "id": "7063-079f-f56d-bc3f",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Pistol X",
+            "id": "820a-da91-a520-a7b6",
+            "hidden": false,
+            "targetId": "a1b7-a84b-9cf2-324b",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Achean Force", "id": "26d2-6d98-4a35-9f8f", "hidden": false, "targetId": "f6f7-8bd0-c84b-a502", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Æther-fire Pistol",
+            "id": "605f-8507-7321-3396",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Pistol 1, Rending (6+), Achean Force", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Plasma, Force", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Æther-fire Blaster",
+        "id": "3b60-eb08-8e9f-bcb4",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 15,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "eefe-32ed-da85-25cd", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Rending (X)",
+            "id": "7ba4-34e8-1023-6277",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Assault X",
+            "id": "ad0d-1815-a1c9-3965",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "Achean Force", "id": "52fe-8e5d-d0e5-c6ea", "hidden": false, "targetId": "f6f7-8bd0-c84b-a502", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Æther-fire Blaster",
+            "id": "c611-58a1-b1fe-79c5",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 2, Rending (6+), Achean Force", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Plasma, Force", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Æther-fire Cannon",
+        "id": "1c3b-95e2-c83b-3c13",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 15,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "44b5-ef83-b099-3443", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Rending (X)",
+            "id": "c041-cca3-cd01-c035",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Heavy X",
+            "id": "e8ed-27e9-e107-1d21",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Achean Force", "id": "79d1-51bf-1b56-58f0", "hidden": false, "targetId": "f6f7-8bd0-c84b-a502", "type": "rule"},
+          {
+            "name": "Blast (X\")",
+            "id": "dc77-be2b-84f0-d2b8",
+            "hidden": false,
+            "targetId": "0d25-1829-dfdc-2b11",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Æther-fire Cannon",
+            "id": "a953-b024-220e-483f",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Rending (6+), Achean Force, Blast (3\")", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Plasma, Force", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Æther-fire Magna-cannon",
+        "id": "f6a5-4d89-0dd5-8683",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 15,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "35c5-e7a4-4c0f-e2d1", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Rending (X)",
+            "id": "5719-9bdd-a50a-0b3e",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {
+            "name": "Heavy X",
+            "id": "bdbf-6426-1ec7-d16c",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Achean Force", "id": "619b-eede-e9e0-88b0", "hidden": false, "targetId": "f6f7-8bd0-c84b-a502", "type": "rule"},
+          {
+            "name": "Blast (X\")",
+            "id": "b199-b70d-5fbe-83da",
+            "hidden": false,
+            "targetId": "0d25-1829-dfdc-2b11",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5"}, {"arg": "X", "field": "name", "type": "prepend", "value": "Large"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Æther-fire Magna-cannon",
+            "id": "369a-59f7-e689-9d8c",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Rending (6+), Achean Force, Large Blast (5\")", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Plasma, Force", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Asphyx Bolt Pistol",
+        "id": "c70d-c3d7-5368-96d6",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "99ef-6450-4513-c396", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {"name": "Shred", "id": "0d6b-1ffa-1b24-f018", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"},
+          {
+            "name": "Pistol X",
+            "id": "99ef-c2e8-9bf8-541c",
+            "hidden": false,
+            "targetId": "a1b7-a84b-9cf2-324b",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Asphyx Bolt Pistol",
+            "id": "f9cd-d394-ca31-39f1",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Pistol 1, Shred", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Asphyx Bolter",
+        "id": "ef83-d63d-b7b7-b523",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "640a-d9a3-cd61-d500", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {"name": "Rapid Fire", "id": "17e6-7919-408d-8958", "hidden": false, "targetId": "3f19-27ec-399e-f78f", "type": "rule"},
+          {"name": "Shred", "id": "5834-d3ee-bb85-f106", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Asphyx Bolter",
+            "id": "cc84-1981-3d14-c5c5",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Rapid Fire, Shred", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Asphyx Bolt Cannon",
+        "id": "c8f3-3286-5056-9e07",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "5447-1fc0-5b8e-2f60", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {"name": "Shred", "id": "2880-ada6-f2fd-998e", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"},
+          {
+            "name": "Heavy X",
+            "id": "e080-62bc-af51-1032",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Asphyx Bolt Cannon",
+            "id": "033d-66f9-0875-13a5",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 4, Shred", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Achea Force Sword",
+        "id": "f59d-08cc-4881-9fe6",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "d61c-7cd2-323f-acf3", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {"name": "Achean Force", "id": "84b6-71c9-379a-e1dd", "hidden": false, "targetId": "f6f7-8bd0-c84b-a502", "type": "rule"},
+          {
+            "name": "Rending (X)",
+            "id": "7935-e3d6-64d9-8467",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Achea Force Sword",
+            "id": "db56-86ce-4950-9cbe",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "0", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Rending (6+), Achean Force", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Force", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Achea Force Axe",
+        "id": "dbd5-0c99-e3bd-2ba1",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "7890-e0c0-ad7c-9ec0", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {"name": "Unwieldy", "id": "1b89-675b-9d18-a14f", "hidden": false, "targetId": "bb4c-a52c-9605-2b4e", "type": "rule"},
+          {"name": "Achean Force", "id": "512f-b003-310a-b2d4", "hidden": false, "targetId": "f6f7-8bd0-c84b-a502", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Achea Force Axe",
+            "id": "9497-3e47-cd9d-c90d",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "1", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Unwieldy, Achean Force", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Force", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Achea Force Maul",
+        "id": "79d7-c892-bf5c-ba8e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 14,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "bd22-368d-c907-a61d", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [{"name": "Achean Force", "id": "2203-35b1-4530-f496", "hidden": false, "targetId": "f6f7-8bd0-c84b-a502", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Achea Force Maul",
+            "id": "e7c3-787b-be38-5f0c",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Achean Force", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Force", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [

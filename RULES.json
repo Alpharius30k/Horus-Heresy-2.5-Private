@@ -572,6 +572,86 @@
             "typeId": "d594-bf42-a948-c620"
           }
         ]
+      },
+      {
+        "name": "Bloody Murder",
+        "id": "904b-e3b0-fa94-7800",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "If a unit where every model has this ability makes a charge against a **Pinned** or **Falling Back** add 1 to the **charge roll** and if successful then all models in this unit gain +1 **attacks** for the duration of the turn.",
+            "typeId": "1d60-d852-d45b-b982"
+          }
+        ]
+      },
+      {
+        "name": "Ravening Madmen",
+        "id": "b5cd-c70f-637c-7188",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "1d60-d852-d45b-b982"}]
+      },
+      {
+        "name": "Skirmish",
+        "id": "11aa-f0d0-4169-4daa",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "While every model in a unit has this:\n- It has a unit coherency of 3\"\n- Add 1 to cover saves to a maximum of 2+",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Bombard",
+        "id": "7088-9697-de91-3f95",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This model can shoot **Ordnance** weapons while at **Combat speed** and can fire weapons normally however can only fire 1 **defensive weapon** when at **crusing speed**",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Reinforced",
+        "id": "03f2-5cf0-13b6-989e",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This model can ignore **Crew Shaken** result on **VDT** and does not need to make **snap shooting** due to **Crew Stunned** on **VDT**",
+            "typeId": "d594-bf42-a948-c620"
+          }
+        ]
+      },
+      {
+        "name": "Corrupted",
+        "id": "171d-30d4-b09c-584a",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Psy-Automata",
+        "id": "2d9b-bfa4-28c8-75b0",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "\n", "typeId": "d594-bf42-a948-c620"}]
       }
     ],
     "sharedRules": [
@@ -1142,6 +1222,12 @@
         "name": "Rapid Tracking",
         "id": "8418-7bd5-0c28-2cb2",
         "description": "When this unit makes a **Intercept Advance Reaction**, this model can shoot all weapons equipped even if they are not **Defensive Weapon**.",
+        "hidden": false
+      },
+      {
+        "name": "Achean Force",
+        "id": "f6f7-8bd0-c84b-a502",
+        "description": "If this model is a **psyker** it can make a **psychic test** for this weapon. If it fails nothing happens however if it passes add 2 to this weapons **strength**. You can only use the leadership of models in this unit that are not **attached** ",
         "hidden": false
       }
     ],
