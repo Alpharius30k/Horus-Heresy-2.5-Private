@@ -96,6 +96,31 @@
         "import": true,
         "targetId": "053d-266f-415e-b463",
         "type": "selectionEntry"
+      },
+      {"name": "Legion Saturnine Praetor", "id": "a54c-cf5e-539d-071c", "hidden": false, "import": true, "targetId": "3ce6-c39c-64cb-632e", "type": "selectionEntry"},
+      {
+        "name": "Legion Saturnine Terminator Squad",
+        "id": "a515-79e9-ad5d-f6b4",
+        "hidden": false,
+        "import": true,
+        "targetId": "8232-ff6e-e049-e73c",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Saturnine Centurion",
+        "id": "96b9-23df-14a5-e722",
+        "hidden": false,
+        "import": true,
+        "targetId": "d835-c2ba-fbcb-7ac2",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Saturnine Dreadnought",
+        "id": "1cb8-3cd4-7e8b-b3e6",
+        "hidden": false,
+        "import": true,
+        "targetId": "31fb-a0c2-2cdc-2b34",
+        "type": "selectionEntry"
       }
     ]
   }

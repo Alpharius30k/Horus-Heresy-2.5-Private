@@ -2472,7 +2472,7 @@
         "type": "upgrade",
         "categoryLinks": [{"name": "Ranged Weapon", "id": "8ff3-fc0a-57e0-7066", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
         "infoLinks": [
-          {"name": "Graviton Crusher", "id": "c9d6-5f6f-8b5e-5234", "hidden": false, "targetId": "9b2a-7341-781f-c5a8", "type": "rule"},
+          {"name": "Graviton Collapse", "id": "c9d6-5f6f-8b5e-5234", "hidden": false, "targetId": "9b2a-7341-781f-c5a8", "type": "rule"},
           {"name": "Torsion Crusher", "id": "b282-5b9f-64e7-ec84", "hidden": false, "targetId": "ec53-c46d-994f-3014", "type": "rule"},
           {
             "name": "Heavy X",
@@ -7692,6 +7692,553 @@
               {"name": "Armour Penitration", "$text": "1", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Heavy 2, Instant Death, Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
               {"name": "Type", "$text": "Disintegrator", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saturnine Concussive Hammer",
+        "id": "462b-43ac-a6ac-c894",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "1bc7-93e5-4828-a933", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {"name": "Unwieldy", "id": "ee9a-cf0e-c809-1a1d", "hidden": false, "targetId": "bb4c-a52c-9605-2b4e", "type": "rule"},
+          {
+            "name": "Brutal (X)",
+            "id": "71b0-a3cb-290c-f107",
+            "hidden": false,
+            "targetId": "fa64-7c6c-b4a5-b978",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          },
+          {
+            "name": "Concussive (X)",
+            "id": "fed1-1bf7-304d-3ca6",
+            "hidden": false,
+            "targetId": "e37f-c070-0781-1e38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Saturnine Concussive Hammer",
+            "id": "ab55-c638-929e-1a8f",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Brutal (3), Concussive (1), Unwieldy", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saturnine War Axe",
+        "id": "d798-eb4d-88fb-e74b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "2670-08f5-f26c-56a3", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Reaping Blow (X)",
+            "id": "5d6f-8844-24eb-4fac",
+            "hidden": false,
+            "targetId": "41a2-945d-ed22-00ab",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Saturnine War Axe",
+            "id": "8e0e-abaf-7381-5c6e",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "1", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Reaping Blow (2)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Plasma Bombard",
+        "id": "3945-ed9e-6a36-dbd0",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "a8f2-a5a3-f727-5112", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Blast (X\")",
+            "id": "e3bc-bc43-0cb4-058a",
+            "hidden": false,
+            "targetId": "0d25-1829-dfdc-2b11",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "746b-51ec-9ca8-570b",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          },
+          {"name": "Gets Hot", "id": "7f40-7103-0de5-6338", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {
+            "name": "Heavy X",
+            "id": "4427-c22a-5d0b-342c",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Barrage", "id": "eec4-b255-bbd5-9645", "hidden": false, "targetId": "4657-e8fa-2b87-899b", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Plasma Bombard",
+            "id": "1e8d-eef5-7f54-8292",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "7", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Blast (3\"), Breaching (4+), Get's Hot, Barrage", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Plasma", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Particle Shredder",
+        "id": "27ea-4024-2242-a6a2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "005b-70ee-9c95-1135", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "bcc8-4ae9-37c1-db9b",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Gets Hot", "id": "4c8f-5ae8-06ef-6cdb", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {
+            "name": "Assault X",
+            "id": "a504-129e-59e3-5d54",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Particle Shredder",
+            "id": "a5fa-9fb5-4bd5-f965",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "5", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Breaching (6+), Gets Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Particle", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Paired Power Fists",
+        "id": "7121-9951-8917-16f8",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "3cd4-1d3e-ef7e-aed4", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {"name": "Twin-linked", "id": "33ac-43ce-260d-a32e", "hidden": false, "targetId": "fee2-c10f-23e9-e9cc", "type": "rule"},
+          {"name": "Unwieldy", "id": "c12a-4b8d-b721-e6a4", "hidden": false, "targetId": "bb4c-a52c-9605-2b4e", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Paired Power Fists",
+            "id": "6692-051d-8dd1-38ba",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Unweildy, Twin-linked", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heavy Plasma Bombard",
+        "id": "1e3d-ad1d-c046-c68c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "bc2e-7a55-8751-b432", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "d7ce-df9a-012a-edac",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          },
+          {
+            "name": "Heavy X",
+            "id": "2fd5-49e3-a3ed-998f",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          },
+          {"name": "Gets Hot", "id": "0478-0c6a-a5dd-ab97", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {
+            "name": "Blast (X\")",
+            "id": "2f45-6da7-f271-9266",
+            "hidden": false,
+            "targetId": "0d25-1829-dfdc-2b11",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5"}, {"arg": "X", "field": "name", "type": "prepend", "value": "Large"}]
+          },
+          {
+            "name": "Heavy X",
+            "id": "fb3f-5263-3fbb-4564",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Barrage", "id": "e2e8-65ce-494a-2060", "hidden": false, "targetId": "4657-e8fa-2b87-899b", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "➤ Heavy Plasma Bombard - Sustained Fire",
+            "id": "c42d-0a7b-2433-8d7a",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "7", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 4, Breaching (4+)", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Plasma", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          },
+          {
+            "name": "➤ Heavy Plasma Bombard - Maximal Fire",
+            "id": "a6b9-b7ce-ab00-5c8b",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "8", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Breaching (4+), Large Blast (5\"), Get's Hot, Barrage", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Plasma", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Disintegration Cannon",
+        "id": "09e6-096a-dd1e-2fc7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "106a-c3f3-b5fe-2d55", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {"name": "Gets Hot", "id": "efdb-aa99-c808-6a28", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {"name": "Instant Death", "id": "bb12-ccba-7dfb-8983", "hidden": false, "targetId": "aa5f-6f38-3eb6-a730", "type": "rule"},
+          {
+            "name": "Heavy X",
+            "id": "5cff-c9d2-b560-4ffe",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "Twin-linked", "id": "792b-e55b-9935-d8e5", "hidden": false, "targetId": "fee2-c10f-23e9-e9cc", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Disintegration Cannon",
+            "id": "19f9-9053-0a12-1687",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "8", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 2, Twin-linked, Get's Hot, Instant Death", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Disitegrator", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Graviton Pulveriser",
+        "id": "67e9-ccfa-a3fb-e484",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "ecfe-1e64-a89a-aba3", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Concussive (X)",
+            "id": "98eb-8e23-67b6-6c66",
+            "hidden": false,
+            "targetId": "e37f-c070-0781-1e38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Heavy X",
+            "id": "abff-9afe-48d4-b001",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Blast (X\")",
+            "id": "5d98-3884-f764-b9a7",
+            "hidden": false,
+            "targetId": "0d25-1829-dfdc-2b11",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5"}, {"arg": "X", "field": "name", "type": "prepend", "value": "Large"}]
+          },
+          {"name": "Torsion Crusher", "id": "b9ee-4b03-b255-1b6c", "hidden": false, "targetId": "ec53-c46d-994f-3014", "type": "rule"},
+          {"name": "Graviton Collapse", "id": "d91f-a854-cc58-089d", "hidden": false, "targetId": "9b2a-7341-781f-c5a8", "type": "rule"},
+          {"name": "Ignores Cover", "id": "b519-cc32-2874-c96e", "hidden": false, "targetId": "8dfd-ae27-39ff-c289", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Graviton Pulveriser",
+            "id": "715a-dc13-08ae-3678",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "†", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Large Blast (5\"), Graviton Collapse, Torsion Crusher, Ignores Cover, Concussive (1)", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Graviton", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inversion Beamer",
+        "id": "07b7-0f81-df82-a384",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "66f9-1cfb-8ab6-3b0e", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Blast (X\")",
+            "id": "ab1a-7a60-402a-5e8a",
+            "hidden": false,
+            "targetId": "0d25-1829-dfdc-2b11",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5"}, {"arg": "X", "field": "name", "type": "prepend", "value": "Large"}]
+          },
+          {
+            "name": "Heavy X",
+            "id": "dcc3-9fb8-4cfd-519e",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {
+            "name": "Heavy X",
+            "id": "2402-b858-4a2a-1a2f",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "➤ Inversion Beamer - <15\"",
+            "id": "c8bb-1736-6b74-830d",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "<15\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "8", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 2, Large Blast (5\")", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Conversion", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          },
+          {
+            "name": "➤ Inversion Beamer - 15\"-30\"",
+            "id": "858d-455f-8a31-2b9f",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"-30\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "7", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Large Blast (5\")", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Conversion", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Concussive Resonator",
+        "id": "04a1-05b0-66d1-78b5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "2869-c02a-c649-1a43", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Concussive (X)",
+            "id": "b011-2e1c-cbbc-3bd6",
+            "hidden": false,
+            "targetId": "e37f-c070-0781-1e38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {
+            "name": "Assault X",
+            "id": "e123-0bfd-1de2-e3fc",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "Gets Hot", "id": "a5a6-fad2-cc19-8ba7", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Concussive Resonator",
+            "id": "611b-8bd4-5475-e427",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 2, Concussive (2), Get's Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Concussive", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Photonic Incinerator",
+        "id": "4039-33a1-2392-64bd",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Assault X",
+            "id": "04dd-7548-ed22-9897",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Pinning", "id": "157f-3c0d-48f7-b55f", "hidden": false, "targetId": "1179-ed7c-7486-34ff", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Photonic Incinerator",
+            "id": "a0ac-05aa-5a19-0e5b",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Pinning", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Photon", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heavy Particle Shredder",
+        "id": "c079-11ee-8012-de27",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "38f4-65ca-82c9-d368",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Gets Hot", "id": "675e-987e-450f-883c", "hidden": false, "targetId": "317c-8480-e813-84ba", "type": "rule"},
+          {
+            "name": "Assault X",
+            "id": "7c19-5572-122c-1621",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Heavy Particle Shredder",
+            "id": "76f9-fd4b-758e-1346",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "7", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Breaching (6+), Get's Hot", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Particle", "typeId": "46d5-c242-387a-0d84"}
             ]
           }
         ]

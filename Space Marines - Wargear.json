@@ -1619,6 +1619,29 @@
             "characteristics": [{"name": "Description", "$text": "This model gains a 4+ **Invulnerable Saves** from **Dangerous Terrain** wounds.", "typeId": "0275-2ad4-2dfc-1d1c"}]
           }
         ]
+      },
+      {
+        "name": "Saturnine Teleportation Synchroniser",
+        "id": "a8d2-16d1-6b94-1c69",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Saturnine Teleportation Synchroniser",
+            "id": "5cc1-99eb-bc29-095f",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "You can re-roll the **scatter roll** when making a **deep strike assault** that includes this model.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
       }
     ]
   }

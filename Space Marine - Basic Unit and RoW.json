@@ -68,7 +68,13 @@
       {"name": "Terminator Cataphractii Squad", "id": "518c-172a-3a43-ea08", "hidden": false},
       {"name": "Terminator Tartaros Squad", "id": "8f3c-a5d7-2afa-9e40", "hidden": false},
       {"name": "Veteran Squad", "id": "0ba7-c746-6bc5-4736", "hidden": false},
-      {"name": "Fire Veteran Squad", "id": "8aa1-dcf2-8957-b3c7", "hidden": false}
+      {"name": "Fire Veteran Squad", "id": "8aa1-dcf2-8957-b3c7", "hidden": false},
+      {"name": "Saturnine", "id": "d92f-a6b4-bd68-c4a5", "hidden": false},
+      {"name": "Saturnine Praetor", "id": "80e0-b134-88b5-c8de", "hidden": false},
+      {"name": "Saturnine Terminator Squad", "id": "18b7-31e3-6ebd-252e", "hidden": false},
+      {"name": "Saturnine Centurion", "id": "699d-c443-df50-bf48", "hidden": false},
+      {"name": "Saturnine Command Squad", "id": "e6e1-615d-2fd6-87e4", "hidden": false},
+      {"name": "Saturnine Dreadnought", "id": "5564-1f83-ef6e-fd7e", "hidden": false}
     ],
     "sharedSelectionEntries": [
       {
@@ -8623,6 +8629,7 @@
                     "name": "Bayonet",
                     "id": "acce-0989-2ff9-c9b4",
                     "hidden": false,
+                    "constraints": [{"id": "8c5d-e6e9-ff9e-d069", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {
                         "name": "Bayonet",
@@ -9019,6 +9026,7 @@
                     "name": "Bayonet",
                     "id": "0382-3f70-6ba6-c4cc",
                     "hidden": false,
+                    "constraints": [{"id": "fce9-adb6-aa84-13c0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {
                         "name": "Bayonet",
@@ -9492,6 +9500,7 @@
                     "name": "Bayonet",
                     "id": "dcdf-fe91-08ee-12e2",
                     "hidden": false,
+                    "constraints": [{"id": "f807-3ba1-ab25-23e0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {
                         "name": "Bayonet",
@@ -9897,6 +9906,7 @@
                     "name": "Bayonet",
                     "id": "0aba-c620-46d8-15ca",
                     "hidden": false,
+                    "constraints": [{"id": "e6c8-f604-2056-ba6e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {
                         "name": "Bayonet",
@@ -9947,7 +9957,7 @@
                   {
                     "name": "Pistol",
                     "id": "d78b-2451-c850-efb5",
-                    "defaultSelectionEntryId": "fa91-8f92-9f21-95de",
+                    "defaultSelectionEntryId": "1ee5-562c-9157-0c03",
                     "hidden": false,
                     "constraints": [
                       {"id": "52c5-ff1a-5a38-4b87", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -9958,7 +9968,7 @@
                   {
                     "name": "Primary",
                     "id": "9d06-fd29-67b9-7a64",
-                    "defaultSelectionEntryId": "20dc-269b-4720-1a71",
+                    "defaultSelectionEntryId": "987a-0d36-86dc-a09e",
                     "hidden": false,
                     "constraints": [
                       {"id": "0f30-dd65-5a74-9c16", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -10165,6 +10175,1144 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Legion Saturnine Praetor",
+        "id": "3ce6-c39c-64cb-632e",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "HQ", "id": "1299-1976-c409-a731", "hidden": false, "primary": true, "targetId": "207e-9ef2-2a16-fb4a"},
+          {"name": "Compulsory HQ", "id": "24d3-ae81-446c-c4b5", "hidden": false, "primary": false, "targetId": "1f73-7879-6d5b-da7a"},
+          {"name": "Unit Type: INFANTRY", "id": "60eb-b037-37fc-c4fb", "hidden": false, "primary": false, "targetId": "d9d0-8f5d-0a3e-d5b1"},
+          {"name": "Unit Sub-Type: Heavy", "id": "534b-a833-d9fe-c3c4", "hidden": false, "primary": false, "targetId": "a192-797d-f120-0d04"},
+          {"name": "Unit Sub-Type: Character", "id": "9f70-9eca-4d2d-a201", "hidden": false, "primary": false, "targetId": "a038-dc7d-abdb-d89d"},
+          {"name": "Legion Astartes", "id": "e153-4975-5ae6-259b", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Saturnine", "id": "a755-97e1-9fe2-0f27", "hidden": false, "primary": false, "targetId": "d92f-a6b4-bd68-c4a5"},
+          {"name": "Terminator", "id": "8e6f-643c-be25-a369", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
+          {"name": "Saturnine Praetor", "id": "aefd-8db1-ddff-830e", "hidden": false, "primary": false, "targetId": "80e0-b134-88b5-c8de"},
+          {"name": "Master of the Legion", "id": "65de-3e77-cb37-0329", "hidden": false, "primary": false, "targetId": "046b-596c-2911-6cb7"}
+        ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 165}],
+        "entryLinks": [
+          {"name": "Warlord", "id": "2724-9d32-261a-b60e", "hidden": false, "import": true, "sortIndex": 1, "targetId": "17f4-7297-42a4-8a5e", "type": "selectionEntry"},
+          {"name": "Retinue", "id": "fa56-5468-dc76-8535", "hidden": false, "import": true, "targetId": "4228-7389-f56c-4402", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [
+          {"name": "Character", "id": "626e-e11c-cce9-680b", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"},
+          {"name": "Heavy", "id": "5de3-bd05-f191-03fb", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
+          {"name": "INFANTRY", "id": "0bb1-6b75-1bda-9151", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
+          {"name": "Independent Charecter", "id": "ca32-eec0-f274-7e47", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"},
+          {"name": "Relentless", "id": "df75-70c9-38b5-b2d5", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
+          {"name": "Deep Strike", "id": "2085-fd52-9fb9-a53a", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"},
+          {
+            "name": "Bulky (X)",
+            "id": "4806-38e7-71b6-6606",
+            "hidden": false,
+            "targetId": "3f97-f24b-9021-5052",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          },
+          {"name": "Stubborn", "id": "5dfe-5f66-f600-2484", "hidden": false, "targetId": "313a-aecc-e3f3-8800", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Legion Saturnine Praetor",
+            "id": "49c7-1926-ae71-d706",
+            "hidden": false,
+            "typeId": "e678-c8fe-a565-93c5",
+            "typeName": "Infantry",
+            "characteristics": [
+              {"name": "Movement", "$text": "5\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+              {"name": "Weapon Skill", "$text": "6", "typeId": "a0ba-c01d-fe3a-23f3"},
+              {"name": "Ballistic Skill", "$text": "5", "typeId": "4ba7-47e3-759a-1a7d"},
+              {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+              {"name": "Toughness", "$text": "5", "typeId": "aaf7-d7f2-1be3-7f0d"},
+              {"name": "Wounds", "$text": "5", "typeId": "df62-8307-9e6b-9242"},
+              {"name": "Inniative", "$text": "4", "typeId": "61c9-e4cb-715a-b5ea"},
+              {"name": "Attacks", "$text": "4", "typeId": "645f-3e2d-efa2-0aac"},
+              {"name": "Leadership", "$text": "10", "typeId": "0abd-4286-85ca-5d60"},
+              {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+              {"name": "Invulnerable Save", "$text": "4+", "typeId": "c306-61ec-2149-e58f"},
+              {"name": "Base Size", "$text": "50mm", "typeId": "8a2a-13bb-abf5-f67a"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "4f70-2c69-df66-db2d",
+            "collapsible": true,
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "1st weapon",
+                "id": "2ed1-3be2-f0dc-9899",
+                "defaultSelectionEntryId": "80bc-0501-a4ac-7f1e",
+                "hidden": false,
+                "constraints": [
+                  {"id": "1530-abca-4b47-50f9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7172-e97c-8b01-570a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Power fist",
+                    "id": "80bc-0501-a4ac-7f1e",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2a5e-b2cb-229e-772c",
+                    "type": "selectionEntry",
+                    "entryLinks": [
+                      {
+                        "name": "Plasma Blaster",
+                        "id": "c94d-5462-a349-7031",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "0747-439d-2e75-1339",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "79aa-e295-7e8d-b76c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      }
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Saturnine Concussive Hammer",
+                    "id": "9dea-23c0-add0-85ce",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "462b-43ac-a6ac-c894",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "2f75-0d86-56f2-083a", "field": "selections", "includeChildSelections": true, "scope": "model-self", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  }
+                ]
+              },
+              {
+                "name": "2nd weapon",
+                "id": "d9f1-a664-a66f-e678",
+                "defaultSelectionEntryId": "98b9-919a-e0c6-befa",
+                "hidden": false,
+                "constraints": [
+                  {"id": "4298-a8e8-804f-a2cf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c7bf-34a2-bb77-3806", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Saturnine Concussive Hammer",
+                    "id": "f3d0-5f41-bf89-4ca8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "462b-43ac-a6ac-c894",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "88a4-999e-769f-3ed3", "field": "selections", "includeChildSelections": true, "scope": "model-self", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Saturnine War Axe",
+                    "id": "98b9-919a-e0c6-befa",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d798-eb4d-88fb-e74b",
+                    "type": "selectionEntry",
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Saturnine Terminator Squad",
+        "id": "8232-ff6e-e049-e73c",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Heavy Support", "id": "4519-ccab-c51b-9d64", "hidden": false, "primary": true, "targetId": "649f-c7c4-9317-2f16"},
+          {"name": "Unit Type: INFANTRY", "id": "3682-d1a8-6cb2-0a75", "hidden": false, "primary": false, "targetId": "d9d0-8f5d-0a3e-d5b1"},
+          {"name": "Unit Sub-Type: Heavy", "id": "de68-703f-3e91-8ef2", "hidden": false, "primary": false, "targetId": "a192-797d-f120-0d04"},
+          {"name": "Legion Astartes", "id": "5cdc-91bf-acb6-1ec1", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Saturnine", "id": "c56b-8898-ea84-4d24", "hidden": false, "primary": false, "targetId": "d92f-a6b4-bd68-c4a5"},
+          {"name": "Terminator", "id": "bf8e-451e-5a0d-d8ab", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
+          {"name": "Saturnine Terminator Squad", "id": "4e59-87f3-75ab-7d3b", "hidden": false, "primary": false, "targetId": "18b7-31e3-6ebd-252e"}
+        ],
+        "infoLinks": [
+          {
+            "name": "Bulky (X)",
+            "id": "5373-da53-fc1e-2e8a",
+            "hidden": false,
+            "targetId": "3f97-f24b-9021-5052",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          },
+          {"name": "Relentless", "id": "6004-82e3-e563-36ae", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
+          {"name": "Heavy", "id": "ce3f-0808-7a8a-4ca1", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
+          {"name": "INFANTRY", "id": "53f1-d694-25a8-9b41", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
+          {"name": "Stubborn", "id": "de29-6deb-b55b-92aa", "hidden": false, "targetId": "313a-aecc-e3f3-8800", "type": "rule"},
+          {
+            "name": "Firing Protocols (X)",
+            "id": "bc4f-cd0c-87ce-6f2e",
+            "hidden": false,
+            "targetId": "74db-e553-3126-ca28",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Legion Saturnine Sergeant",
+            "id": "2a81-1930-e46d-9350",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Unit Sub-Type: Character", "id": "ea65-042d-6672-5c1c", "hidden": false, "primary": false, "targetId": "a038-dc7d-abdb-d89d"}],
+            "constraints": [
+              {"id": "24db-9bd0-c438-21bb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "72ac-f8b4-a93a-ef5c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 90}],
+            "infoLinks": [{"name": "Character", "id": "75ee-b7d6-3d18-ef8a", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
+            "profiles": [
+              {
+                "name": "Legion Saturnine Sergeant",
+                "id": "aeb7-1305-3de1-f710",
+                "hidden": false,
+                "typeId": "e678-c8fe-a565-93c5",
+                "typeName": "Infantry",
+                "characteristics": [
+                  {"name": "Movement", "$text": "5\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+                  {"name": "Weapon Skill", "$text": "4", "typeId": "a0ba-c01d-fe3a-23f3"},
+                  {"name": "Ballistic Skill", "$text": "4", "typeId": "4ba7-47e3-759a-1a7d"},
+                  {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+                  {"name": "Toughness", "$text": "5", "typeId": "aaf7-d7f2-1be3-7f0d"},
+                  {"name": "Wounds", "$text": "3", "typeId": "df62-8307-9e6b-9242"},
+                  {"name": "Inniative", "$text": "3", "typeId": "61c9-e4cb-715a-b5ea"},
+                  {"name": "Attacks", "$text": "3", "typeId": "645f-3e2d-efa2-0aac"},
+                  {"name": "Leadership", "$text": "9", "typeId": "0abd-4286-85ca-5d60"},
+                  {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+                  {"name": "Invulnerable Save", "$text": "4+", "typeId": "c306-61ec-2149-e58f"},
+                  {"name": "Base Size", "$text": "50mm", "typeId": "8a2a-13bb-abf5-f67a"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "30d2-27ab-2958-e7f5",
+                "hidden": false,
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": "4"}],
+                "selectionEntryGroups": [
+                  {
+                    "name": "1st Weapon",
+                    "id": "c151-0324-da3c-81db",
+                    "defaultSelectionEntryId": "ad98-fa1e-85e1-0389",
+                    "hidden": false,
+                    "entryLinks": [
+                      {
+                        "name": "Power fist",
+                        "id": "ad98-fa1e-85e1-0389",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {
+                            "name": "Particle Shredder",
+                            "id": "13c1-55aa-0937-9b1e",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "27ea-4024-2242-a6a2",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "86be-8340-430e-2a1b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Heavy Distigrator",
+                        "id": "a773-0da2-59cf-d746",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "960a-98e4-df72-50d8",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}]
+                      },
+                      {
+                        "name": "Plasma Bombard",
+                        "id": "4023-00bf-72b8-23b3",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3945-ed9e-6a36-dbd0",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2nd Weapon",
+                    "id": "9ab5-fd5b-afae-fea9",
+                    "defaultSelectionEntryId": "3d0f-4e43-eaad-f266",
+                    "hidden": false,
+                    "entryLinks": [
+                      {"name": "Heavy Distigrator", "id": "3d0f-4e43-eaad-f266", "hidden": false, "import": true, "targetId": "960a-98e4-df72-50d8", "type": "selectionEntry"},
+                      {
+                        "name": "Power fist",
+                        "id": "bc4f-89b3-90af-72ab",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                        "entryLinks": [
+                          {
+                            "name": "Particle Shredder",
+                            "id": "0ac0-aa91-9f8c-7a1b",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "27ea-4024-2242-a6a2",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "da23-6d7e-4328-3112", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                          }
+                        ]
+                      },
+                      {"name": "Plasma Bombard", "id": "4f92-ae7b-2ad4-93e6", "hidden": false, "import": true, "targetId": "3945-ed9e-6a36-dbd0", "type": "selectionEntry"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legion Saturnine",
+            "id": "e828-9704-5bf6-0017",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "5255-a0c5-d282-f4d3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "1f80-6a28-7b06-6ae8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5}
+            ],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 55}],
+            "profiles": [
+              {
+                "name": "Legion Saturnine",
+                "id": "f5a6-f1a9-8b71-a84f",
+                "hidden": false,
+                "typeId": "e678-c8fe-a565-93c5",
+                "typeName": "Infantry",
+                "characteristics": [
+                  {"name": "Movement", "$text": "5\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+                  {"name": "Weapon Skill", "$text": "4", "typeId": "a0ba-c01d-fe3a-23f3"},
+                  {"name": "Ballistic Skill", "$text": "4", "typeId": "4ba7-47e3-759a-1a7d"},
+                  {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+                  {"name": "Toughness", "$text": "5", "typeId": "aaf7-d7f2-1be3-7f0d"},
+                  {"name": "Wounds", "$text": "3", "typeId": "df62-8307-9e6b-9242"},
+                  {"name": "Inniative", "$text": "3", "typeId": "61c9-e4cb-715a-b5ea"},
+                  {"name": "Attacks", "$text": "2", "typeId": "645f-3e2d-efa2-0aac"},
+                  {"name": "Leadership", "$text": "8", "typeId": "0abd-4286-85ca-5d60"},
+                  {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+                  {"name": "Invulnerable Save", "$text": "4+", "typeId": "c306-61ec-2149-e58f"},
+                  {"name": "Base Size", "$text": "50mm", "typeId": "8a2a-13bb-abf5-f67a"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "a0f0-d047-aac4-716b",
+                "hidden": false,
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": "4"}],
+                "selectionEntryGroups": [
+                  {
+                    "name": "1st Weapon",
+                    "id": "8177-4f7d-26fe-06e0",
+                    "defaultSelectionEntryId": "d66d-a640-86c1-2106",
+                    "hidden": false,
+                    "entryLinks": [
+                      {
+                        "name": "Power fist",
+                        "id": "d66d-a640-86c1-2106",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {
+                            "name": "Particle Shredder",
+                            "id": "09d7-5ced-6e73-6237",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "27ea-4024-2242-a6a2",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "3e48-8e0c-ad15-da6d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Heavy Distigrator",
+                        "id": "0f64-98bc-35d5-650d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "960a-98e4-df72-50d8",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}]
+                      },
+                      {
+                        "name": "Plasma Bombard",
+                        "id": "4f02-6f11-823c-f67d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3945-ed9e-6a36-dbd0",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2nd Weapon",
+                    "id": "58a0-0110-f3f6-da9c",
+                    "defaultSelectionEntryId": "b562-7f8e-d24c-3967",
+                    "hidden": false,
+                    "entryLinks": [
+                      {"name": "Heavy Distigrator", "id": "b562-7f8e-d24c-3967", "hidden": false, "import": true, "targetId": "960a-98e4-df72-50d8", "type": "selectionEntry"},
+                      {
+                        "name": "Power fist",
+                        "id": "9683-e5d9-bb62-3aaf",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                        "entryLinks": [
+                          {
+                            "name": "Particle Shredder",
+                            "id": "0ed1-bba6-75a0-ae11",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "27ea-4024-2242-a6a2",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "bf2e-8d4f-9c77-62a0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                          }
+                        ]
+                      },
+                      {"name": "Plasma Bombard", "id": "d10f-0a05-f4a6-b01e", "hidden": false, "import": true, "targetId": "3945-ed9e-6a36-dbd0", "type": "selectionEntry"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Saturnine Centurion",
+        "id": "d835-c2ba-fbcb-7ac2",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "HQ", "id": "a79e-a455-d5d0-30df", "hidden": false, "primary": true, "targetId": "207e-9ef2-2a16-fb4a"},
+          {"name": "Compulsory HQ", "id": "3042-bfa0-6daa-a197", "hidden": false, "primary": false, "targetId": "1f73-7879-6d5b-da7a"},
+          {"name": "Unit Type: INFANTRY", "id": "8c47-5530-cc18-647f", "hidden": false, "primary": false, "targetId": "d9d0-8f5d-0a3e-d5b1"},
+          {"name": "Unit Sub-Type: Character", "id": "8454-6d2d-4127-9d63", "hidden": false, "primary": false, "targetId": "a038-dc7d-abdb-d89d"},
+          {"name": "Unit Sub-Type: Heavy", "id": "bf39-07fa-891e-84bf", "hidden": false, "primary": false, "targetId": "a192-797d-f120-0d04"},
+          {"name": "Legion Astartes", "id": "0390-6b0f-0d4e-af53", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Saturnine", "id": "fc26-a44b-c8ca-708e", "hidden": false, "primary": false, "targetId": "d92f-a6b4-bd68-c4a5"},
+          {"name": "Terminator", "id": "5c0b-3a4f-fa0d-7a0c", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
+          {"name": "Saturnine Centurion", "id": "052a-e411-f66d-0399", "hidden": false, "primary": false, "targetId": "699d-c443-df50-bf48"}
+        ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 165}],
+        "entryLinks": [{"name": "Warlord", "id": "06e9-6c02-b546-8d04", "hidden": false, "import": true, "sortIndex": 1, "targetId": "17f4-7297-42a4-8a5e", "type": "selectionEntry"}],
+        "infoLinks": [
+          {
+            "name": "Bulky (X)",
+            "id": "2671-dbc7-2351-d684",
+            "hidden": false,
+            "targetId": "3f97-f24b-9021-5052",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          },
+          {"name": "Independent Charecter", "id": "e4d1-4acc-6a1c-68df", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"},
+          {"name": "Stubborn", "id": "45a5-bf76-ed1d-ee9d", "hidden": false, "targetId": "313a-aecc-e3f3-8800", "type": "rule"},
+          {"name": "Relentless", "id": "a8d3-6477-5fba-ae80", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
+          {"name": "INFANTRY", "id": "3374-1cd9-4893-a191", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
+          {"name": "Heavy", "id": "5c0a-6a0d-0f67-e865", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
+          {"name": "Character", "id": "3161-f9d4-0c63-11c3", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}
+        ],
+        "profiles": [
+          {
+            "name": "Legion Saturnine Centurion",
+            "id": "8e29-c4da-60c9-318b",
+            "hidden": false,
+            "typeId": "e678-c8fe-a565-93c5",
+            "typeName": "Infantry",
+            "characteristics": [
+              {"name": "Movement", "$text": "5\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+              {"name": "Weapon Skill", "$text": "5", "typeId": "a0ba-c01d-fe3a-23f3"},
+              {"name": "Ballistic Skill", "$text": "5", "typeId": "4ba7-47e3-759a-1a7d"},
+              {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+              {"name": "Toughness", "$text": "5", "typeId": "aaf7-d7f2-1be3-7f0d"},
+              {"name": "Wounds", "$text": "5", "typeId": "df62-8307-9e6b-9242"},
+              {"name": "Inniative", "$text": "4", "typeId": "61c9-e4cb-715a-b5ea"},
+              {"name": "Attacks", "$text": "3", "typeId": "645f-3e2d-efa2-0aac"},
+              {"name": "Leadership", "$text": "9", "typeId": "0abd-4286-85ca-5d60"},
+              {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+              {"name": "Invulnerable Save", "$text": "4+", "typeId": "c306-61ec-2149-e58f"},
+              {"name": "Base Size", "$text": "50mm", "typeId": "8a2a-13bb-abf5-f67a"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "d199-c470-8694-581f",
+            "hidden": false,
+            "sortIndex": 1,
+            "entryLinks": [
+              {
+                "name": "Saturnine Teleportation Synchroniser",
+                "id": "877f-38bf-3c4c-5e9d",
+                "hidden": false,
+                "import": true,
+                "targetId": "a8d2-16d1-6b94-1c69",
+                "type": "selectionEntry",
+                "constraints": [{"id": "c488-d715-21e5-bbf6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}]
+              }
+            ]
+          },
+          {
+            "name": "Weapons",
+            "id": "1e48-027a-cd57-8e6d",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Melee",
+                "id": "1623-537f-7a02-0fcc",
+                "defaultSelectionEntryId": "6fe2-e7f3-95a6-ff50",
+                "hidden": false,
+                "constraints": [
+                  {"id": "27ab-522e-9abf-c9ce", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "aeee-c628-d031-0c80", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Power fist",
+                    "id": "6fe2-e7f3-95a6-ff50",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2a5e-b2cb-229e-772c",
+                    "type": "selectionEntry",
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": "4"}],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "In-built",
+                        "id": "bdce-e217-2b46-2dba",
+                        "hidden": false,
+                        "constraints": [{"id": "e547-e8a9-5058-60d6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "entryLinks": [
+                          {
+                            "name": "Particle Shredder",
+                            "id": "5e69-dd7e-3ee2-eb38",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "27ea-4024-2242-a6a2",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                          },
+                          {
+                            "name": "Plasma Blaster",
+                            "id": "a9d7-136c-06d9-0b30",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "0747-439d-2e75-1339",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Saturnine War Axe",
+                    "id": "775c-400b-cb04-7ce7",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d798-eb4d-88fb-e74b",
+                    "type": "selectionEntry",
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": "4"}]
+                  }
+                ]
+              },
+              {
+                "name": "Ranged",
+                "id": "95db-26f2-cf87-582c",
+                "defaultSelectionEntryId": "3227-9e8e-f1f7-eb9b",
+                "hidden": false,
+                "constraints": [
+                  {"id": "89da-2682-ea09-6fbe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c70b-2cf9-bb7c-a177", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Plasma Bombard", "id": "3227-9e8e-f1f7-eb9b", "hidden": false, "import": true, "targetId": "3945-ed9e-6a36-dbd0", "type": "selectionEntry"},
+                  {"name": "Heavy Distigrator", "id": "9147-d9f2-3623-bfa8", "hidden": false, "import": true, "targetId": "960a-98e4-df72-50d8", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Saturnine Command Squad",
+        "id": "1e95-8acd-625e-3ea0",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Retinue", "id": "2dc5-fd26-1754-cd28", "hidden": false, "primary": true, "targetId": "5532-8d28-691e-b6ae"},
+          {"name": "HQ", "id": "d1f7-2cb4-738d-8086", "hidden": false, "primary": false, "targetId": "207e-9ef2-2a16-fb4a"},
+          {"name": "Unit Type: INFANTRY", "id": "4307-732c-2733-dfad", "hidden": false, "primary": false, "targetId": "d9d0-8f5d-0a3e-d5b1"},
+          {"name": "Unit Sub-Type: Heavy", "id": "e0ba-9710-a601-cd5b", "hidden": false, "primary": false, "targetId": "a192-797d-f120-0d04"},
+          {"name": "Legion Astartes", "id": "b5ce-ab15-155d-1110", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Saturnine", "id": "6820-b731-086c-a7d3", "hidden": false, "primary": false, "targetId": "d92f-a6b4-bd68-c4a5"},
+          {"name": "Terminator", "id": "db37-a8d3-9c3f-02a6", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
+          {"name": "Saturnine Command Squad", "id": "d9b9-32d5-a3ba-cdb3", "hidden": false, "primary": false, "targetId": "e6e1-615d-2fd6-87e4"}
+        ],
+        "infoLinks": [
+          {"name": "Relentless", "id": "f5ec-6704-81d3-66d9", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
+          {"name": "Heavy", "id": "81cb-a219-2d7b-7891", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
+          {"name": "INFANTRY", "id": "3a75-506b-98b3-9191", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
+          {
+            "name": "Bulky (X)",
+            "id": "ab91-9753-6d8c-1b6f",
+            "hidden": false,
+            "targetId": "3f97-f24b-9021-5052",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          },
+          {
+            "name": "Firing Protocols (X)",
+            "id": "7d80-6ae9-8fb4-eb01",
+            "hidden": false,
+            "targetId": "74db-e553-3126-ca28",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "Chosen Warrior", "id": "ed60-2204-e237-e7bc", "hidden": false, "targetId": "2af1-46bc-0637-ef7a", "type": "rule"},
+          {"name": "Inexorable", "id": "8a0a-6549-161e-8cc3", "hidden": false, "targetId": "9606-50f1-4a1a-6c14", "type": "profile"},
+          {"name": "Stubborn", "id": "ef9e-2098-255a-b1ed", "hidden": false, "targetId": "313a-aecc-e3f3-8800", "type": "rule"}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Legion Saturnine Chosen Champion",
+            "id": "ad2c-7cc7-3221-edc9",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "d11e-bba7-7e38-dbae", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1c10-ba3a-975d-0abd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 100}],
+            "profiles": [
+              {
+                "name": "Legion Saturnine Chosen Champion",
+                "id": "ddef-7f65-4d52-2cfa",
+                "hidden": false,
+                "typeId": "e678-c8fe-a565-93c5",
+                "typeName": "Infantry",
+                "characteristics": [
+                  {"name": "Movement", "$text": "5\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+                  {"name": "Weapon Skill", "$text": "5", "typeId": "a0ba-c01d-fe3a-23f3"},
+                  {"name": "Ballistic Skill", "$text": "4", "typeId": "4ba7-47e3-759a-1a7d"},
+                  {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+                  {"name": "Toughness", "$text": "5", "typeId": "aaf7-d7f2-1be3-7f0d"},
+                  {"name": "Wounds", "$text": "3", "typeId": "df62-8307-9e6b-9242"},
+                  {"name": "Inniative", "$text": "3", "typeId": "61c9-e4cb-715a-b5ea"},
+                  {"name": "Attacks", "$text": "3", "typeId": "645f-3e2d-efa2-0aac"},
+                  {"name": "Leadership", "$text": "9", "typeId": "0abd-4286-85ca-5d60"},
+                  {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+                  {"name": "Invulnerable Save", "$text": "4+", "typeId": "c306-61ec-2149-e58f"},
+                  {"name": "Base Size", "$text": "50mm", "typeId": "8a2a-13bb-abf5-f67a"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapon",
+                "id": "3d4e-55ed-f67a-54de",
+                "defaultSelectionEntryId": "18b3-cbeb-49dd-6a85",
+                "hidden": false,
+                "entryLinks": [{"name": "Paired Power Fists", "id": "18b3-cbeb-49dd-6a85", "hidden": false, "import": true, "targetId": "7121-9951-8917-16f8", "type": "selectionEntry"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": "4"}],
+                "selectionEntries": [
+                  {
+                    "name": "Power Fist and Plasma Bombard",
+                    "id": "27d2-3b8e-7a6e-3011",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "entryLinks": [
+                      {
+                        "name": "Power fist",
+                        "id": "652f-aaee-578e-3133",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "5a2f-3f72-e7c1-6379", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "1e31-967f-3a02-ad30", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Plasma Bombard",
+                        "id": "8648-b87d-2b87-11f9",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3945-ed9e-6a36-dbd0",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "4791-5a9a-1fb8-15cf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "5c05-c0eb-c478-aa12", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Power Fist and Heavy Distigrator",
+                    "id": "da73-f90b-ef98-6777",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "entryLinks": [
+                      {
+                        "name": "Power fist",
+                        "id": "1001-f540-4a06-adff",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "5f79-1cfe-b299-7cfc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "6af8-7fc0-c58e-7786", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Heavy Distigrator",
+                        "id": "5290-11bc-f89b-dde3",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "960a-98e4-df72-50d8",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "5679-4555-7d74-3d92", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "d077-5b15-68e6-911b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Wargear",
+                "id": "1e70-ed38-7856-396b",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Legion Standard",
+                    "id": "a217-caad-21ca-a0ab",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "500b-c5d5-ea8e-02ac",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "382b-fb47-a59b-f39b", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legion Saturnine Chosen",
+            "id": "b868-8997-e25f-b8bc",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "775d-71b5-b2fc-eeaf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5},
+              {"id": "4ad5-72ad-4ba2-2559", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 60}],
+            "profiles": [
+              {
+                "name": "Legion Saturnine Chosen",
+                "id": "5dcb-6f22-096e-19cb",
+                "hidden": false,
+                "typeId": "e678-c8fe-a565-93c5",
+                "typeName": "Infantry",
+                "characteristics": [
+                  {"name": "Movement", "$text": "5\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+                  {"name": "Weapon Skill", "$text": "5", "typeId": "a0ba-c01d-fe3a-23f3"},
+                  {"name": "Ballistic Skill", "$text": "4", "typeId": "4ba7-47e3-759a-1a7d"},
+                  {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+                  {"name": "Toughness", "$text": "5", "typeId": "aaf7-d7f2-1be3-7f0d"},
+                  {"name": "Wounds", "$text": "3", "typeId": "df62-8307-9e6b-9242"},
+                  {"name": "Inniative", "$text": "3", "typeId": "61c9-e4cb-715a-b5ea"},
+                  {"name": "Attacks", "$text": "3", "typeId": "645f-3e2d-efa2-0aac"},
+                  {"name": "Leadership", "$text": "8", "typeId": "0abd-4286-85ca-5d60"},
+                  {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+                  {"name": "Invulnerable Save", "$text": "4+", "typeId": "c306-61ec-2149-e58f"},
+                  {"name": "Base Size", "$text": "50mm", "typeId": "8a2a-13bb-abf5-f67a"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapon",
+                "id": "b3d5-5f32-2194-43f2",
+                "defaultSelectionEntryId": "5589-0cb4-ddae-5944",
+                "hidden": false,
+                "entryLinks": [{"name": "Paired Power Fists", "id": "5589-0cb4-ddae-5944", "hidden": false, "import": true, "targetId": "7121-9951-8917-16f8", "type": "selectionEntry"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": "4"}],
+                "selectionEntries": [
+                  {
+                    "name": "Power Fist and Plasma Bombard",
+                    "id": "447b-e132-0d51-0b97",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "entryLinks": [
+                      {
+                        "name": "Power fist",
+                        "id": "6c4d-26fc-b746-478d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "393c-ed57-59ab-ee9d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "054e-6a72-3637-6cdc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Plasma Bombard",
+                        "id": "19f1-4da4-f584-a318",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3945-ed9e-6a36-dbd0",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "43f4-b454-2a29-0e6f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "eafa-5cc8-9ccd-865e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Power Fist and Heavy Distigrator",
+                    "id": "c609-a957-dbf9-0074",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "entryLinks": [
+                      {
+                        "name": "Power fist",
+                        "id": "0462-6897-5abf-0b8c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2a5e-b2cb-229e-772c",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "5d8a-2eb4-e188-0f08", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "d8a7-ecbe-cd5a-98d6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Heavy Distigrator",
+                        "id": "29fd-f4bf-3bd8-7967",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "960a-98e4-df72-50d8",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "28ec-24a9-d826-5a5b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "f16a-5f52-3ae9-1a4a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Wargear",
+                "id": "538a-8888-ae51-f944",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Legion Standard",
+                    "id": "efc5-d2f2-58d4-362c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "500b-c5d5-ea8e-02ac",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "1cd9-7eeb-9f26-8469", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Saturnine Dreadnought",
+        "id": "31fb-a0c2-2cdc-2b34",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Heavy Support", "id": "0558-d2cb-bb27-5082", "hidden": false, "primary": true, "targetId": "649f-c7c4-9317-2f16"},
+          {"name": "Unit Type: DREADNOUGHT", "id": "2c08-5ec7-d595-1f42", "hidden": false, "primary": false, "targetId": "35ab-5649-e8a8-2b00"},
+          {"name": "Unit Sub-Type: Heavy", "id": "67a8-d409-5ce5-1092", "hidden": false, "primary": false, "targetId": "a192-797d-f120-0d04"},
+          {"name": "Legion Astartes", "id": "72ab-fc0f-2046-0021", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Saturnine", "id": "8adf-a9b0-7ca3-c33b", "hidden": false, "primary": false, "targetId": "d92f-a6b4-bd68-c4a5"},
+          {"name": "Dreadnought", "id": "04df-4e23-18fc-ca8e", "hidden": false, "primary": false, "targetId": "7bdc-b379-6888-f0b8"},
+          {"name": "Saturnine Dreadnought", "id": "fe85-bfbc-9f19-cc07", "hidden": false, "primary": false, "targetId": "5564-1f83-ef6e-fd7e"}
+        ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 340}],
+        "infoLinks": [
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "f16c-e52e-fa9b-e5d8",
+            "hidden": false,
+            "targetId": "388c-4667-1c47-8630",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          },
+          {"name": "Move Through Cover", "id": "e21d-fa59-5cb7-17d9", "hidden": false, "targetId": "86fa-00ec-9341-cfb0", "type": "rule"},
+          {"name": "Fearless", "id": "61e4-bd57-49cd-9a8a", "hidden": false, "targetId": "6e23-6152-607a-aab1", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Legion Saturnine Dreadnought",
+            "id": "bcf1-f2b6-42ff-6cae",
+            "hidden": false,
+            "typeId": "e678-c8fe-a565-93c5",
+            "typeName": "Infantry",
+            "characteristics": [
+              {"name": "Movement", "$text": "6\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+              {"name": "Weapon Skill", "$text": "4", "typeId": "a0ba-c01d-fe3a-23f3"},
+              {"name": "Ballistic Skill", "$text": "4", "typeId": "4ba7-47e3-759a-1a7d"},
+              {"name": "Strength", "$text": "8", "typeId": "2bb0-a52c-77e8-4cfd"},
+              {"name": "Toughness", "$text": "8", "typeId": "aaf7-d7f2-1be3-7f0d"},
+              {"name": "Wounds", "$text": "8", "typeId": "df62-8307-9e6b-9242"},
+              {"name": "Inniative", "$text": "3", "typeId": "61c9-e4cb-715a-b5ea"},
+              {"name": "Attacks", "$text": "2", "typeId": "645f-3e2d-efa2-0aac"},
+              {"name": "Leadership", "$text": "9", "typeId": "0abd-4286-85ca-5d60"},
+              {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+              {"name": "Invulnerable Save", "$text": "", "typeId": "c306-61ec-2149-e58f"},
+              {"name": "Base Size", "$text": "100mm", "typeId": "8a2a-13bb-abf5-f67a"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "20c9-39aa-34d6-cdbd",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "1st Weapon",
+                "id": "2580-cec5-323a-2f26",
+                "defaultSelectionEntryId": "4dbd-64cc-485b-c6d8",
+                "hidden": false,
+                "constraints": [
+                  {"id": "c50a-dbd1-b67f-d7f4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4df6-9024-b706-8289", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Heavy Plasma Bombard", "id": "4dbd-64cc-485b-c6d8", "hidden": false, "import": true, "targetId": "1e3d-ad1d-c046-c68c", "type": "selectionEntry"},
+                  {
+                    "name": "Disintegration Cannon",
+                    "id": "e502-9158-b2e9-2a53",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "09e6-096a-dd1e-2fc7",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Graviton Pulveriser",
+                    "id": "29f7-e985-9764-baa3",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "67e9-ccfa-a3fb-e484",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Inversion Beamer",
+                    "id": "a600-6543-9c57-e142",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "07b7-0f81-df82-a384",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "2nd Weapon",
+                "id": "32d6-c445-1811-6178",
+                "defaultSelectionEntryId": "9e10-adc4-0e64-d1c4",
+                "hidden": false,
+                "constraints": [
+                  {"id": "99d2-bb9c-04e8-c44c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "65dc-9606-efd5-2398", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Disintegration Cannon", "id": "9e10-adc4-0e64-d1c4", "hidden": false, "import": true, "targetId": "09e6-096a-dd1e-2fc7", "type": "selectionEntry"},
+                  {
+                    "name": "Inversion Beamer",
+                    "id": "128c-b87b-3895-715d",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "07b7-0f81-df82-a384",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Graviton Pulveriser",
+                    "id": "bbc3-4ed7-7263-51f0",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "67e9-ccfa-a3fb-e484",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Heavy Plasma Bombard",
+                    "id": "f535-0545-0569-d8fd",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1e3d-ad1d-c046-c68c",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "In-built weapon",
+                "id": "976d-39fb-a955-3bd1",
+                "defaultSelectionEntryId": "b0d9-6768-b5bb-3fe5",
+                "hidden": false,
+                "constraints": [
+                  {"id": "3cf9-d95f-4efd-9c6d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7cc8-2950-1b9d-599c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "2 Photonic Incinerators",
+                    "id": "b0d9-6768-b5bb-3fe5",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Photonic Incinerator",
+                        "id": "42a5-714d-bf0c-b6f7",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4039-33a1-2392-64bd",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "ea2b-c87c-5f1d-63e8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "a8a2-c1b5-0d2d-8c80", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Concussive Resonators",
+                    "id": "05b4-f4bc-4854-cece",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "entryLinks": [
+                      {
+                        "name": "Concussive Resonator",
+                        "id": "5e0d-8685-601a-5b1d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "04a1-05b0-66d1-78b5",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "8c71-d2e1-a87c-0aa6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "636c-8892-c232-2bc1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Heavy Particale Shredders",
+                    "id": "62d6-869a-6868-5ad6",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "entryLinks": [
+                      {
+                        "name": "Heavy Particle Shredder",
+                        "id": "876f-1734-5c67-fb31",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c079-11ee-8012-de27",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "d247-09df-5b3c-029d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "ec1e-8b39-8e21-045e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Wargear",
+            "id": "ee51-ea6b-5c36-f33c",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Atomantic Deflactors",
+                "id": "16f2-0e5e-ac66-e98a",
+                "hidden": false,
+                "import": true,
+                "targetId": "3d76-5a1e-8d1f-80bb",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "b41d-2d19-65b1-1576", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "df05-63bb-c5d4-9942", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -10189,6 +11337,14 @@
             "hidden": false,
             "import": true,
             "targetId": "de11-2f61-d882-a274",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Legion Saturnine Command Squad",
+            "id": "9d44-5523-776f-156f",
+            "hidden": false,
+            "import": true,
+            "targetId": "1e95-8acd-625e-3ea0",
             "type": "selectionEntry"
           }
         ]

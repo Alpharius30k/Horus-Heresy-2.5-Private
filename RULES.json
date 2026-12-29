@@ -1042,7 +1042,7 @@
         "hidden": false
       },
       {
-        "name": "Graviton Crusher",
+        "name": "Graviton Collapse",
         "id": "9b2a-7341-781f-c5a8",
         "description": "Instead of rolling to **wound** normally with this weapon roll 2D6. On a value equal to or less then the targets strength it suffers a wound however **shroud rolls** can not be taken against this. For models with a **armour value** roll 4D6 for the armour penetration test instead.",
         "hidden": false
