@@ -203,6 +203,44 @@
           },
           {"name": "Independent Charecter", "id": "e987-512e-369d-9783", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Cataphractii Centurion",
@@ -459,6 +497,44 @@
           {"name": "INFANTRY", "id": "69cc-fc86-6579-39bc", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Heavy", "id": "739c-7d69-478c-1fe4", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
           {"name": "Chosen Warrior", "id": "52bc-8a89-2419-14f3", "hidden": false, "targetId": "2af1-46bc-0637-ef7a", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -930,6 +1006,44 @@
           },
           {"name": "Independent Charecter", "id": "792d-5e39-3b51-574f", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Cataphractii Praetor",
@@ -1224,6 +1338,44 @@
                     ]
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
               }
             ]
           }
@@ -1845,6 +1997,44 @@
           {"name": "INFANTRY", "id": "a180-cd85-06c6-ebec", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Chosen Warrior", "id": "5e40-3cf0-2e82-e50d", "hidden": false, "targetId": "2af1-46bc-0637-ef7a", "type": "rule"},
           {"name": "Relentless", "id": "9c02-bcb1-293e-9e24", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -2706,6 +2896,44 @@
             ]
           }
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Damocles Command Rhino",
@@ -2964,6 +3192,44 @@
           {"name": "Apothecary Detachment", "id": "0786-9f30-3bac-c4bf", "hidden": false, "primary": false, "targetId": "7618-bc70-22bf-c33d"}
         ],
         "constraints": [{"id": "8184-2cf6-0a50-cc5f", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "rules": [{"name": "Apothecary Detachment", "id": "4a8a-e1f2-2260-817c", "hidden": false}],
         "selectionEntries": [
           {
@@ -3359,6 +3625,44 @@
           },
           {"name": "Character", "id": "11e5-1083-297d-bf5e", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"},
           {"name": "Independent Charecter", "id": "83b9-4df8-0156-52cb", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "profiles": [
           {
@@ -4049,6 +4353,44 @@
           },
           {"name": "Independent Charecter", "id": "1ad7-57fb-2bac-4bb2", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Tartaros Centurion",
@@ -4295,6 +4637,44 @@
             "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
           },
           {"name": "Chosen Warrior", "id": "b8d6-522e-39b8-3961", "hidden": false, "targetId": "2af1-46bc-0637-ef7a", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -4777,6 +5157,44 @@
           },
           {"name": "Independent Charecter", "id": "3c48-6171-a2f9-2cc1", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Tartaros Praetor",
@@ -5028,6 +5446,44 @@
           {"name": "Contemptor Dreadnought Talon", "id": "2656-4686-d561-1ec4", "hidden": false, "primary": false, "targetId": "e94c-7cbe-b959-064d"}
         ],
         "infoLinks": [{"name": "Dreadnought Talon", "id": "eb67-d95b-25e2-46ce", "hidden": false, "targetId": "cc63-09e6-9591-e09c", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Contemptor Dreadnought",
@@ -5335,6 +5791,44 @@
           {"name": "Stubborn", "id": "73ac-f34d-3afc-8c0f", "hidden": false, "targetId": "313a-aecc-e3f3-8800", "type": "rule"},
           {"name": "Bitter Duty", "id": "e270-9958-3ff8-c8e0", "hidden": false, "targetId": "25f1-b06b-74ba-5cec", "type": "rule"},
           {"name": "INFANTRY", "id": "73ef-3108-5a0a-05cc", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -6154,6 +6648,44 @@
           },
           {"name": "Stubborn", "id": "069c-b5dd-8cb9-eb7f", "hidden": false, "targetId": "313a-aecc-e3f3-8800", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Destroyer Sergeant",
@@ -6871,6 +7403,44 @@
           {"name": "INFANTRY", "id": "187b-c1cc-32a5-dddc", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Heavy", "id": "1fef-3823-a19d-2fe8", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Gunners",
@@ -7295,6 +7865,44 @@
           {"name": "Techmarine Covenant", "id": "80de-d8cc-d73f-9230", "hidden": false, "primary": false, "targetId": "2483-b1f3-5bc8-4225"}
         ],
         "constraints": [{"id": "066b-2c94-5b16-fb79", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "rules": [{"name": "Techmarine Covenant", "id": "87e9-7735-92e1-62b2", "hidden": false}],
         "selectionEntries": [
           {
@@ -7677,6 +8285,44 @@
           },
           {"name": "INFANTRY", "id": "58d4-2267-7582-da3a", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Heavy", "id": "efa4-bf8a-ccdd-44e3", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -8244,6 +8890,44 @@
           {"name": "Relentless", "id": "b8a5-7802-1aa7-8328", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
           {"name": "Inexorable", "id": "147a-f6a6-08c4-b22d", "hidden": false, "targetId": "9606-50f1-4a1a-6c14", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Tartaros Sergeant",
@@ -8800,6 +9484,44 @@
           {"name": "INFANTRY", "id": "d91d-6b6e-b1c6-9fac", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Relentless", "id": "d273-3ae6-90c1-6abd", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
           {"name": "Chosen Warrior", "id": "e63b-56bd-737c-85f2", "hidden": false, "targetId": "2af1-46bc-0637-ef7a", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -9672,6 +10394,44 @@
           {"name": "INFANTRY", "id": "2543-84e7-b763-8713", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Chosen Warrior", "id": "2bfa-8d7d-58e6-b22b", "hidden": false, "targetId": "2af1-46bc-0637-ef7a", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Fire Veteran Sergeant",
@@ -10482,6 +11242,44 @@
           },
           {"name": "Stubborn", "id": "5dfe-5f66-f600-2484", "hidden": false, "targetId": "313a-aecc-e3f3-8800", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Saturnine Praetor",
@@ -10627,6 +11425,44 @@
             "targetId": "74db-e553-3126-ca28",
             "type": "rule",
             "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -10914,6 +11750,44 @@
           {"name": "Heavy", "id": "5c0a-6a0d-0f67-e865", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
           {"name": "Character", "id": "3161-f9d4-0c63-11c3", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Saturnine Centurion",
@@ -11076,6 +11950,44 @@
           {"name": "Chosen Warrior", "id": "ed60-2204-e237-e7bc", "hidden": false, "targetId": "2af1-46bc-0637-ef7a", "type": "rule"},
           {"name": "Inexorable", "id": "8a0a-6549-161e-8cc3", "hidden": false, "targetId": "9606-50f1-4a1a-6c14", "type": "profile"},
           {"name": "Stubborn", "id": "ef9e-2098-255a-b1ed", "hidden": false, "targetId": "313a-aecc-e3f3-8800", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -11373,6 +12285,44 @@
           {"name": "Heavy", "id": "fec5-8f83-97c9-9a2a", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
           {"name": "DREADNOUGHT", "id": "230d-e45e-0f33-973a", "hidden": false, "targetId": "a2d4-1ccf-89df-35a2", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Saturnine Dreadnought",
@@ -11613,6 +12563,44 @@
           {"name": "Rapid Tracking", "id": "6ac5-daa5-470b-bb7b", "hidden": false, "targetId": "8418-7bd5-0c28-2cb2", "type": "rule"},
           {"name": "VEHICLE", "id": "2736-7265-fdec-8f15", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Araknae Quad Accelerator Platform",
@@ -11671,6 +12659,44 @@
         "infoLinks": [
           {"name": "Line", "id": "b816-a063-2b9e-b58a", "hidden": false, "targetId": "d41b-8cfa-7866-59e3", "type": "profile"},
           {"name": "INFANTRY", "id": "fb62-ecb3-218a-7201", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -12436,6 +13462,44 @@
           {"name": "Line", "id": "67c1-746e-694b-dcf3", "hidden": false, "targetId": "d41b-8cfa-7866-59e3", "type": "profile"},
           {"name": "Heavy", "id": "135b-cdb9-1041-7703", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Breacher Sergeant",
@@ -12958,6 +14022,44 @@
           {"name": "Line", "id": "4a3e-a170-1c78-2d5a", "hidden": false, "targetId": "d41b-8cfa-7866-59e3", "type": "profile"},
           {"name": "Heart of the Legion", "id": "0792-090f-4343-d657", "hidden": false, "targetId": "6ddb-ac55-d908-6916", "type": "profile"},
           {"name": "Spite of the Legion", "id": "5602-88f2-3875-9381", "hidden": false, "targetId": "bd8d-7850-d580-1dbe", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -13708,6 +14810,44 @@
           {"name": "Scout", "id": "9d6e-00c1-e54f-f437", "hidden": false, "targetId": "d34a-559d-65fe-03be", "type": "rule"},
           {"name": "Infiltrate", "id": "ed94-d57c-57b6-5e88", "hidden": false, "targetId": "9c6f-9d10-5243-2f9c", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Recon Sergeant",
@@ -14244,6 +15384,44 @@
           {"name": "Move Through Cover", "id": "cfea-ca9e-1f0a-a277", "hidden": false, "targetId": "86fa-00ec-9341-cfb0", "type": "rule"},
           {"name": "Scout", "id": "b076-3bdb-8f2b-ab5f", "hidden": false, "targetId": "d34a-559d-65fe-03be", "type": "rule"},
           {"name": "Infiltrate", "id": "8870-59aa-1c0d-b329", "hidden": false, "targetId": "9c6f-9d10-5243-2f9c", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -14858,6 +16036,44 @@
           {"name": "INFANTRY", "id": "3333-2f48-f63d-59e5", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Fury of the Legion", "id": "a161-83a5-c6f2-4e18", "hidden": false, "targetId": "7526-7de0-f036-a967", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legon Tactical Sergeant",
@@ -15409,6 +16625,44 @@
           {"name": "Troops", "id": "6862-fbd9-641e-2c6d", "hidden": false, "primary": true, "targetId": "a283-6f38-6a9e-45ad"}
         ],
         "infoLinks": [{"name": "INFANTRY", "id": "9314-58f8-9aeb-56aa", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Tactical Support Sergeant",
@@ -16315,6 +17569,44 @@
             ]
           }
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Dreadclaw Drop Pod",
@@ -16363,6 +17655,44 @@
           },
           {"name": "Outflank", "id": "4c3e-25f1-3db9-1d86", "hidden": false, "targetId": "a0d9-9a35-d35d-404e", "type": "rule"},
           {"name": "Harbingers of the Legion", "id": "92c8-387d-1f58-6e2e", "hidden": false, "targetId": "7755-f435-2897-1b5e", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -16621,6 +17951,44 @@
             "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
           },
           {"name": "Hit and Run", "id": "fea2-8254-e7c9-7825", "hidden": false, "targetId": "00b5-fb92-82f3-35fa", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -17291,6 +18659,44 @@
           {"name": "Fast", "id": "1a51-2dec-0a15-7ffb", "hidden": false, "targetId": "e929-cc17-95ad-45f4", "type": "profile"},
           {"name": "VEHICLE", "id": "a44e-d6a8-716b-9587", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Sabre",
@@ -17523,6 +18929,44 @@
           },
           {"name": "Infiltrate", "id": "4673-1fcb-5c09-bb6f", "hidden": false, "targetId": "9c6f-9d10-5243-2f9c", "type": "rule"},
           {"name": "Marked for Death", "id": "21d6-713e-f76c-0031", "hidden": false, "targetId": "1d45-a109-4220-17ac", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -18176,6 +19620,44 @@
             "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
           }
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Sky-Hunter Sergeant",
@@ -18594,6 +20076,44 @@
             ]
           }
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Storm Eagle Gunship",
@@ -18760,6 +20280,44 @@
           {"name": "VEHICLE", "id": "312e-e7b4-8eaa-db9e", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"},
           {"name": "Talons of the Legion", "id": "c9d0-f112-7699-d3af", "hidden": false, "targetId": "9be4-6d22-1331-e93f", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Xiphon Interceptor",
@@ -18845,6 +20403,44 @@
           {"name": "Bombard", "id": "0321-f0a6-5a0b-f123", "hidden": false, "targetId": "7088-9697-de91-3f95", "type": "profile"},
           {"name": "VEHICLE", "id": "f07c-6207-fc09-01ee", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"},
           {"name": "Move Through Cover", "id": "eba3-3a8c-baf9-aa89", "hidden": false, "targetId": "86fa-00ec-9341-cfb0", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -19209,6 +20805,44 @@
           {"name": "VEHICLE", "id": "091a-fc06-565e-100e", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"},
           {"name": "Deep Strike", "id": "9c36-34de-f5be-433a", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Deathstorm Drop Pod",
@@ -19279,6 +20913,44 @@
           {"name": "Deredeo Dreadnought Talon", "id": "0fff-534b-7b92-5651", "hidden": false, "primary": false, "targetId": "aa86-1c26-5132-f97b"}
         ],
         "infoLinks": [{"name": "Dreadnought Talon", "id": "3b85-4d88-8ecd-8d37", "hidden": false, "targetId": "cc63-09e6-9591-e09c", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Deredeo Dreadnought",
@@ -19478,6 +21150,44 @@
           {"name": "Power of the Machine Spirit", "id": "acba-e69a-f42d-30a4", "hidden": false, "targetId": "b7d2-043e-5de6-515e", "type": "rule"},
           {"name": "Deep Strike", "id": "170f-8c9e-f0c2-7126", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Fire Raptor Gunship",
@@ -19653,6 +21363,44 @@
         "infoLinks": [
           {"name": "Heavy", "id": "f97f-01ff-0cb4-82ce", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
           {"name": "INFANTRY", "id": "95d3-73a2-3349-de6a", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -20727,6 +22475,44 @@
           {"name": "Deep Strike", "id": "fccd-65b0-76eb-aa1b", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"},
           {"name": "Assault Vehicle", "id": "9cba-a6a7-d035-38c4", "hidden": false, "targetId": "6766-134d-3b9e-dd4f", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Kharybdis Assault Claw",
@@ -20785,6 +22571,44 @@
         "infoLinks": [
           {"name": "Reinforced", "id": "0242-63b8-1fa8-33a6", "hidden": false, "targetId": "03f2-5cf0-13b6-989e", "type": "profile"},
           {"name": "VEHICLE", "id": "ed60-7bef-c9b5-1d54", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -21458,6 +23282,44 @@
           {"name": "Assault Vehicle", "id": "0ac6-d633-c941-063b", "hidden": false, "targetId": "6766-134d-3b9e-dd4f", "type": "rule"},
           {"name": "Power of the Machine Spirit", "id": "7032-5263-2282-2909", "hidden": false, "targetId": "b7d2-043e-5de6-515e", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Land Raider Proteus",
@@ -21740,6 +23602,44 @@
             "targetId": "4ea8-c80d-bf3f-4f3d",
             "type": "profile",
             "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}, {"arg": "X", "field": "1d60-d852-d45b-b982", "type": "replace", "value": "2"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -22042,6 +23942,44 @@
           {"name": "Power of the Machine Spirit", "id": "eb66-d377-3eda-0d36", "hidden": false, "targetId": "b7d2-043e-5de6-515e", "type": "rule"},
           {"name": "Assault Vehicle", "id": "bb68-33ed-c85b-2c93", "hidden": false, "targetId": "6766-134d-3b9e-dd4f", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legion Land Raider Spartan",
@@ -22332,6 +24270,44 @@
           {"name": "Heavy", "id": "09d5-c26f-c023-66da", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
           {"name": "DREADNOUGHT", "id": "4aae-94ee-de1f-051e", "hidden": false, "targetId": "a2d4-1ccf-89df-35a2", "type": "profile"}
         ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Leviathan Dreadnought",
@@ -22570,6 +24546,44 @@
         ],
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
         "infoLinks": [{"name": "VEHICLE", "id": "0c1e-cf7e-4503-9a6a", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Predator",
@@ -22963,6 +24977,44 @@
         ],
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
         "infoLinks": [{"name": "VEHICLE", "id": "fc52-fe60-ad71-4259", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Scorpius",
@@ -23201,6 +25253,44 @@
         ],
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
         "infoLinks": [{"name": "VEHICLE", "id": "a2cf-f97a-fbc3-34dc", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Sicaran Arcus",
@@ -23436,6 +25526,44 @@
         ],
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
         "infoLinks": [{"name": "VEHICLE", "id": "5ee4-f5fe-3616-9b1e", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Sicaran Omega",
@@ -23661,6 +25789,44 @@
         ],
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
         "infoLinks": [{"name": "VEHICLE", "id": "07f0-7231-dc6f-7a44", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Sicaran Punisher",
@@ -23983,6 +26149,44 @@
         ],
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
         "infoLinks": [{"name": "VEHICLE", "id": "9005-876c-d367-97dc", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Sicaran",
@@ -24305,6 +26509,44 @@
         ],
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
         "infoLinks": [{"name": "VEHICLE", "id": "4eef-80c9-b648-0b8b", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Legion Sicaran Venator",
@@ -24532,6 +26774,44 @@
         "infoLinks": [
           {"name": "VEHICLE", "id": "eec8-7a9b-b071-19a6", "hidden": false, "targetId": "411b-01fe-b856-1b04", "type": "profile"},
           {"name": "Reinforced", "id": "3666-7332-80f5-520f", "hidden": false, "targetId": "03f2-5cf0-13b6-989e", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {

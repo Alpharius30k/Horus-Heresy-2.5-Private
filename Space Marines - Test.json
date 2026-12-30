@@ -9,6 +9,7 @@
     "revision": 1,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Space Marine - Basic Unit and RoW", "id": "9ae9-8ac0-a908-4044", "targetId": "a33c-37c2-2b2c-3796", "type": "catalogue"}],
+    "categoryEntries": [{"name": "TEST MARINE", "id": "db25-019c-4ea7-5350", "hidden": false}],
     "entryLinks": [
       {
         "name": "Legion Cataphractii Centurion",
@@ -16,7 +17,9 @@
         "hidden": false,
         "import": true,
         "targetId": "c223-6022-7363-3414",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "0229-6ac7-5a6c-57ce", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Cataphractii Praetor",
@@ -24,27 +27,69 @@
         "hidden": false,
         "import": true,
         "targetId": "e2f5-07a6-c06d-185d",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "cf6f-548b-c13a-2b24", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Centurion", "id": "60f1-cc62-de5b-b9ae", "hidden": false, "import": true, "targetId": "5e39-bad6-f74c-98d2", "type": "selectionEntry"},
+      {
+        "name": "Legion Centurion",
+        "id": "60f1-cc62-de5b-b9ae",
+        "hidden": false,
+        "import": true,
+        "targetId": "5e39-bad6-f74c-98d2",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "243c-6014-0ab1-21fe", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Damocles Command Rhino",
         "id": "4a40-38ff-a207-ae6d",
         "hidden": false,
         "import": true,
         "targetId": "b60f-41cb-e4d4-0320",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "5f2f-fb98-4a76-0fb0", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Tartaros Praetor", "id": "5d7e-9a41-930b-040a", "hidden": false, "import": true, "targetId": "7ab1-ba9b-e5d1-7926", "type": "selectionEntry"},
-      {"name": "Legion Praetor", "id": "507d-a136-a325-df7e", "hidden": false, "import": true, "targetId": "d92a-82e9-3b52-dacd", "type": "selectionEntry"},
-      {"name": "Legion Tartaros Centurion", "id": "5081-95b9-02aa-ad36", "hidden": false, "import": true, "targetId": "5d56-88b4-eee5-973c", "type": "selectionEntry"},
+      {
+        "name": "Legion Tartaros Praetor",
+        "id": "5d7e-9a41-930b-040a",
+        "hidden": false,
+        "import": true,
+        "targetId": "7ab1-ba9b-e5d1-7926",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "9cc8-ab54-f556-2715", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
+      {
+        "name": "Legion Praetor",
+        "id": "507d-a136-a325-df7e",
+        "hidden": false,
+        "import": true,
+        "targetId": "d92a-82e9-3b52-dacd",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "c9e7-3cdd-da77-3d4c", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
+      {
+        "name": "Legion Tartaros Centurion",
+        "id": "5081-95b9-02aa-ad36",
+        "hidden": false,
+        "import": true,
+        "targetId": "5d56-88b4-eee5-973c",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "4926-1419-7185-b672", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Destroyer Assault Squad",
         "id": "8409-3358-7ac6-5363",
         "hidden": false,
         "import": true,
         "targetId": "069c-6652-964c-236c",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "0eb4-9602-f35b-2494", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Apothecary Detachment",
@@ -52,7 +97,9 @@
         "hidden": false,
         "import": true,
         "targetId": "e2b4-0290-5f35-7a75",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "51eb-6c4d-6e41-b94c", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Contemptor Dreadnought Talon",
@@ -60,26 +107,59 @@
         "hidden": false,
         "import": true,
         "targetId": "f314-6eef-39d6-a6b5",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "c89f-d0d9-492f-aa05", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Rapier Battery", "id": "d969-7276-8f2b-956e", "hidden": false, "import": true, "targetId": "ecd2-1f48-aad6-8294", "type": "selectionEntry"},
-      {"name": "Legion Fire Veteran Squad", "id": "a3a1-3b92-260e-9e11", "hidden": false, "import": true, "targetId": "3064-6821-d3e4-6e58", "type": "selectionEntry"},
+      {
+        "name": "Legion Rapier Battery",
+        "id": "d969-7276-8f2b-956e",
+        "hidden": false,
+        "import": true,
+        "targetId": "ecd2-1f48-aad6-8294",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "db3f-c56a-6fdf-b8c4", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
+      {
+        "name": "Legion Fire Veteran Squad",
+        "id": "a3a1-3b92-260e-9e11",
+        "hidden": false,
+        "import": true,
+        "targetId": "3064-6821-d3e4-6e58",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "7b26-b3d1-14d6-c03f", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Mortalis Destroyer Squad",
         "id": "4fd3-d3c7-b186-b3cb",
         "hidden": false,
         "import": true,
         "targetId": "e29c-3dda-359e-79f5",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "b6ba-cbc9-5574-6b89", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Veteran Squad", "id": "3494-5245-4038-7ae7", "hidden": false, "import": true, "targetId": "a1a2-d9b6-1349-337a", "type": "selectionEntry"},
+      {
+        "name": "Legion Veteran Squad",
+        "id": "3494-5245-4038-7ae7",
+        "hidden": false,
+        "import": true,
+        "targetId": "a1a2-d9b6-1349-337a",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "64de-0af8-fbd4-82ea", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Techmarine Covenant",
         "id": "6879-d35b-f9fd-ff7e",
         "hidden": false,
         "import": true,
         "targetId": "4db1-50ab-7f65-88c0",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "9d47-e677-b98e-aee7", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Terminator Cataphractii Squad",
@@ -87,7 +167,9 @@
         "hidden": false,
         "import": true,
         "targetId": "c2e0-c10d-1d6c-0477",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "e94a-fc15-27b5-b70c", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Terminator Tartaros Squad",
@@ -95,16 +177,29 @@
         "hidden": false,
         "import": true,
         "targetId": "053d-266f-415e-b463",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "cfca-3208-4166-3dcd", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Saturnine Praetor", "id": "a54c-cf5e-539d-071c", "hidden": false, "import": true, "targetId": "3ce6-c39c-64cb-632e", "type": "selectionEntry"},
+      {
+        "name": "Legion Saturnine Praetor",
+        "id": "a54c-cf5e-539d-071c",
+        "hidden": false,
+        "import": true,
+        "targetId": "3ce6-c39c-64cb-632e",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "b8ae-2764-fc52-8bff", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Saturnine Terminator Squad",
         "id": "a515-79e9-ad5d-f6b4",
         "hidden": false,
         "import": true,
         "targetId": "8232-ff6e-e049-e73c",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "47a9-a886-5708-2c8f", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Saturnine Centurion",
@@ -112,7 +207,9 @@
         "hidden": false,
         "import": true,
         "targetId": "d835-c2ba-fbcb-7ac2",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "736f-7ef1-a1d3-cef7", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Saturnine Dreadnought",
@@ -120,7 +217,9 @@
         "hidden": false,
         "import": true,
         "targetId": "31fb-a0c2-2cdc-2b34",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "7421-812e-560f-c3b2", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Araknae Quad Accelerator Platform",
@@ -128,64 +227,159 @@
         "hidden": false,
         "import": true,
         "targetId": "2af8-dedc-a26c-a596",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "80c1-6652-fdcf-f5b7", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Assault Squad", "id": "cadd-4151-fa77-72d5", "hidden": false, "import": true, "targetId": "e21c-aa6e-802d-a49b", "type": "selectionEntry"},
-      {"name": "Legion Breacher Squad", "id": "8465-4cba-e0bf-9d0a", "hidden": false, "import": true, "targetId": "94bd-7065-eeda-43af", "type": "selectionEntry"},
-      {"name": "Legion Despoiler Squad", "id": "a716-9b4e-9d80-9dae", "hidden": false, "import": true, "targetId": "773a-68df-c62a-3b36", "type": "selectionEntry"},
+      {
+        "name": "Legion Assault Squad",
+        "id": "cadd-4151-fa77-72d5",
+        "hidden": false,
+        "import": true,
+        "targetId": "e21c-aa6e-802d-a49b",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "29b5-4393-89cf-29e0", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
+      {
+        "name": "Legion Breacher Squad",
+        "id": "8465-4cba-e0bf-9d0a",
+        "hidden": false,
+        "import": true,
+        "targetId": "94bd-7065-eeda-43af",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "0b7c-4c1f-3a59-7c36", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
+      {
+        "name": "Legion Despoiler Squad",
+        "id": "a716-9b4e-9d80-9dae",
+        "hidden": false,
+        "import": true,
+        "targetId": "773a-68df-c62a-3b36",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "3b4c-64db-da8e-e06c", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Reconnaissance Squad",
         "id": "16bc-14e8-fcea-9e2f",
         "hidden": false,
         "import": true,
         "targetId": "230d-f49c-7f37-887d",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "d570-2e5b-2c53-8d51", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Scout Squad", "id": "b2fe-833c-a122-ec36", "hidden": false, "import": true, "targetId": "afa6-c27c-5152-6734", "type": "selectionEntry"},
-      {"name": "Legion Tactical Squad", "id": "a630-eeb4-80ef-5dfa", "hidden": false, "import": true, "targetId": "6e02-9b69-b644-6bce", "type": "selectionEntry"},
+      {
+        "name": "Legion Scout Squad",
+        "id": "b2fe-833c-a122-ec36",
+        "hidden": false,
+        "import": true,
+        "targetId": "afa6-c27c-5152-6734",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "cbe4-f6c8-42e0-7d6a", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
+      {
+        "name": "Legion Tactical Squad",
+        "id": "a630-eeb4-80ef-5dfa",
+        "hidden": false,
+        "import": true,
+        "targetId": "6e02-9b69-b644-6bce",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "c92a-08d5-8d39-47c3", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Tactical Support Squad",
         "id": "5957-657b-dab4-6529",
         "hidden": false,
         "import": true,
         "targetId": "21ce-8c5e-f390-0a66",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "ae41-384f-0be9-e368", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Outrider Squad", "id": "152e-0547-471c-65bd", "hidden": false, "import": true, "targetId": "ce8e-f7a7-f769-4590", "type": "selectionEntry"},
+      {
+        "name": "Legion Outrider Squad",
+        "id": "152e-0547-471c-65bd",
+        "hidden": false,
+        "import": true,
+        "targetId": "ce8e-f7a7-f769-4590",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "3e11-bae3-7074-823b", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Proteus Land Speeder Squadron",
         "id": "1355-fc67-cd63-b064",
         "hidden": false,
         "import": true,
         "targetId": "c5b0-b0a5-d5ed-3d6a",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "42ae-9111-7880-f434", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Dreadclaw Drop Pod", "id": "479a-878e-bb54-dd41", "hidden": false, "import": true, "targetId": "420b-6706-11d0-9a6f", "type": "selectionEntry"},
+      {
+        "name": "Legion Dreadclaw Drop Pod",
+        "id": "479a-878e-bb54-dd41",
+        "hidden": false,
+        "import": true,
+        "targetId": "420b-6706-11d0-9a6f",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "cdb2-326b-0810-8605", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Sabre Strike Squadron",
         "id": "30d3-cd3a-6b66-21e8",
         "hidden": false,
         "import": true,
         "targetId": "de80-6a5c-a3b5-4761",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "3563-9e2c-597e-f1ec", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Seeker Squad", "id": "eef3-c56c-a65c-faa3", "hidden": false, "import": true, "targetId": "612b-b674-6474-50d9", "type": "selectionEntry"},
+      {
+        "name": "Legion Seeker Squad",
+        "id": "eef3-c56c-a65c-faa3",
+        "hidden": false,
+        "import": true,
+        "targetId": "612b-b674-6474-50d9",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "b2bc-1c7d-1cd8-8c2c", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Sky-Hunter Squadron",
         "id": "5231-0dd9-8a95-9b17",
         "hidden": false,
         "import": true,
         "targetId": "242a-41ec-3b4f-1fb6",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "cd1c-5747-7425-b699", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Kratos Squadron", "id": "8619-65a5-76c0-217e", "hidden": false, "import": true, "targetId": "b8b3-34ca-d522-4082", "type": "selectionEntry"},
+      {
+        "name": "Legion Kratos Squadron",
+        "id": "8619-65a5-76c0-217e",
+        "hidden": false,
+        "import": true,
+        "targetId": "b8b3-34ca-d522-4082",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "08cc-9be5-4d73-427f", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Fire Raptor Gunship",
         "id": "69ab-c0a7-e1c8-260d",
         "hidden": false,
         "import": true,
         "targetId": "cd29-cb14-d90e-3277",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "fd08-90e9-6c82-b12a", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Kharybdis Assault Claw",
@@ -193,16 +387,29 @@
         "hidden": false,
         "import": true,
         "targetId": "e912-273d-5782-89ca",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "15c6-5e3f-d615-4764", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Arquitor Squadron", "id": "a6b9-642a-f800-e320", "hidden": false, "import": true, "targetId": "5257-ed5f-537a-b6f6", "type": "selectionEntry"},
+      {
+        "name": "Legion Arquitor Squadron",
+        "id": "a6b9-642a-f800-e320",
+        "hidden": false,
+        "import": true,
+        "targetId": "5257-ed5f-537a-b6f6",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "e6b9-b689-8868-550f", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Deathstorm Drop Pod Squadron",
         "id": "bb68-ca71-df53-7873",
         "hidden": false,
         "import": true,
         "targetId": "717e-fc40-9972-7796",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "2474-fa95-b127-eaf3", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Deredeo Dreadnought Talon",
@@ -210,7 +417,9 @@
         "hidden": false,
         "import": true,
         "targetId": "2a15-2006-08b5-455b",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "8331-46aa-7eda-6181", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Heavy Support Squad",
@@ -218,7 +427,9 @@
         "hidden": false,
         "import": true,
         "targetId": "a1c0-5c95-e0f3-919e",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "1637-da73-3734-dc4b", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Land Raider Proteus Carrier Squadron",
@@ -226,7 +437,9 @@
         "hidden": false,
         "import": true,
         "targetId": "b878-ebbc-f940-4ed5",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "e33b-d6f9-c653-a75b", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Land Raider Spartan",
@@ -234,7 +447,9 @@
         "hidden": false,
         "import": true,
         "targetId": "7bfe-f2b0-8038-25eb",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "3cea-f5da-ae3c-798e", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Land Raider Proteus Explorator",
@@ -242,7 +457,9 @@
         "hidden": false,
         "import": true,
         "targetId": "2ec1-8512-2a5e-cd12",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "ed6a-d350-165b-f46b", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Leviathan Dreadnought Talon",
@@ -250,16 +467,29 @@
         "hidden": false,
         "import": true,
         "targetId": "8ff2-38fb-946a-2916",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "1972-6554-50ff-0f60", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Scorpius Squadron", "id": "1196-470f-5c02-4795", "hidden": false, "import": true, "targetId": "d42b-1b61-f2d8-4a8e", "type": "selectionEntry"},
+      {
+        "name": "Legion Scorpius Squadron",
+        "id": "1196-470f-5c02-4795",
+        "hidden": false,
+        "import": true,
+        "targetId": "d42b-1b61-f2d8-4a8e",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "ae99-f9be-d637-515e", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Sicaran Arcus Squadron",
         "id": "7977-79eb-b11c-e5c8",
         "hidden": false,
         "import": true,
         "targetId": "2eee-3ade-6bbb-d0df",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "8c4a-db75-ca35-aec1", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Sicaran Omega Squadron",
@@ -267,7 +497,9 @@
         "hidden": false,
         "import": true,
         "targetId": "0838-4f4a-6312-8cd3",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "6fa6-06cc-ad03-f761", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Sicaran Punisher Squadron",
@@ -275,16 +507,29 @@
         "hidden": false,
         "import": true,
         "targetId": "be8e-d9be-92c8-888b",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "7d5a-e390-2639-4446", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
-      {"name": "Legion Sicaran Squadron", "id": "bd10-5944-c5c8-60db", "hidden": false, "import": true, "targetId": "30af-2fa6-f374-9291", "type": "selectionEntry"},
+      {
+        "name": "Legion Sicaran Squadron",
+        "id": "bd10-5944-c5c8-60db",
+        "hidden": false,
+        "import": true,
+        "targetId": "30af-2fa6-f374-9291",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "6e17-f50a-c3c2-9852", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
       {
         "name": "Legion Sicaran Venator Squadron",
         "id": "9c48-efc8-0056-672f",
         "hidden": false,
         "import": true,
         "targetId": "ac60-ea6e-5fac-a637",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "73fb-f431-62b1-2369", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
       },
       {
         "name": "Legion Vindicator Squadron",
@@ -292,8 +537,30 @@
         "hidden": false,
         "import": true,
         "targetId": "e0ec-b010-4637-6e78",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "254d-6a33-6478-64c9", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "db25-019c-4ea7-5350"}]
+      },
+      {"name": "Loyalty", "id": "b808-5b8f-6886-60ca", "hidden": false, "import": true, "targetId": "2f62-82e4-d9a6-8a8b", "type": "selectionEntry"},
+      {
+        "name": "Army Rule",
+        "id": "9ed8-18b5-7cd6-84f6",
+        "hidden": false,
+        "import": true,
+        "targetId": "acdc-5786-9239-a2bb",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "TEST SERVER", "id": "ec52-f1f0-0507-cd3f", "hidden": false, "targetId": "118c-ffb9-0971-a9f0", "type": "rule"}]
+      },
+      {
+        "name": "Vehicle Damage Table (VDT)",
+        "id": "d9e6-58ad-9076-a04a",
+        "hidden": false,
+        "import": true,
+        "targetId": "87f9-73ce-6a11-fe28",
         "type": "selectionEntry"
-      }
-    ]
+      },
+      {"name": "Reactions", "id": "6935-94a7-8cf4-0228", "hidden": false, "import": true, "targetId": "0c81-1126-c104-8352", "type": "selectionEntry"}
+    ],
+    "sharedRules": [{"name": "TEST SERVER", "id": "118c-ffb9-0971-a9f0", "description": "THIS IS FOR TESTING PURPOSES ONLY", "hidden": false}]
   }
 }

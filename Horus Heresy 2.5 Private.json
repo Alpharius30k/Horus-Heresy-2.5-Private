@@ -116,6 +116,13 @@
         "hidden": false,
         "sortIndex": 8,
         "characteristicTypes": [{"name": "Description", "id": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Warlord Trait",
+        "id": "a75e-1616-bfee-af52",
+        "hidden": false,
+        "sortIndex": 5,
+        "characteristicTypes": [{"name": "Description", "id": "afb1-d9e0-e02d-6500"}]
       }
     ]
   }

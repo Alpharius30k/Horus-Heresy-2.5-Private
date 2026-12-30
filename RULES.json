@@ -16,10 +16,42 @@
       {"name": "Fast Attacker", "id": "d30b-7d60-79cd-5729", "hidden": false},
       {"name": "Heavy Support", "id": "649f-c7c4-9317-2f16", "hidden": false},
       {"name": "Fortification", "id": "b0c0-cc09-6dc2-6ba1", "hidden": false},
-      {"name": "Primarch", "id": "ad5c-579b-43e0-3ec3", "hidden": false},
+      {
+        "name": "Primarch",
+        "id": "ad5c-579b-43e0-3ec3",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "70d8-31e6-d07e-0a08",
+            "field": "568f-e27e-6992-5f7e",
+            "includeChildSelections": true,
+            "percentValue": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 25
+          }
+        ]
+      },
       {"name": "Compulsory HQ", "id": "1f73-7879-6d5b-da7a", "hidden": false},
       {"name": "Compulsory Troop", "id": "05fd-a5d9-42d1-0996", "hidden": false},
-      {"name": "Lord of War", "id": "f0e2-df17-01a3-85c8", "hidden": false},
+      {
+        "name": "Lord of War",
+        "id": "f0e2-df17-01a3-85c8",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "37a1-8731-c499-2e98",
+            "field": "568f-e27e-6992-5f7e",
+            "includeChildSelections": true,
+            "percentValue": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 25
+          }
+        ]
+      },
       {"name": "World Eaters", "id": "3d5a-925e-70f1-34df", "hidden": false},
       {"name": "Emperor's Children", "id": "4e18-adcb-b563-eef8", "hidden": false},
       {"name": "Iron Warriors", "id": "201d-65a0-1e8a-2aeb", "hidden": false},
@@ -40,7 +72,9 @@
       {"name": "Dark Angels", "id": "3113-a9c2-477a-d0cd", "hidden": false},
       {"name": "Independent Character", "id": "0183-b4e9-fa88-567b", "hidden": false},
       {"name": "Legion Astartes", "id": "46a5-556d-e10e-8a9e", "hidden": false},
-      {"name": "Retinue", "id": "5532-8d28-691e-b6ae", "hidden": false}
+      {"name": "Retinue", "id": "5532-8d28-691e-b6ae", "hidden": false},
+      {"name": "Loyalist", "id": "8124-71e9-3722-1231", "hidden": false},
+      {"name": "Traitor", "id": "ce79-6168-d8c2-184c", "hidden": false}
     ],
     "forceEntries": [
       {
@@ -252,7 +286,7 @@
         ]
       },
       {
-        "name": "CAVALRY",
+        "name": "CAVALARY",
         "id": "5207-6e3a-9307-a2c1",
         "hidden": false,
         "typeId": "9a47-075d-2bc3-7fa4",
@@ -1224,7 +1258,8 @@
         "name": "Breaching (X)",
         "id": "1813-1e6e-92ea-7351",
         "description": "Any wound roll made by a weapon with this that is equal to or greater then the value in the brackets becomes AP 2. This has no effect against **Vehicles**.",
-        "hidden": false
+        "hidden": false,
+        "alias": ["Breaching (1+)", "Breaching (2+)", "Breaching (3+)", "Breaching (4+)", "Breaching (5+)", "Breaching (6+)"]
       },
       {
         "name": "Graviton Collapse",
@@ -1319,6 +1354,12 @@
         "description": "Increase this models **Initiative** by the value in the brackets in the turn it makes a **charge** unless it was **Disorderly**",
         "hidden": false,
         "alias": ["Sudden Strike (1)"]
+      },
+      {
+        "name": "Sanctic",
+        "id": "0f73-01d4-5cac-da42",
+        "description": "This weapon always wounds **Daemons** on 2+ and any succsesful **Invulnerable Saves** must be **re-rolled**",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -1329,8 +1370,86 @@
         "import": true,
         "type": "upgrade",
         "constraints": [
-          {"id": "e058-72e0-3a27-6073", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
+          {"id": "e058-72e0-3a27-6072", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
           {"id": "7d0c-d724-b7c6-3624", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ]
+      },
+      {
+        "name": "Loyalty",
+        "id": "2f62-82e4-d9a6-8a8b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "ce83-1001-a48d-75ad", "hidden": false, "primary": true, "targetId": "f033-5b59-21e8-c7df"}],
+        "constraints": [
+          {"id": "fe31-71d0-7502-ba36", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "a705-00a8-bee9-e2d0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Loyalty",
+            "id": "1209-98c7-8c84-66f8",
+            "hidden": false,
+            "constraints": [
+              {"id": "c615-1241-d635-1305", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "8c9a-bf68-f3ba-6ce2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Loyalist",
+                "id": "2d5e-215a-ace6-bfbf",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Loyalist", "id": "94c7-d74e-f311-d4f8", "hidden": false, "primary": false, "targetId": "8124-71e9-3722-1231"}]
+              },
+              {
+                "name": "Traitor",
+                "id": "db94-c0e6-4ff1-2ee3",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Traitor", "id": "bf36-07f1-854e-cd85", "hidden": false, "primary": false, "targetId": "ce79-6168-d8c2-184c"}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Army Rule",
+        "id": "acdc-5786-9239-a2bb",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "a733-15d1-c10e-2adc", "hidden": false, "primary": true, "targetId": "f033-5b59-21e8-c7df"}],
+        "constraints": [
+          {"id": "1ef7-fc8c-26d1-70ac", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "203b-1d3a-d437-6ae8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ]
+      },
+      {
+        "name": "Vehicle Damage Table (VDT)",
+        "id": "87f9-73ce-6a11-fe28",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "fc0e-fd61-826e-8b14", "hidden": false, "primary": true, "targetId": "f033-5b59-21e8-c7df"}],
+        "constraints": [
+          {"id": "d963-f92c-eb50-a2ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "1e66-53a4-6eca-05ae", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "rules": [{"name": "Vehicle Damage Table", "id": "b5cd-e52d-922a-0be1", "hidden": false, "alias": ["VDT"]}]
+      },
+      {
+        "name": "Reactions",
+        "id": "0c81-1126-c104-8352",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "2167-b2c6-c164-8e09", "hidden": false, "primary": true, "targetId": "f033-5b59-21e8-c7df"}],
+        "constraints": [
+          {"id": "133b-1465-c5a1-0cea", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "be93-760f-e0bc-a23d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
         ]
       }
     ]

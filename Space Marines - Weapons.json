@@ -10525,6 +10525,144 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Mercy & Forgivness",
+        "id": "fd51-b592-c21e-0a29",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "7821-eaf9-3c23-cd36", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "92f8-4807-3d0c-0830",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          },
+          {"name": "Shred", "id": "d47b-ce1f-16b5-78bf", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Mercy",
+            "id": "cd20-106d-8633-fb87",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "0", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Shred, Murderous Strike (4+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          },
+          {
+            "name": "Forgivness",
+            "id": "a169-d8b0-1b56-ba91",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "0", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Shred, Murderous Strike (4+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Widowmaker",
+        "id": "978a-16df-5392-4a7c",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "68d2-270e-249d-f02c", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Rending (X)",
+            "id": "82ac-d9b6-39ba-ee45",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          },
+          {
+            "name": "Assault X",
+            "id": "7ed0-9e0b-dcb9-7ee7",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Widowmaker",
+            "id": "634a-5164-384d-08b4",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "4", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 3, Rending (4+)", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Needle", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Night's Whisper",
+        "id": "de1b-09f4-f311-3e28",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "95b2-2ff4-a2bf-93b7", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "3e92-b49e-5e66-fde4",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Master-Crafted", "id": "74c8-d7d8-4f3d-da3e", "hidden": false, "targetId": "e266-6bcf-8e69-c639", "type": "rule"},
+          {"name": "Two-Handed", "id": "0064-9c95-1be8-4b29", "hidden": false, "targetId": "69b5-b16e-d65e-94eb", "type": "rule"},
+          {
+            "name": "Duellist's Edge (X)",
+            "id": "9d5b-39d0-e427-5143",
+            "hidden": false,
+            "targetId": "308c-dfc4-3096-1cde",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Night's Whisper",
+            "id": "c662-3c47-4d1f-c438",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Two-handed, Duellist's Edge (1), Murderous Strike (6+), Master-crafted", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [

@@ -1,0 +1,1375 @@
+{
+  "catalogue": {
+    "name": "Space Marines - Night Lords",
+    "id": "e53c-fe30-8f40-b29f",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-f64d-4d73-3ef5-aaea",
+    "gameSystemRevision": 1,
+    "library": false,
+    "revision": 1,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {"name": "RULES", "id": "4b8e-39f6-72f8-85a9", "targetId": "cf8a-2e8e-655c-1c5b", "type": "catalogue"},
+      {"name": "Space Marine - Basic Unit and RoW", "id": "5a04-8cbd-2a55-f515", "targetId": "a33c-37c2-2b2c-3796", "type": "catalogue"}
+    ],
+    "categoryEntries": [
+      {"name": "Konrad Curze", "id": "fa42-ca59-10df-217a", "hidden": false},
+      {"name": "Sire of the Night lords", "id": "d9f9-59ce-cde2-3f9b", "hidden": false},
+      {"name": "Sevatar", "id": "0ea6-8c10-e6a9-b15b", "hidden": false},
+      {"name": "Master of the Atramentar", "id": "f53d-0971-9e49-1071", "hidden": false}
+    ],
+    "entryLinks": [
+      {
+        "name": "Konrad Curze",
+        "id": "1c6f-1728-3c3d-6e37",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "8484-7993-ef7f-83a5",
+        "type": "selectionEntry"
+      },
+      {"name": "Sevatar", "id": "a41b-eb03-4232-13aa", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5616-c6a9-d1fb-2a0f", "type": "selectionEntry"},
+      {
+        "name": "Legion Centurion",
+        "id": "1c5a-fe20-f03a-4b00",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "fe6a-5f78-594b-955",
+        "type": "selectionEntry"
+      },
+      {"name": "Loyalty", "id": "ff8d-22a2-dce8-55a5", "hidden": false, "import": true, "targetId": "2f62-82e4-d9a6-8a8b", "type": "selectionEntry"},
+      {
+        "name": "Vehicle Damage Table (VDT)",
+        "id": "88bf-fb36-b6ab-2a63",
+        "hidden": false,
+        "import": true,
+        "targetId": "87f9-73ce-6a11-fe28",
+        "type": "selectionEntry"
+      },
+      {"name": "Reactions", "id": "7311-af6e-5c77-a4fc", "hidden": false, "import": true, "targetId": "0c81-1126-c104-8352", "type": "selectionEntry"},
+      {
+        "name": "Army Rule",
+        "id": "5629-fb3d-b938-7082",
+        "hidden": false,
+        "import": true,
+        "targetId": "acdc-5786-9239-a2bb",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "A Talent for Murder", "id": "6b37-1530-0e7c-2d50", "hidden": false, "targetId": "84f0-21e8-4f00-0df9", "type": "rule"}]
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "A Talent for Murder",
+        "id": "84f0-21e8-4f00-0df9",
+        "description": "When a model with this rule makes a **shooting** or **melee attack** against an **enemy unit** that is **Pinned**, **Falling Back** or **outnumbered** by the attacking unit it gains +1 to **wound** or **Armour Penetration rolls**.",
+        "hidden": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Konrad Curze",
+        "id": "8484-7993-ef7f-83a5",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Primarch", "id": "1a18-f01a-de86-27f3", "hidden": false, "primary": true, "targetId": "ad5c-579b-43e0-3ec3"},
+          {"name": "Unit Type: PRIMARCH", "id": "a726-c791-0c5b-6d28", "hidden": false, "primary": false, "targetId": "24f2-9782-1d09-1927"},
+          {"name": "Unit Sub-Type: Psyker", "id": "34b3-238a-5370-7cbf", "hidden": false, "primary": false, "targetId": "fd86-f466-a719-18c1"},
+          {"name": "Unit Sub-Type: Unique", "id": "bb17-4769-35b5-eda1", "hidden": false, "primary": false, "targetId": "d632-c73e-decc-3a55"},
+          {"name": "Legion Astartes", "id": "cf37-d186-f008-b2a7", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Night Lords", "id": "852f-51c0-f3bd-ddc4", "hidden": false, "primary": false, "targetId": "460c-dc9e-adab-b126"},
+          {"name": "Master of the Legion", "id": "d464-571f-2bab-7168", "hidden": false, "primary": false, "targetId": "046b-596c-2911-6cb7"},
+          {"name": "Konrad Curze", "id": "5a64-54a3-624e-25c8", "hidden": false, "primary": false, "targetId": "fa42-ca59-10df-217a"},
+          {"name": "Traitor", "id": "2c24-6e4b-f623-624d", "hidden": false, "primary": false, "targetId": "ce79-6168-d8c2-184c"}
+        ],
+        "constraints": [{"id": "7ae5-6f02-be72-fb5e", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 450}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "f127-d455-bd03-f16b",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "17f4-7297-42a4-8a5e",
+            "type": "selectionEntry",
+            "constraints": [{"id": "ece2-75e0-e358-bd8e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}],
+            "modifiers": [{"field": "category", "type": "add", "value": "d9f9-59ce-cde2-3f9b"}]
+          },
+          {
+            "name": "Glimpse of Death",
+            "id": "9637-2310-e43c-94da",
+            "hidden": false,
+            "import": true,
+            "targetId": "492f-5da0-3840-a4cc",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "9708-4c01-a1a1-bef3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "686c-d06a-f880-789d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Hit and Run", "id": "b8a9-1333-eb87-6bf4", "hidden": false, "targetId": "00b5-fb92-82f3-35fa", "type": "rule"},
+          {
+            "name": "Fear (X)",
+            "id": "755e-597d-2ed7-7b5e",
+            "hidden": false,
+            "targetId": "7337-a55c-c56d-7eba",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          },
+          {"name": "Night Vision", "id": "819a-f8b5-0749-f28f", "hidden": false, "targetId": "5244-551e-f4ec-a201", "type": "rule"},
+          {"name": "Bloody Murder", "id": "b105-b55a-f1ca-43ea", "hidden": false, "targetId": "904b-e3b0-fa94-7800", "type": "profile"},
+          {"name": "Psyker", "id": "1778-2eed-5ade-d6b7", "hidden": false, "targetId": "3f11-1404-fb59-7637", "type": "profile"},
+          {"name": "PRIMARCH", "id": "2f5b-e269-cc5d-e7c2", "hidden": false, "targetId": "d72e-6a6c-a0ab-7917", "type": "profile"},
+          {"name": "A Talent for Murder", "id": "83bc-a299-11fd-a4df", "hidden": false, "targetId": "84f0-21e8-4f00-0df9", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Konrad Curze",
+            "id": "362a-d052-c326-f437",
+            "hidden": false,
+            "typeId": "e678-c8fe-a565-93c5",
+            "typeName": "Infantry",
+            "characteristics": [
+              {"name": "Movement", "$text": "8\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+              {"name": "Weapon Skill", "$text": "8", "typeId": "a0ba-c01d-fe3a-23f3"},
+              {"name": "Ballistic Skill", "$text": "7", "typeId": "4ba7-47e3-759a-1a7d"},
+              {"name": "Strength", "$text": "6", "typeId": "2bb0-a52c-77e8-4cfd"},
+              {"name": "Toughness", "$text": "6", "typeId": "aaf7-d7f2-1be3-7f0d"},
+              {"name": "Wounds", "$text": "6", "typeId": "df62-8307-9e6b-9242"},
+              {"name": "Inniative", "$text": "7", "typeId": "61c9-e4cb-715a-b5ea"},
+              {"name": "Attacks", "$text": "7", "typeId": "645f-3e2d-efa2-0aac"},
+              {"name": "Leadership", "$text": "10", "typeId": "0abd-4286-85ca-5d60"},
+              {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+              {"name": "Invulnerable Save", "$text": "4+", "typeId": "c306-61ec-2149-e58f"},
+              {"name": "Base Size", "$text": "40mm", "typeId": "8a2a-13bb-abf5-f67a"}
+            ]
+          },
+          {
+            "name": "The King of Terror",
+            "id": "1507-0857-2fd3-a272",
+            "hidden": false,
+            "typeId": "49eb-358f-9832-ca84",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When **Konrad Curze** and his unit ends combat by destroying all **enemy units** as **casualties**/ **sweeping advance** all **enemy units** not **locked in combat** and can draw **line of sight** to **Konrad Curze** must immedietly take a **Pinning test**",
+                "typeId": "1d60-d852-d45b-b982"
+              }
+            ]
+          },
+          {
+            "name": "Sire of the Night Lords",
+            "id": "8077-16a2-a27f-f4ed",
+            "hidden": false,
+            "typeId": "a75e-1616-bfee-af52",
+            "typeName": "Warlord Trait",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "All models with the **INFANTRY**, **DREADNOUGHT** or **CAVALARY** unit type and are **Night Lords** that are in the same army gain **Night Vision** and **Bloody Murder** special rule and are **immune** to **Fear (X)**.\n\n\nYou can make 1 **additional reaction** in the **movement phase** while **Konrad Curze** has not been removed as a **casualty**.",
+                "typeId": "afb1-d9e0-e02d-6500"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "e60f-148d-cd1f-ecd5",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Frag Grenades",
+                "id": "fc14-0a10-e193-ff5d",
+                "hidden": false,
+                "import": true,
+                "targetId": "1a56-ac3c-269d-e0c9",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "4df3-3449-3fa6-b4d8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5a3d-d072-e264-4e82", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Nightmares Mantle",
+                "id": "a2c3-d1a6-3822-e49b",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "4064-7d03-e5db-869e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "34a8-d796-1b13-9952", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Nightmares Mantle",
+                    "id": "8902-11af-4312-4c9b",
+                    "hidden": false,
+                    "typeId": "f32c-234b-5490-19cd",
+                    "typeName": "Wargear",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "**Konrad Curze** ignores all **modifiers** to his **movement**, **automatically passess dangerous terrain tests** and when choosing to **Run** add 12\" instead of his **initiative**.",
+                        "typeId": "0275-2ad4-2dfc-1d1c"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Weapons",
+            "id": "08a1-7489-30fe-3108",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Mercy & Forgivness",
+                "id": "0ea6-6bda-13c2-5130",
+                "hidden": false,
+                "import": true,
+                "targetId": "fd51-b592-c21e-0a29",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "3f1f-5ea3-8db6-706c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "e257-19c8-f2b4-e844", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 6}]
+              },
+              {
+                "name": "Widowmaker",
+                "id": "7a09-ec93-fa90-3044",
+                "hidden": false,
+                "import": true,
+                "targetId": "978a-16df-5392-4a7c",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8b4a-e215-6713-dead", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "a3ee-d5e4-dfff-0f5e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sevatar",
+        "id": "5616-c6a9-d1fb-2a0f",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "HQ", "id": "a40b-ae6a-9b84-8613", "hidden": false, "primary": true, "targetId": "207e-9ef2-2a16-fb4a"},
+          {"name": "Compulsory HQ", "id": "3b86-a2be-7e57-24e6", "hidden": false, "primary": false, "targetId": "1f73-7879-6d5b-da7a"},
+          {"name": "Unit Type: INFANTRY", "id": "33a9-e736-60a4-f815", "hidden": false, "primary": false, "targetId": "d9d0-8f5d-0a3e-d5b1"},
+          {"name": "Unit Sub-Type: Character", "id": "380b-011e-3b42-7bed", "hidden": false, "primary": false, "targetId": "a038-dc7d-abdb-d89d"},
+          {"name": "Unit Sub-Type: Psyker", "id": "1f6a-02c1-0647-ae5f", "hidden": false, "primary": false, "targetId": "fd86-f466-a719-18c1"},
+          {"name": "Unit Sub-Type: Unique", "id": "aec7-ec4b-048b-6c1b", "hidden": false, "primary": false, "targetId": "d632-c73e-decc-3a55"},
+          {"name": "Legion Astartes", "id": "a998-7f0e-5c49-5176", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Night Lords", "id": "ee2b-fd55-ebbc-d5fc", "hidden": false, "primary": false, "targetId": "460c-dc9e-adab-b126"},
+          {"name": "Master of the Legion", "id": "ad0f-430e-d0ed-60fb", "hidden": false, "primary": false, "targetId": "046b-596c-2911-6cb7"},
+          {"name": "Sevatar", "id": "bee8-1b00-5fb9-0b60", "hidden": false, "primary": false, "targetId": "0ea6-8c10-e6a9-b15b"},
+          {"name": "Traitor", "id": "e207-dd2c-ba76-4a4d", "hidden": false, "primary": false, "targetId": "ce79-6168-d8c2-184c"}
+        ],
+        "constraints": [{"id": "f74f-55da-17bd-3228", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 220}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "65a5-15a0-a70c-d1b3",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "17f4-7297-42a4-8a5e",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "category", "type": "add", "value": "f53d-0971-9e49-1071"}]
+          },
+          {
+            "name": "Shadows of Past and Future",
+            "id": "dd6a-1736-4103-5e5a",
+            "hidden": false,
+            "import": true,
+            "targetId": "ebf2-9485-9243-16f2",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "1201-8918-c745-e9c1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "ac03-eaf1-af70-3c01", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Relentless", "id": "c54b-0764-27f3-92af", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
+          {"name": "Independent Charecter", "id": "3304-6e9c-4ffa-45ad", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"},
+          {
+            "name": "Fear (X)",
+            "id": "bd50-70c8-827b-2ddd",
+            "hidden": false,
+            "targetId": "7337-a55c-c56d-7eba",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {
+            "name": "Precision Strikes (X)",
+            "id": "18d4-e466-9429-abc0",
+            "hidden": false,
+            "targetId": "79e6-4108-6203-04f2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          },
+          {"name": "Bloody Murder", "id": "b962-7bee-0bfa-a29b", "hidden": false, "targetId": "904b-e3b0-fa94-7800", "type": "profile"},
+          {
+            "name": "Night Vision",
+            "id": "bd62-f061-4607-6398",
+            "hidden": false,
+            "targetId": "5244-551e-f4ec-a201",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d9f9-59ce-cde2-3f9b",
+                    "childName": "Sire of the Night lords",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "A Talent for Murder", "id": "6ff1-682d-083b-4bbc", "hidden": false, "targetId": "84f0-21e8-4f00-0df9", "type": "rule"},
+          {"name": "Psyker", "id": "b6ca-f12d-3278-ad06", "hidden": false, "targetId": "3f11-1404-fb59-7637", "type": "profile"},
+          {"name": "INFANTRY", "id": "655d-0df0-2b6a-6d86", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
+          {"name": "Character", "id": "974b-6276-7a32-a1a1", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Dirty Fighter",
+            "id": "a5f6-ec94-84c9-3984",
+            "hidden": false,
+            "typeId": "49eb-358f-9832-ca84",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While in a **challenge** with a **Charecter** who has a **WS** of 5 or more **Sevatar** gains **Instant Death** on all attcks made during the **challenge**",
+                "typeId": "1d60-d852-d45b-b982"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "dbe8-00b7-be6a-2399",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Iron Halo",
+                "id": "b4fd-085e-e1bf-c1db",
+                "hidden": false,
+                "import": true,
+                "targetId": "ddf7-9f19-8dc4-66d2",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "0d0e-ba53-48d4-e191", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7578-6ef5-67a7-b68b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Frag Grenades",
+                "id": "2435-48a6-be58-ea96",
+                "hidden": false,
+                "import": true,
+                "targetId": "1a56-ac3c-269d-e0c9",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "58ea-cf59-a208-bcaa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d52c-0f9c-9dd4-6cc1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Krak Grenades",
+                "id": "98b4-d8a8-b6b6-7ace",
+                "hidden": false,
+                "import": true,
+                "targetId": "bd7d-b651-3932-addb",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "c320-51e2-dd9a-ab9f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d091-f324-c530-e3b1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Weapons",
+            "id": "3294-429e-b0e2-83a0",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Bolt Pistol",
+                "id": "20bf-b2d1-0ea7-945c",
+                "hidden": false,
+                "import": true,
+                "targetId": "6f6c-1233-1768-dc2f",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "288a-880f-dd82-fea1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b324-5fae-33d0-c1d3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Night's Whisper",
+                "id": "9452-f1ad-81a9-7efb",
+                "hidden": false,
+                "import": true,
+                "targetId": "de1b-09f4-f311-3e28",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "1d32-61e3-2187-283d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2a4c-23af-7f21-76b9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Centurion",
+        "id": "fe6a-5f78-594b-955",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "HQ", "id": "06cf-c513-9abc-b8d9", "hidden": false, "primary": true, "targetId": "207e-9ef2-2a16-fb4a"},
+          {"name": "Compulsory HQ", "id": "2083-1ceb-eb51-2453", "hidden": false, "primary": false, "targetId": "1f73-7879-6d5b-da7a"},
+          {"name": "Unit Type: INFANTRY", "id": "4df7-3260-4220-b553", "hidden": false, "primary": false, "targetId": "d9d0-8f5d-0a3e-d5b1"},
+          {"name": "Unit Sub-Type: Character", "id": "4a6b-ba09-d4cd-872a", "hidden": false, "primary": false, "targetId": "a038-dc7d-abdb-d89d"},
+          {"name": "Legion Astartes", "id": "34ac-10ac-304b-870b", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Centurion", "id": "ce62-5e0f-b9aa-f78a", "hidden": false, "primary": false, "targetId": "8efd-4f01-31ce-a072"},
+          {"name": "Night Lords", "id": "fc5d-538e-0feb-b2ef", "hidden": false, "primary": false, "targetId": "460c-dc9e-adab-b126"}
+        ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 60}],
+        "entryLinks": [{"name": "Warlord", "id": "03d6-1b5a-6b60-b13a", "hidden": false, "import": true, "sortIndex": 1, "targetId": "17f4-7297-42a4-8a5e", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "Independent Charecter", "id": "3ebc-c7f6-464e-7016", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"},
+          {"name": "Relentless", "id": "de3f-3b0d-82d9-3af2", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
+          {"name": "Character", "id": "8441-63ee-4706-e126", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"},
+          {
+            "name": "INFANTRY",
+            "id": "b929-400e-ac91-552c",
+            "hidden": false,
+            "targetId": "d2b4-6006-b680-c642",
+            "type": "profile",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "2093-76f7-2b9c-3725",
+                        "childName": "Spatha Combat Bike",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "model-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9db6-f8ea-4bc9-9836",
+                        "childName": "Scimitar Jetbike",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "model-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "A Talent for Murder", "id": "06b7-dafe-4ef6-cee5", "hidden": false, "targetId": "84f0-21e8-4f00-0df9", "type": "rule"},
+          {
+            "name": "Night Vision",
+            "id": "f6d1-ac47-c5ca-910d",
+            "hidden": false,
+            "targetId": "5244-551e-f4ec-a201",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d9f9-59ce-cde2-3f9b",
+                    "childName": "Sire of the Night lords",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Bloody Murder",
+            "id": "f178-5138-4ad1-d37b",
+            "hidden": false,
+            "targetId": "904b-e3b0-fa94-7800",
+            "type": "profile",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d9f9-59ce-cde2-3f9b",
+                    "childName": "Sire of the Night lords",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8124-71e9-3722-1231",
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ce79-6168-d8c2-184c",
+            "conditions": [
+              {
+                "childId": "db94-c0e6-4ff1-2ee3",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Legion Centurion",
+            "id": "3ab5-1abd-baf3-7c8",
+            "hidden": false,
+            "typeId": "e678-c8fe-a565-93c5",
+            "typeName": "Infantry",
+            "characteristics": [
+              {"name": "Movement", "$text": "7\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+              {"name": "Weapon Skill", "$text": "5", "typeId": "a0ba-c01d-fe3a-23f3"},
+              {"name": "Ballistic Skill", "$text": "5", "typeId": "4ba7-47e3-759a-1a7d"},
+              {"name": "Strength", "$text": "4", "typeId": "2bb0-a52c-77e8-4cfd"},
+              {"name": "Toughness", "$text": "4", "typeId": "aaf7-d7f2-1be3-7f0d"},
+              {"name": "Wounds", "$text": "2", "typeId": "df62-8307-9e6b-9242"},
+              {"name": "Inniative", "$text": "5", "typeId": "61c9-e4cb-715a-b5ea"},
+              {"name": "Attacks", "$text": "3", "typeId": "645f-3e2d-efa2-0aac"},
+              {"name": "Leadership", "$text": "9", "typeId": "0abd-4286-85ca-5d60"},
+              {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+              {"name": "Invulnerable Save", "$text": "", "typeId": "c306-61ec-2149-e58f"},
+              {"name": "Base Size", "$text": "32mm", "typeId": "8a2a-13bb-abf5-f67a"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "969f-0cc1-0694-a5b",
+            "collapsible": true,
+            "hidden": false,
+            "sortIndex": 1,
+            "entryLinks": [
+              {
+                "name": "Krak Grenades",
+                "id": "627c-38df-c211-0deb",
+                "hidden": false,
+                "import": true,
+                "targetId": "bd7d-b651-3932-addb",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "91fd-4904-15f0-3203", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0b81-9bbc-ead1-a6d7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Frag Grenades",
+                "id": "b528-eb91-fc1c-b4a9",
+                "hidden": false,
+                "import": true,
+                "targetId": "1a56-ac3c-269d-e0c9",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8595-1679-5502-c745", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4e50-e39b-1289-d54b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Refractor Field",
+                "id": "5a76-52bd-9060-1778",
+                "hidden": false,
+                "import": true,
+                "targetId": "ba09-01c8-3790-f8e3",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6e65-0a1e-de9d-7d53", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "843f-924e-afbd-2268", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Optional",
+                "id": "2791-d6f7-e5ef-b5e",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Combat Sheild",
+                    "id": "cd5a-1af3-c6d3-5cb1",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "55ae-567a-6a79-1e0a",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "e1fc-30f2-31d9-80a3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                  },
+                  {
+                    "name": "Melta Bomb",
+                    "id": "601f-6e76-edec-65ab",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8436-a1d6-1789-bdbc",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "f787-2b2f-df3e-ce15", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Lords of Murder",
+                    "id": "9251-2aa0-abb2-9dfc",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4e78-a256-adec-6ee4",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "8192-4925-1ab8-6e50", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                  },
+                  {
+                    "name": "Prey Sight",
+                    "id": "af5b-038c-44cf-030b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b3a3-115b-9472-7814",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "95b2-31af-470c-bd4a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}]
+                  },
+                  {
+                    "name": "Trophies of Judgement",
+                    "id": "bc1c-25fa-6951-08a5",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "94b7-3429-be3a-ae27",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "6fe5-f623-07f5-5c5e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "infoLinks": [
+                      {
+                        "name": "Fear (X)",
+                        "id": "b010-01de-ef00-b28f",
+                        "hidden": false,
+                        "targetId": "7337-a55c-c56d-7eba",
+                        "type": "rule",
+                        "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Mobility",
+                "id": "af2b-9a82-1726-b1b",
+                "hidden": false,
+                "constraints": [{"id": "1e20-3f09-5c89-0c4c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Warhawk Jump Pack",
+                    "id": "f5d1-8a3f-1432-f88d",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5375-f848-b0f8-effc",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}]
+                  },
+                  {
+                    "name": "Spatha Combat Bike",
+                    "id": "8a72-dd0a-67f3-698d",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2093-76f7-2b9c-3725",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}]
+                  },
+                  {
+                    "name": "Scimitar Jetbike",
+                    "id": "383f-c991-3e69-484a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "9db6-f8ea-4bc9-9836",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 30}]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "a192-797d-f120-0d04",
+                        "childName": "Unit Sub-Type: Heavy",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "model-self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Weapons",
+            "id": "a331-c54a-47a8-bc2",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Optional",
+                "id": "77a5-25ef-5724-26f",
+                "hidden": false,
+                "constraints": [{"id": "8c58-3500-8383-6f1d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Bolter",
+                    "id": "73ca-b75b-c920-c4a3",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6053-d331-0827-925f",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                  },
+                  {
+                    "name": "Combi-Disitigrator",
+                    "id": "9a80-1bc6-9173-fb8e",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b7fe-a3cc-cb7d-44cb",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Combi-flamer",
+                    "id": "52fc-6eb9-ff7e-8775",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "ed24-6ff9-f708-2e42",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                  },
+                  {
+                    "name": "Combi-Grenade Laucher",
+                    "id": "07c9-d1db-9547-bfa2",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "dd2c-0981-4119-61c1",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                  },
+                  {
+                    "name": "Combi-Meltagun",
+                    "id": "5919-dbc2-f4a9-24fc",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "92cc-b3c6-e0c6-d0c9",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Combi-Plasma Gun",
+                    "id": "21c8-3a7f-cdad-a357",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6de3-da27-f919-cfa2",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Combi-Volkite Charger",
+                    "id": "9a82-aa6e-1e0c-ae14",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "241c-4838-78ae-4032",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}]
+                  },
+                  {
+                    "name": "Volkite Charger",
+                    "id": "99d5-d395-96da-2436",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2c1e-d23d-3080-b754",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                  },
+                  {
+                    "name": "Astartes Shotgun",
+                    "id": "8243-ca3c-0f7d-585b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "9395-04d8-3404-6395",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                  },
+                  {
+                    "name": "Nemesis Bolter",
+                    "id": "b04a-e6fc-319c-2570",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "dd1d-5fe0-9308-3817",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "1st Weapon",
+                "id": "a0ea-3709-9ce5-b78",
+                "defaultSelectionEntryId": "4110-db83-4681-57a4",
+                "hidden": false,
+                "constraints": [
+                  {"id": "0a06-c375-4ea3-82ea", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0031-030c-44f9-8e11", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Bolt Pistol", "id": "4110-db83-4681-57a4", "hidden": false, "import": true, "targetId": "6f6c-1233-1768-dc2f", "type": "selectionEntry"},
+                  {
+                    "name": "Volkite Serpenta",
+                    "id": "cbc7-6197-86dd-71f8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "454a-73ef-bf83-4c6b",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                  },
+                  {
+                    "name": "Plasma Pistol",
+                    "id": "5109-270e-7e8d-e371",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "17c8-be8b-5312-de40",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Boarding Sheild",
+                    "id": "ebd1-2d91-f5e9-660a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "038c-5b3c-9e25-53bf",
+                    "type": "selectionEntry",
+                    "infoLinks": [{"name": "Heavy", "id": "06b4-8175-0a66-9825", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"}],
+                    "modifiers": [{"affects": "self.entries.recursive", "field": "category", "scope": "model-self", "type": "add", "value": "a192-797d-f120-0d04"}]
+                  },
+                  {
+                    "name": "Hand Flamer",
+                    "id": "62f8-4e9b-8f5f-d01b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "f7e3-2fb1-f8d1-be33",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                  },
+                  {
+                    "name": "Chainaxe",
+                    "id": "e23b-2281-6ce8-1903",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "7e4a-4be4-c21e-2ec5",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Charnabal Glaive",
+                    "id": "333a-d546-b5b3-62b1",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1284-d65d-0644-a1bd",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power Sword",
+                    "id": "32d5-e177-35a5-5dde",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "30bc-ac22-efce-7935",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power Axe",
+                    "id": "dccc-9b67-6dbb-30e8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "ffbc-a5c9-0b6a-8e4d",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power Lance",
+                    "id": "7bf3-cf16-62c9-2d1b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "37b3-7f10-eff6-b1d2",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power Maul",
+                    "id": "e29c-7c81-d185-245f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c823-44d7-9b0a-f62c",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Lightning Claw",
+                    "id": "7538-4b97-1799-16c5",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1718-5786-3016-d984",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Charnabal Sabre",
+                    "id": "9160-86ba-1c0a-214e",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "cf5f-bd06-d7d2-10e7",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Charnabal Tabar",
+                    "id": "6a8e-81f3-6b93-a8f8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "3576-aaf3-a58a-4aa3",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power fist",
+                    "id": "e826-916f-4b13-a6a8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2a5e-b2cb-229e-772c",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Thunder Hammer",
+                    "id": "ea6f-933b-fd2e-206c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6f09-4897-49c1-dc20",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 30}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Chainblade",
+                    "id": "9f64-1a54-ace4-d5ed",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "151d-139f-cfec-8431",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Chainglaive",
+                    "id": "15aa-3c69-903c-092f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "632a-7239-a374-c6e5",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Headsman's axe",
+                    "id": "acbb-b273-0868-70dc",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c1ae-cc79-f367-bc91",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 30}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Escaton Power Claw",
+                    "id": "1a57-b30d-e02a-9594",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2998-732c-885b-f562",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 35}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  }
+                ]
+              },
+              {
+                "name": "2nd Weapon",
+                "id": "3c9c-9119-30a2-b24",
+                "defaultSelectionEntryId": "17f6-2aba-278b-a356",
+                "hidden": false,
+                "constraints": [
+                  {"id": "a661-9895-c67c-b71b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ddeb-7c04-6a81-bed3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Chainsword", "id": "17f6-2aba-278b-a356", "hidden": false, "import": true, "targetId": "3595-efbe-d50c-0bd5", "type": "selectionEntry"},
+                  {
+                    "name": "Volkite Serpenta",
+                    "id": "31ad-e0d1-8266-fd5a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "454a-73ef-bf83-4c6b",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                  },
+                  {
+                    "name": "Plasma Pistol",
+                    "id": "b620-1f34-adc6-3b58",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "17c8-be8b-5312-de40",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+                  },
+                  {
+                    "name": "Boarding Sheild",
+                    "id": "8a0b-d691-1433-fbf8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "038c-5b3c-9e25-53bf",
+                    "type": "selectionEntry",
+                    "infoLinks": [{"name": "Heavy", "id": "0d02-2624-fce8-3f51", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"}],
+                    "modifiers": [{"affects": "self.entries.recursive", "field": "category", "scope": "model-self", "type": "add", "value": "a192-797d-f120-0d04"}]
+                  },
+                  {
+                    "name": "Hand Flamer",
+                    "id": "f8d9-8a33-d397-b5e2",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "f7e3-2fb1-f8d1-be33",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 2}]
+                  },
+                  {
+                    "name": "Chainaxe",
+                    "id": "64ea-758f-3a29-cf73",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "7e4a-4be4-c21e-2ec5",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Charnabal Glaive",
+                    "id": "311c-e3c3-97f9-27f1",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1284-d65d-0644-a1bd",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power Sword",
+                    "id": "c697-328c-eda2-dca2",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "30bc-ac22-efce-7935",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power Axe",
+                    "id": "521b-3454-6743-a494",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "ffbc-a5c9-0b6a-8e4d",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power Lance",
+                    "id": "056b-98cd-65fb-b649",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "37b3-7f10-eff6-b1d2",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power Maul",
+                    "id": "84f3-4012-df11-a2ec",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c823-44d7-9b0a-f62c",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Lightning Claw",
+                    "id": "29e5-8c17-0eba-7ae5",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1718-5786-3016-d984",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
+                    "modifiers": [
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4},
+                      {
+                        "field": "568f-e27e-6992-5f7e",
+                        "type": "set",
+                        "value": 0,
+                        "conditionGroups": [
+                          {
+                            "type": "and",
+                            "conditionGroups": [
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "2093-76f7-2b9c-3725", "childName": "Spatha Combat Bike", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1},
+                                  {"childId": "9db6-f8ea-4bc9-9836", "childName": "Scimitar Jetbike", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}
+                                ]
+                              }
+                            ],
+                            "conditions": [{"childId": "1718-5786-3016-d984", "childName": "Lightning Claw", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 2}]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Charnabal Sabre",
+                    "id": "ffb5-3733-11c5-50ea",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "cf5f-bd06-d7d2-10e7",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Charnabal Tabar",
+                    "id": "ca86-c181-b7bb-f9ab",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "3576-aaf3-a58a-4aa3",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Power fist",
+                    "id": "6b7e-29b9-32e7-452f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2a5e-b2cb-229e-772c",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Thunder Hammer",
+                    "id": "c953-9846-7406-363e",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6f09-4897-49c1-dc20",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 30}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Escaton Power Claw",
+                    "id": "f7b4-a379-fc3d-3395",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2998-732c-885b-f562",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 35}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Headsman's axe",
+                    "id": "8a6b-86c9-6e8a-3e53",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c1ae-cc79-f367-bc91",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 30}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "multiply", "value": 4}]
+                  },
+                  {
+                    "name": "Chainglaive",
+                    "id": "904c-15a0-2f4b-fefc",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "632a-7239-a374-c6e5",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  },
+                  {
+                    "name": "Chainblade",
+                    "id": "7a7b-6700-d65f-ecea",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "151d-139f-cfec-8431",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2aea-46db-3714-dc83", "type": "increment", "value": 4}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [{"name": "Legion Warlord Traits", "id": "ee5b-c732-f418-5c90", "hidden": false}, {"name": "Legion Rites of War", "id": "b287-bd21-aaa4-8205", "hidden": false}]
+  }
+}
