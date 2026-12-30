@@ -177,6 +177,122 @@
         "import": true,
         "targetId": "242a-41ec-3b4f-1fb6",
         "type": "selectionEntry"
+      },
+      {"name": "Legion Kratos Squadron", "id": "8619-65a5-76c0-217e", "hidden": false, "import": true, "targetId": "b8b3-34ca-d522-4082", "type": "selectionEntry"},
+      {
+        "name": "Legion Fire Raptor Gunship",
+        "id": "69ab-c0a7-e1c8-260d",
+        "hidden": false,
+        "import": true,
+        "targetId": "cd29-cb14-d90e-3277",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Kharybdis Assault Claw",
+        "id": "13a6-c1dc-1cc1-7b02",
+        "hidden": false,
+        "import": true,
+        "targetId": "e912-273d-5782-89ca",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Arquitor Squadron", "id": "a6b9-642a-f800-e320", "hidden": false, "import": true, "targetId": "5257-ed5f-537a-b6f6", "type": "selectionEntry"},
+      {
+        "name": "Legion Deathstorm Drop Pod Squadron",
+        "id": "bb68-ca71-df53-7873",
+        "hidden": false,
+        "import": true,
+        "targetId": "717e-fc40-9972-7796",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Deredeo Dreadnought Talon",
+        "id": "7c97-5ebf-3d83-38ea",
+        "hidden": false,
+        "import": true,
+        "targetId": "2a15-2006-08b5-455b",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Heavy Support Squad",
+        "id": "b7a7-688c-e86e-8220",
+        "hidden": false,
+        "import": true,
+        "targetId": "a1c0-5c95-e0f3-919e",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Land Raider Proteus Carrier Squadron",
+        "id": "dbcc-9a2d-a340-2424",
+        "hidden": false,
+        "import": true,
+        "targetId": "b878-ebbc-f940-4ed5",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Land Raider Spartan",
+        "id": "7816-6eba-0356-f072",
+        "hidden": false,
+        "import": true,
+        "targetId": "7bfe-f2b0-8038-25eb",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Land Raider Proteus Explorator",
+        "id": "e9ac-5585-bc48-47c6",
+        "hidden": false,
+        "import": true,
+        "targetId": "2ec1-8512-2a5e-cd12",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Leviathan Dreadnought Talon",
+        "id": "0f69-3903-da30-663b",
+        "hidden": false,
+        "import": true,
+        "targetId": "8ff2-38fb-946a-2916",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Scorpius Squadron", "id": "1196-470f-5c02-4795", "hidden": false, "import": true, "targetId": "d42b-1b61-f2d8-4a8e", "type": "selectionEntry"},
+      {
+        "name": "Legion Sicaran Arcus Squadron",
+        "id": "7977-79eb-b11c-e5c8",
+        "hidden": false,
+        "import": true,
+        "targetId": "2eee-3ade-6bbb-d0df",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Sicaran Omega Squadron",
+        "id": "ab91-2fdd-908c-8ad6",
+        "hidden": false,
+        "import": true,
+        "targetId": "0838-4f4a-6312-8cd3",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Sicaran Punisher Squadron",
+        "id": "02b9-6810-2943-7293",
+        "hidden": false,
+        "import": true,
+        "targetId": "be8e-d9be-92c8-888b",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Sicaran Squadron", "id": "bd10-5944-c5c8-60db", "hidden": false, "import": true, "targetId": "30af-2fa6-f374-9291", "type": "selectionEntry"},
+      {
+        "name": "Legion Sicaran Venator Squadron",
+        "id": "9c48-efc8-0056-672f",
+        "hidden": false,
+        "import": true,
+        "targetId": "ac60-ea6e-5fac-a637",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Vindicator Squadron",
+        "id": "57a3-acec-d2e6-2ae3",
+        "hidden": false,
+        "import": true,
+        "targetId": "e0ec-b010-4637-6e78",
+        "type": "selectionEntry"
       }
     ]
   }

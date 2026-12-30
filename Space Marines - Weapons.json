@@ -1179,7 +1179,7 @@
             "hidden": false,
             "targetId": "ac9c-5dee-7746-814c",
             "type": "rule",
-            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
           }
         ],
         "profiles": [
@@ -1214,7 +1214,7 @@
           {
             "name": "➤ Kratos Battlecannon - Flashburn Shell",
             "id": "ecbf-619c-0f65-c0b3",
-            "hidden": false,
+            "hidden": true,
             "typeId": "8649-ae74-9c89-dd5c",
             "typeName": "Ranged Weapons",
             "characteristics": [
@@ -3887,7 +3887,8 @@
           {
             "name": "➤ Arcus Missile Launcher - Skyspear Warhead",
             "id": "925f-3de0-6d2a-c276",
-            "hidden": false,
+            "hidden": true,
+            "noindex": false,
             "typeId": "8649-ae74-9c89-dd5c",
             "typeName": "Ranged Weapons",
             "characteristics": [
@@ -3896,12 +3897,31 @@
               {"name": "Armour Penitration", "$text": "2", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Heavy 5, Twin-linked, Skyfire", "typeId": "ceef-0fae-ebc0-159a"},
               {"name": "Type", "$text": "Missile", "typeId": "46d5-c242-387a-0d84"}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "473d-fa72-2b30-649c",
+                    "childName": "Skyspear",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model-self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           },
           {
             "name": "➤ Arcus Missile Launcher - Pyrax Warhead",
             "id": "4727-5a88-d4d7-37ad",
-            "hidden": false,
+            "hidden": true,
             "typeId": "8649-ae74-9c89-dd5c",
             "typeName": "Ranged Weapons",
             "characteristics": [
@@ -3910,12 +3930,31 @@
               {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Heavy 1, Large Blast (5\"), Ignores Cover, Pinning", "typeId": "ceef-0fae-ebc0-159a"},
               {"name": "Type", "$text": "Missile", "typeId": "46d5-c242-387a-0d84"}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "56d1-c198-9501-5ecf",
+                    "childName": "Pyrax",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model-self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           },
           {
             "name": "➤ Arcus Missile Launcher - Neutron-flux Warhead",
             "id": "ca51-62f4-6d65-0ed3",
-            "hidden": false,
+            "hidden": true,
             "typeId": "8649-ae74-9c89-dd5c",
             "typeName": "Ranged Weapons",
             "characteristics": [
@@ -3924,6 +3963,25 @@
               {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
               {"name": "Keywords", "$text": "Heavy 4, Twin-Linked, Neutron-flux, Breaching (5+)", "typeId": "ceef-0fae-ebc0-159a"},
               {"name": "Type", "$text": "Missile", "typeId": "46d5-c242-387a-0d84"}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "90a4-dc6a-6de1-8faf",
+                    "childName": "Neutron-flux",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model-self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -10397,6 +10455,76 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Twin-linked Avenger Bolt Cannon",
+        "id": "0bcd-e84e-753a-5a03",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "c91d-38f4-f70f-79f7", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Heavy X",
+            "id": "59b8-6a21-2df7-35b9",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "7"}]
+          },
+          {"name": "Twin-linked", "id": "5028-f22a-e5ca-5ff2", "hidden": false, "targetId": "fee2-c10f-23e9-e9cc", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Twin-linked Avenger Bolt Cannon",
+            "id": "3c10-0ee5-acea-8226",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 7, Twin-linked", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Bolt", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lascannon Array",
+        "id": "3373-9129-87fe-8f4c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy X",
+            "id": "1269-6b0e-3ee1-a083",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "Sunder", "id": "c6b3-dd74-db70-c089", "hidden": false, "targetId": "b08e-8000-e4f6-c6ba", "type": "rule"},
+          {"name": "Twin-linked", "id": "c445-f9db-bf57-a4a5", "hidden": false, "targetId": "fee2-c10f-23e9-e9cc", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Lascannon Array",
+            "id": "bc58-ddf0-0722-51ef",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "9", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 2, Twin-linked, Sunder", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Las", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -10434,6 +10562,40 @@
             "type": "upgrade",
             "constraints": [{"id": "6277-1bac-d09e-ddcc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+          }
+        ]
+      },
+      {
+        "name": "Warheads",
+        "id": "9a61-78ee-1f09-582c",
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "Pyrax",
+            "id": "56d1-c198-9501-5ecf",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "f6e3-9113-1b24-b764", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 10}]
+          },
+          {
+            "name": "Skyspear",
+            "id": "473d-fa72-2b30-649c",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "656d-66b0-6ec3-5fe5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}]
+          },
+          {
+            "name": "Neutron-flux",
+            "id": "90a4-dc6a-6de1-8faf",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "518b-8f74-3d5b-32a3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}]
           }
         ]
       }

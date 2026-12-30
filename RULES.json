@@ -710,6 +710,20 @@
             "typeId": "1d60-d852-d45b-b982"
           }
         ]
+      },
+      {
+        "name": "Volatile Plasma Containment",
+        "id": "1aea-2f02-038e-a1ae",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When this looses its last **Hull Point** due to **Gets Hot** it suffers the **Explosion** result on the **VDT**. When it does suffer from the **Explosion** result the **strength** is increased to 10.",
+            "typeId": "1d60-d852-d45b-b982"
+          }
+        ]
       }
     ],
     "sharedRules": [

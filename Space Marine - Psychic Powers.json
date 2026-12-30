@@ -277,6 +277,174 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Pyromancy",
+        "id": "39dd-b613-96be-2011",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Aetheric Lightning",
+            "id": "25ad-b4c5-bf57-cfdb",
+            "hidden": false,
+            "import": true,
+            "targetId": "4ee2-b28b-dc8e-e6ce",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "7f7a-ec2d-6800-9b50", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "0848-bdef-5ba1-c238", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Psychic Focus", "id": "5192-bcf3-616f-3aab", "hidden": false, "targetId": "bf73-b15f-5d6b-a1c5", "type": "rule"},
+          {"name": "Unwieldy", "id": "931c-500d-d27d-8962", "hidden": false, "targetId": "bb4c-a52c-9605-2b4e", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Pyromancy",
+            "id": "e4d0-8ab5-0695-7b63",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "6", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Unwieldy, Pyromantic Desolation, Psychic Focus", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Psychic", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          },
+          {
+            "name": "Pyromantic Combustion",
+            "id": "09b9-35d1-6e06-cfae",
+            "hidden": false,
+            "typeId": "3ba3-75a3-35f8-e730",
+            "typeName": "Psychic Abilities",
+            "characteristics": [{"name": "Description", "$text": "", "typeId": "93e4-f3b0-c672-4563"}]
+          }
+        ]
+      },
+      {
+        "name": "Telekinesis",
+        "id": "2e87-7d29-e350-cf37",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Aetheric Lightning",
+            "id": "2597-4b52-e2d7-f3e6",
+            "hidden": false,
+            "import": true,
+            "targetId": "4ee2-b28b-dc8e-e6ce",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "40ff-74ea-8054-7745", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1d74-7ba7-4340-2129", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Psychic Focus", "id": "7f37-791b-b0ee-121e", "hidden": false, "targetId": "bf73-b15f-5d6b-a1c5", "type": "rule"},
+          {"name": "Sunder", "id": "5f06-d96c-de95-3232", "hidden": false, "targetId": "b08e-8000-e4f6-c6ba", "type": "rule"},
+          {
+            "name": "Heavy X",
+            "id": "5cb5-5555-8d39-806f",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Blast (X\")",
+            "id": "c0bb-996f-e5db-d297",
+            "hidden": false,
+            "targetId": "0d25-1829-dfdc-2b11",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Telekine's Focus",
+            "id": "2d91-e5ed-259b-d533",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "8", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 1, Sunder, Blast (3\"), Psychic Focus", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Psychic", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          },
+          {
+            "name": "Telekine Dome",
+            "id": "1577-59a2-8240-f1a7",
+            "hidden": false,
+            "typeId": "3ba3-75a3-35f8-e730",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Instead of **moving** this model can instead give all models withing 8\" of this model gains a 6+ **Invulnerable Save** or this model can make a **Psychic Check** and if it passes it becomes **4+** instead but if it fails this model suffers **Perils of the Warp** and no benefit is giving. \n\nIf this model moves, shoots, charges and/or succsessfully charged this **Psychic Abilitiy** ends.",
+                "typeId": "93e4-f3b0-c672-4563"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Telepathy",
+        "id": "0e9c-000e-a823-e10b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Aetheric Lightning",
+            "id": "b113-9f57-a5fa-6838",
+            "hidden": false,
+            "import": true,
+            "targetId": "4ee2-b28b-dc8e-e6ce",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "7c8d-4927-845f-b8cc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "35a7-3679-517a-878b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Psychic Focus", "id": "5f97-47f5-66ef-a83c", "hidden": false, "targetId": "bf73-b15f-5d6b-a1c5", "type": "rule"},
+          {
+            "name": "Assault X",
+            "id": "3483-3f53-f952-1d8a",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Telepathy",
+            "id": "453d-073f-a76a-3ab9",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "-", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "-", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 6, Hallucinations, Psychic Focus", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Psychic", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
       }
     ]
   }
