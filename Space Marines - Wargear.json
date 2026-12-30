@@ -10,7 +10,8 @@
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "RULES", "id": "b4b4-e563-f16b-3463", "targetId": "cf8a-2e8e-655c-1c5b", "type": "catalogue"},
-      {"name": "Space Marines - Weapons", "id": "812f-b696-0333-c9dd", "targetId": "ab84-bde8-68fd-57ec", "type": "catalogue"}
+      {"name": "Space Marines - Weapons", "id": "812f-b696-0333-c9dd", "targetId": "ab84-bde8-68fd-57ec", "type": "catalogue"},
+      {"name": "Space Marines - Weapons", "id": "1b16-fbac-ff00-f4e9", "targetId": "683b-fc46-13dd-1d38", "type": "catalogue"}
     ],
     "sharedSelectionEntries": [
       {
@@ -501,7 +502,8 @@
           {"affects": "self.entries.recursive.profiles.Infantry", "field": "2d3a-2599-ccc5-c4f4", "scope": "model-self", "type": "set", "value": "16\""},
           {"affects": "self.entries", "field": "category", "scope": "model-self", "type": "remove", "value": "d9d0-8f5d-0a3e-d5b1"},
           {"field": "category", "type": "add", "value": "0c82-6d38-09e5-a76d"},
-          {"field": "category", "type": "add", "value": "2d6d-96e2-910e-4acd"}
+          {"field": "category", "type": "add", "value": "2d6d-96e2-910e-4acd"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "aaf7-d7f2-1be3-7f0d", "scope": "model-self", "type": "increment", "value": 1}
         ],
         "profiles": [
           {
@@ -570,7 +572,8 @@
         "modifiers": [
           {"affects": "self.entries.recursive.profiles.Infantry", "field": "2d3a-2599-ccc5-c4f4", "scope": "model-self", "type": "set", "value": "14\""},
           {"affects": "self.entries", "field": "category", "scope": "model-self", "type": "remove", "value": "d9d0-8f5d-0a3e-d5b1"},
-          {"field": "category", "type": "add", "value": "2d6d-96e2-910e-4acd"}
+          {"field": "category", "type": "add", "value": "2d6d-96e2-910e-4acd"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "aaf7-d7f2-1be3-7f0d", "scope": "model-self", "type": "increment", "value": 1}
         ],
         "profiles": [
           {
@@ -950,7 +953,8 @@
                 "value": 1
               }
             ]
-          }
+          },
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "aaf7-d7f2-1be3-7f0d", "scope": "model-self", "type": "increment", "value": 1}
         ],
         "profiles": [
           {
@@ -2043,6 +2047,46 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Burning Lore",
+        "id": "b858-a043-09bd-55fc",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 17,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Diabolism",
+            "id": "8677-0c6d-db8c-ff20",
+            "hidden": false,
+            "import": true,
+            "targetId": "dee5-221e-1659-1fbc",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "0418-89c7-56d1-89cc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "c7c8-f65b-6dd7-e6c0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Corrupted", "id": "3bc5-7edf-7273-3fd5", "hidden": false, "targetId": "171d-30d4-b09c-584a", "type": "profile"},
+          {"name": "Psyker", "id": "c2e4-29ae-de7c-7e0a", "hidden": false, "targetId": "3f11-1404-fb59-7637", "type": "profile"}
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive", "field": "category", "type": "add", "value": "9a2f-7431-95f2-cc85"},
+          {"affects": "self.entries.recursive", "field": "category", "type": "add", "value": "fd86-f466-a719-18c1"}
+        ]
+      },
+      {
+        "name": "Dark Channelling",
+        "id": "39b1-523d-dc8a-ad84",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 17,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Corrupted", "id": "6520-44e2-3d12-e897", "hidden": false, "targetId": "171d-30d4-b09c-584a", "type": "profile"}],
+        "modifiers": [{"affects": "self.entries.recursive", "field": "category", "type": "add", "value": "9a2f-7431-95f2-cc85"}]
       }
     ]
   }

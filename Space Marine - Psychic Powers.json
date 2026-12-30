@@ -7,6 +7,277 @@
     "gameSystemRevision": 1,
     "library": true,
     "revision": 1,
-    "type": "catalogue"
+    "type": "catalogue",
+    "catalogueLinks": [
+      {"name": "New Catalogue (link)", "id": "6684-0e5e-fb94-09b4", "targetId": "cf8a-2e8e-655c-1c5b", "type": "catalogue"},
+      {"name": "New Catalogue (link)", "id": "d5be-2e2c-4d35-f3ab", "targetId": "ab84-bde8-68fd-57ec", "type": "catalogue"}
+    ],
+    "categoryEntries": [{"name": "Psychic", "id": "6eed-46d8-2e07-b538", "hidden": true}],
+    "profileTypes": [
+      {
+        "name": "Psychic Abilities",
+        "id": "3ba3-75a3-35f8-e730",
+        "hidden": false,
+        "sortIndex": 6,
+        "characteristicTypes": [{"name": "Description", "id": "93e4-f3b0-c672-4563"}]
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "Perils of the Warp",
+        "id": "2697-04b7-3e2f-c5c8",
+        "description": "This model suffers D3 wounds that can only be saved by **Invulnerable Saves** and no **Damage Mitigation**. Vehicles suffer D3 Hull points instead. These can be allocated to anyone in the same unit as the **Psyker**",
+        "hidden": false
+      },
+      {"name": "Psychic Check", "id": "7c46-3d2c-31fe-665a", "hidden": false}
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Aetheric Lightning",
+        "id": "4ee2-b28b-dc8e-e6ce",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Ranged Weapon", "id": "6274-f360-161a-d0f9", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"},
+          {"name": "Psychic", "id": "92d0-aebc-6f13-76cd", "hidden": false, "primary": false, "targetId": "6eed-46d8-2e07-b538"}
+        ],
+        "infoLinks": [
+          {"name": "Force", "id": "cef3-4083-93e4-39f6", "hidden": false, "targetId": "da37-9f8e-2cb1-bdba", "type": "rule"},
+          {
+            "name": "Assault X",
+            "id": "11ae-f430-9f03-a2bd",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Aetheric Lightning",
+            "id": "1a76-e410-cc4f-872d",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "3", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 4, Force", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Psychic", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Diabolism",
+        "id": "dee5-221e-1659-1fbc",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 17,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Aetheric Lightning",
+            "id": "d534-4abd-f071-dabf",
+            "hidden": false,
+            "import": true,
+            "targetId": "4ee2-b28b-dc8e-e6ce",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "ad29-7ef0-0d8b-e966", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "0c81-e3aa-cc55-8a4f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Assault X",
+            "id": "422a-fbcd-49f3-3fe0",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {
+            "name": "Rending (X)",
+            "id": "0797-b7d3-37d3-925c",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Deflagrate", "id": "0a82-243f-c1bd-b054", "hidden": false, "targetId": "87da-7c16-05a7-ce20", "type": "rule"},
+          {"name": "Psychic Focus", "id": "b4ff-bccf-628d-88fe", "hidden": false, "targetId": "bf73-b15f-5d6b-a1c5", "type": "rule"},
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "10b6-a37e-caec-47ab",
+            "hidden": false,
+            "targetId": "388c-4667-1c47-8630",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Hellfire",
+            "id": "5e17-a707-bd64-6a5e",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Template", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "7", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Rending (6+), Deflagrate, Psychic Focus", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Psychic", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          },
+          {
+            "name": "A Dark and Terrible Power",
+            "id": "9cd7-537e-3188-9a8a",
+            "hidden": false,
+            "typeId": "3ba3-75a3-35f8-e730",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Before this model and its unit makes a **charge** it can make a **psychic test** before the **charge roll** is made. If it is successful this model gains **Hammer of Wrath (3)** but if it fails this model suffers **Perils of the Warp**. No matter what this model gains +1 **strength** and **toughness** till the start of your next turn.",
+                "typeId": "93e4-f3b0-c672-4563"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Biomancy",
+        "id": "00b2-3168-a0c1-b0aa",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Aetheric Lightning",
+            "id": "940a-a69b-a90f-c7ad",
+            "hidden": false,
+            "import": true,
+            "targetId": "4ee2-b28b-dc8e-e6ce",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "6be8-b50f-ffc5-0bb4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "215d-af63-4101-b658", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Rending (X)",
+            "id": "bc95-7269-dd3f-0a22",
+            "hidden": false,
+            "targetId": "c059-1a34-f33d-28f0",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          },
+          {"name": "Psychic Focus", "id": "c8c8-c3ce-9143-1971", "hidden": false, "targetId": "bf73-b15f-5d6b-a1c5", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Biomantic Augmentations",
+            "id": "81e1-89ef-6206-6f8d",
+            "hidden": false,
+            "typeId": "3ba3-75a3-35f8-e730",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Instead of making a **shooting attack** this model can instead select 1 **friendly unit** withing 6\" and increase its **strength** by 1 [This improves the strength of all melee weapons] or this model can make a **Psychic Check** and if it passes it also improves its **toughness** by 1 as well but if it fails this model suffers **Perils of the Warp** and no benefit is giving. ",
+                "typeId": "93e4-f3b0-c672-4563"
+              }
+            ]
+          },
+          {
+            "name": "Biomancer's Rage",
+            "id": "5652-e364-b5c2-a57a",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "10", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Rending (4+), Psychic Focus", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Psychic", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Divination",
+        "id": "0ccb-b880-4557-89e5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Aetheric Lightning",
+            "id": "5f58-65b0-67d3-aa72",
+            "hidden": false,
+            "import": true,
+            "targetId": "4ee2-b28b-dc8e-e6ce",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "f05c-e679-a5c6-5ef6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "2f45-4388-740d-97ab", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Assault X",
+            "id": "b8bd-cdc8-98de-3008",
+            "hidden": false,
+            "targetId": "4bba-2193-f8fd-0bc2",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}]
+          },
+          {"name": "Psychic Focus", "id": "5ef9-fb6e-0ecc-2185", "hidden": false, "targetId": "bf73-b15f-5d6b-a1c5", "type": "rule"},
+          {"name": "Sniper", "id": "0e4d-7e73-5b91-1e6d", "hidden": false, "targetId": "225a-f4b3-5d5b-ecce", "type": "rule"},
+          {"name": "Guided Fire", "id": "be7f-c057-ff2b-969d", "hidden": false, "targetId": "8939-271c-c413-c373", "type": "rule"},
+          {"name": "Precision Strikes (X)", "id": "a5f8-3034-2f32-6200", "hidden": false, "targetId": "79e6-4108-6203-04f2", "type": "rule"},
+          {"name": "Precision Shots (X)", "id": "9379-2a91-b0f4-bf45", "hidden": false, "targetId": "238a-727f-c2b7-ad3a", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Diviner's Dart",
+            "id": "40a1-8ee0-8130-6836",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Assault 1, Sniper, Guided Fire, Psychic Focus", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Psychic", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          },
+          {
+            "name": "Divinatory Aegis",
+            "id": "4739-18be-2dc4-8d63",
+            "hidden": false,
+            "typeId": "3ba3-75a3-35f8-e730",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Instead of making a **shooting attack** this model can instead select 1 **friendly unit** withing 12\" and give is **Precision Strikes (6+)** and **Precision Shots (6+)**  or this model can make a **Psychic Check** and if it passes it becomes **5+** instead but if it fails this model suffers **Perils of the Warp** and no benefit is giving. ",
+                "typeId": "93e4-f3b0-c672-4563"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

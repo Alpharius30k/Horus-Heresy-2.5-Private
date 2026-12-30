@@ -36,7 +36,8 @@
       {"name": "Unit Sub-Type: Bombard", "id": "0165-9cdb-ec5b-b219", "hidden": false},
       {"name": "Unit Sub-Type: Reinforced", "id": "3467-67eb-4de1-9c34", "hidden": false},
       {"name": "Unit Sub-Type: Corrupted", "id": "9a2f-7431-95f2-cc85", "hidden": false},
-      {"name": "Unit Sub-Type: Psy-Automata", "id": "6777-ae89-4d73-4cd2", "hidden": false}
+      {"name": "Unit Sub-Type: Psy-Automata", "id": "6777-ae89-4d73-4cd2", "hidden": false},
+      {"name": "Unit Sub-Type: Psyker", "id": "fd86-f466-a719-18c1", "hidden": false}
     ],
     "costTypes": [{"name": "Points", "id": "568f-e27e-6992-5f7e", "defaultCostLimit": -1}],
     "profileTypes": [
@@ -108,12 +109,12 @@
         "sortIndex": 5,
         "characteristicTypes": [{"name": "Description", "id": "1d60-d852-d45b-b982"}]
       },
-      {"name": "Wargear", "id": "f32c-234b-5490-19cd", "hidden": false, "sortIndex": 6, "characteristicTypes": [{"name": "Description", "id": "0275-2ad4-2dfc-1d1c"}]},
+      {"name": "Wargear", "id": "f32c-234b-5490-19cd", "hidden": false, "sortIndex": 7, "characteristicTypes": [{"name": "Description", "id": "0275-2ad4-2dfc-1d1c"}]},
       {
         "name": "Unit Types",
         "id": "9a47-075d-2bc3-7fa4",
         "hidden": false,
-        "sortIndex": 7,
+        "sortIndex": 8,
         "characteristicTypes": [{"name": "Description", "id": "d594-bf42-a948-c620"}]
       }
     ]

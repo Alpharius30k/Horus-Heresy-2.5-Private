@@ -142,7 +142,42 @@
         "type": "selectionEntry"
       },
       {"name": "Legion Scout Squad", "id": "b2fe-833c-a122-ec36", "hidden": false, "import": true, "targetId": "afa6-c27c-5152-6734", "type": "selectionEntry"},
-      {"name": "Legion Tactical Squad", "id": "a630-eeb4-80ef-5dfa", "hidden": false, "import": true, "targetId": "6e02-9b69-b644-6bce", "type": "selectionEntry"}
+      {"name": "Legion Tactical Squad", "id": "a630-eeb4-80ef-5dfa", "hidden": false, "import": true, "targetId": "6e02-9b69-b644-6bce", "type": "selectionEntry"},
+      {
+        "name": "Legion Tactical Support Squad",
+        "id": "5957-657b-dab4-6529",
+        "hidden": false,
+        "import": true,
+        "targetId": "21ce-8c5e-f390-0a66",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Outrider Squad", "id": "152e-0547-471c-65bd", "hidden": false, "import": true, "targetId": "ce8e-f7a7-f769-4590", "type": "selectionEntry"},
+      {
+        "name": "Legion Proteus Land Speeder Squadron",
+        "id": "1355-fc67-cd63-b064",
+        "hidden": false,
+        "import": true,
+        "targetId": "c5b0-b0a5-d5ed-3d6a",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Dreadclaw Drop Pod", "id": "479a-878e-bb54-dd41", "hidden": false, "import": true, "targetId": "420b-6706-11d0-9a6f", "type": "selectionEntry"},
+      {
+        "name": "Legion Sabre Strike Squadron",
+        "id": "30d3-cd3a-6b66-21e8",
+        "hidden": false,
+        "import": true,
+        "targetId": "de80-6a5c-a3b5-4761",
+        "type": "selectionEntry"
+      },
+      {"name": "Legion Seeker Squad", "id": "eef3-c56c-a65c-faa3", "hidden": false, "import": true, "targetId": "612b-b674-6474-50d9", "type": "selectionEntry"},
+      {
+        "name": "Legion Sky-Hunter Squadron",
+        "id": "5231-0dd9-8a95-9b17",
+        "hidden": false,
+        "import": true,
+        "targetId": "242a-41ec-3b4f-1fb6",
+        "type": "selectionEntry"
+      }
     ]
   }
 }

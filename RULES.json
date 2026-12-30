@@ -652,6 +652,64 @@
         "typeId": "9a47-075d-2bc3-7fa4",
         "typeName": "Unit Types",
         "characteristics": [{"name": "Description", "$text": "\n", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Psyker",
+        "id": "3f11-1404-fb59-7637",
+        "hidden": false,
+        "typeId": "9a47-075d-2bc3-7fa4",
+        "typeName": "Unit Types",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d594-bf42-a948-c620"}]
+      },
+      {
+        "name": "Dreadnought Transport",
+        "id": "389e-2eab-97bc-9cb3",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This model can instead transport a dreadnought that does not have a wound count greater then 8 rather then any other model.",
+            "typeId": "1d60-d852-d45b-b982"
+          }
+        ]
+      },
+      {
+        "name": "Inertial Guidance System",
+        "id": "8cfa-a9ec-f07a-82a1",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "If this is the **first model** to be deployed as a **Deep Strike Assault** or another model with this rule you can half the **scatter distance** and if it lands on **impassable terrain**  or off the board it moves the minimum distance to avoid it and you can **re-roll** **Disordered rolls** for **Deep Strike Assault**.",
+            "typeId": "1d60-d852-d45b-b982"
+          }
+        ]
+      },
+      {
+        "name": "Heat Blast",
+        "id": "6268-496e-42bf-4c98",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "1d60-d852-d45b-b982"}]
+      },
+      {
+        "name": "Marked for Death",
+        "id": "1d45-a109-4220-17ac",
+        "hidden": false,
+        "typeId": "49eb-358f-9832-ca84",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "At the end of the deployment phase after ever model is deployed and or assigned to a form of deployment. After this select one 1 **enemy unit**; it is now **marked for death**. Models with this ability can **re-roll wound rolls** of 1 against any unit that is **marked for death**",
+            "typeId": "1d60-d852-d45b-b982"
+          }
+        ]
       }
     ],
     "sharedRules": [
@@ -1135,7 +1193,12 @@
         "hidden": false,
         "alias": ["Torrent (18\")"]
       },
-      {"name": "Twin-linked", "id": "fee2-c10f-23e9-e9cc", "description": "This weapon can **re-roll** failed **hit rolls**", "hidden": false},
+      {
+        "name": "Twin-linked",
+        "id": "fee2-c10f-23e9-e9cc",
+        "description": "This weapon can **re-roll** failed **hit rolls**\nFor **Blast (X\")** you can **re-roll** the **full scatter role**\nFor **Template** you can **re-roll** failed **wounds**",
+        "hidden": false
+      },
       {"name": "Two-Handed", "id": "69b5-b16e-d65e-94eb", "description": "This weapon can never get the **Duel melee weapon** bonus", "hidden": false},
       {
         "name": "Unwieldy",
@@ -1229,6 +1292,19 @@
         "id": "f6f7-8bd0-c84b-a502",
         "description": "If this model is a **psyker** it can make a **psychic test** for this weapon. If it fails nothing happens however if it passes add 2 to this weapons **strength**. You can only use the leadership of models in this unit that are not **attached** ",
         "hidden": false
+      },
+      {
+        "name": "Psychic Focus",
+        "id": "bf73-b15f-5d6b-a1c5",
+        "description": "Before using this weapon this **psyker** must make a **psychic test**. If it passes it can preform the attack but if it failes it suffers **Perils of the Warp** but can then attack if it survives.",
+        "hidden": false
+      },
+      {
+        "name": "Sudden Strike (X)",
+        "id": "9bb7-5b3c-5f5f-a71b",
+        "description": "Increase this models **Initiative** by the value in the brackets in the turn it makes a **charge** unless it was **Disorderly**",
+        "hidden": false,
+        "alias": ["Sudden Strike (1)"]
       }
     ],
     "sharedSelectionEntries": [
