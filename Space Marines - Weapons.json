@@ -10663,6 +10663,42 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Volkite Cavitor",
+        "id": "47c5-6764-9d7e-ed1b",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Ranged Weapon", "id": "8d7e-e62f-610f-9157", "hidden": false, "primary": false, "targetId": "353b-d0c5-6308-f236"}],
+        "infoLinks": [
+          {
+            "name": "Heavy X",
+            "id": "c517-b5ac-569e-8ec4",
+            "hidden": false,
+            "targetId": "ac9c-5dee-7746-814c",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4"}]
+          },
+          {"name": "Deflagrate", "id": "510f-759a-3d4d-4ecf", "hidden": false, "targetId": "87da-7c16-05a7-ce20", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Volkite Cavitor",
+            "id": "91c3-5b5a-45c1-ec1c",
+            "hidden": false,
+            "typeId": "8649-ae74-9c89-dd5c",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "99c6-edd9-3cf8-2234"},
+              {"name": "Strength", "$text": "6", "typeId": "ff51-9f50-eb7f-cbb0"},
+              {"name": "Armour Penitration", "$text": "5", "typeId": "e636-c40a-a8b8-e6ca"},
+              {"name": "Keywords", "$text": "Heavy 4, Deflagrate", "typeId": "ceef-0fae-ebc0-159a"},
+              {"name": "Type", "$text": "Volkite", "typeId": "46d5-c242-387a-0d84"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
