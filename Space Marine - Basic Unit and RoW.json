@@ -190,7 +190,7 @@
         "infoLinks": [
           {"name": "Heavy", "id": "d28c-f144-10a6-f0dd", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
           {"name": "INFANTRY", "id": "872f-ce9e-cd0e-70c9", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
-          {"name": "Charecter", "id": "3cb0-3228-57f9-0297", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"},
+          {"name": "Character", "id": "3cb0-3228-57f9-0297", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"},
           {"name": "Inexorable", "id": "0003-0346-f630-254e", "hidden": false, "targetId": "9606-50f1-4a1a-6c14", "type": "profile"},
           {"name": "Relentless", "id": "9c71-c16e-f525-592b", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
           {
@@ -483,6 +483,7 @@
           {"name": "Terminator", "id": "a505-b499-6f3a-4b42", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
           {"name": "Cataphractii Command Squad", "id": "96e5-2f61-21d6-3da7", "hidden": false, "primary": false, "targetId": "067a-29a1-074e-ad56"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
         "infoLinks": [
           {"name": "Inexorable", "id": "8e84-0a9b-76b8-d822", "hidden": false, "targetId": "9606-50f1-4a1a-6c14", "type": "profile"},
           {"name": "Relentless", "id": "568d-dd7d-df0e-0c72", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
@@ -544,7 +545,7 @@
             "import": true,
             "sortIndex": 1,
             "type": "model",
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 55}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 35}],
             "entryLinks": [
               {
                 "name": "Legion Standard",
@@ -1993,6 +1994,7 @@
           {"name": "Legion Astartes", "id": "9ba6-c280-f793-7da6", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
           {"name": "Command Squad", "id": "f914-8fcd-79e4-b455", "hidden": false, "primary": false, "targetId": "b544-1d0a-932e-a7ee"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 31}],
         "infoLinks": [
           {"name": "INFANTRY", "id": "a180-cd85-06c6-ebec", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Chosen Warrior", "id": "5e40-3cf0-2e82-e50d", "hidden": false, "targetId": "2af1-46bc-0637-ef7a", "type": "rule"},
@@ -2048,7 +2050,7 @@
               {"id": "b5cb-e477-9428-2885", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "79af-9e38-6292-3e69", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 49}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 18}],
             "entryLinks": [
               {
                 "name": "Legion Standard",
@@ -4624,6 +4626,7 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [{"name": "Retinue", "id": "f645-3e5c-8d8e-d68a", "hidden": false, "primary": true, "targetId": "5532-8d28-691e-b6ae"}],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}],
         "infoLinks": [
           {"name": "Inexorable", "id": "ac18-e299-1a3e-efd9", "hidden": false, "targetId": "9606-50f1-4a1a-6c14", "type": "profile"},
           {"name": "Relentless", "id": "ee45-a934-b2d3-9089", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
@@ -4688,7 +4691,7 @@
               {"id": "92b5-d63d-ee62-f45c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "6ba8-5dde-cba3-845d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 50}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 30}],
             "entryLinks": [
               {
                 "name": "Legion Standard",
@@ -5779,6 +5782,7 @@
           {"name": "Bitter Duty", "id": "e25e-bcdf-abe7-5dcb", "hidden": false, "primary": false, "targetId": "3273-6423-6e32-07fd"},
           {"name": "Destroyer Assault Squad", "id": "7931-bcf9-b0b4-af85", "hidden": false, "primary": false, "targetId": "0ab0-76e2-47e2-ba94"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 55}],
         "infoLinks": [
           {
             "name": "Counter-Attack (X)",
@@ -5843,7 +5847,7 @@
               {"id": "a844-61c4-b3c3-2850", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "bf8e-d119-38d3-ebb4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 70}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
             "infoLinks": [{"name": "Character", "id": "6b75-68e5-be16-1505", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -6635,6 +6639,7 @@
           {"name": "Bitter Duty", "id": "0e82-dc33-0b96-addf", "hidden": false, "primary": false, "targetId": "3273-6423-6e32-07fd"},
           {"name": "Mortalis Destroyer Squad", "id": "56ca-ce68-f870-46c0", "hidden": false, "primary": false, "targetId": "19a1-df23-6d70-d849"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 45}],
         "infoLinks": [
           {"name": "INFANTRY", "id": "87bc-11ab-603d-6857", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Bitter Duty", "id": "f217-ba22-515e-db5c", "hidden": false, "targetId": "25f1-b06b-74ba-5cec", "type": "rule"},
@@ -6699,7 +6704,7 @@
               {"id": "fd9e-db4d-ac7e-d4e2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "b4f0-b32a-9722-f6e1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 57}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 12}],
             "infoLinks": [{"name": "Character", "id": "33d7-7723-aa5b-cd63", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -8272,6 +8277,7 @@
           {"name": "Terminator", "id": "2648-e260-a803-8a43", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
           {"name": "Terminator Cataphractii Squad", "id": "67b3-7b43-90aa-5dd0", "hidden": false, "primary": false, "targetId": "518c-172a-3a43-ea08"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
         "infoLinks": [
           {"name": "Relentless", "id": "024d-0575-efcf-cc48", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
           {"name": "Inexorable", "id": "d4e0-797a-1d39-b2cb", "hidden": false, "targetId": "9606-50f1-4a1a-6c14", "type": "profile"},
@@ -8336,7 +8342,7 @@
               {"id": "c77e-ee38-9e1c-4997", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "49e3-a400-9a3b-a25f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 55}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 30}],
             "infoLinks": [{"name": "Character", "id": "9da8-6121-dea3-dece", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -8877,6 +8883,7 @@
           {"name": "Terminator", "id": "0386-14e1-8695-4db1", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
           {"name": "Terminator Tartaros Squad", "id": "1f43-4ee0-d298-c601", "hidden": false, "primary": false, "targetId": "8f3c-a5d7-2afa-9e40"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
         "infoLinks": [
           {
             "name": "Bulky (X)",
@@ -8941,7 +8948,7 @@
               {"id": "f9b4-760d-a893-3538", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "7b80-264d-a43c-a570", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 50}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
             "infoLinks": [{"name": "Character", "id": "fbaf-317a-0ae4-55ac", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -9480,6 +9487,7 @@
           {"name": "Legion Astartes", "id": "8dd0-c1a1-e66f-c968", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
           {"name": "Veteran Squad", "id": "67b5-a697-f512-0f38", "hidden": false, "primary": false, "targetId": "0ba7-c746-6bc5-4736"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
         "infoLinks": [
           {"name": "INFANTRY", "id": "d91d-6b6e-b1c6-9fac", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Relentless", "id": "d273-3ae6-90c1-6abd", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
@@ -9536,7 +9544,7 @@
               {"id": "1203-f801-4311-d91a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "f059-5991-1b0e-7a70", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 43}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 18}],
             "infoLinks": [{"name": "Character", "id": "8556-1a84-8bbf-0140", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -10389,6 +10397,7 @@
           {"name": "Legion Astartes", "id": "c43e-9e01-6828-fd6c", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
           {"name": "Fire Veteran Squad", "id": "0d3d-cb5a-931e-6ed5", "hidden": false, "primary": false, "targetId": "8aa1-dcf2-8957-b3c7"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
         "infoLinks": [
           {"name": "Relentless", "id": "1dd8-0468-d12d-a9b0", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
           {"name": "INFANTRY", "id": "2543-84e7-b763-8713", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
@@ -10445,7 +10454,7 @@
               {"id": "2148-f936-bb86-f8ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "5423-57d5-2bbf-854b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 45}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}],
             "infoLinks": [{"name": "Character", "id": "de03-ee39-b4f0-7267", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -11405,6 +11414,7 @@
           {"name": "Terminator", "id": "bf8e-451e-5a0d-d8ab", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
           {"name": "Saturnine Terminator Squad", "id": "4e59-87f3-75ab-7d3b", "hidden": false, "primary": false, "targetId": "18b7-31e3-6ebd-252e"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 35}],
         "infoLinks": [
           {
             "name": "Bulky (X)",
@@ -11478,7 +11488,7 @@
               {"id": "24db-9bd0-c438-21bb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "72ac-f8b4-a93a-ef5c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 90}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 55}],
             "infoLinks": [{"name": "Character", "id": "75ee-b7d6-3d18-ef8a", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -11927,6 +11937,7 @@
           {"name": "Terminator", "id": "db37-a8d3-9c3f-02a6", "hidden": false, "primary": false, "targetId": "2d7f-846c-2145-d2c4"},
           {"name": "Saturnine Command Squad", "id": "d9b9-32d5-a3ba-cdb3", "hidden": false, "primary": false, "targetId": "e6e1-615d-2fd6-87e4"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 40}],
         "infoLinks": [
           {"name": "Relentless", "id": "f5ec-6704-81d3-66d9", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
           {"name": "Heavy", "id": "81cb-a219-2d7b-7891", "hidden": false, "targetId": "eb7c-a596-6fdc-98d5", "type": "profile"},
@@ -12001,7 +12012,7 @@
               {"id": "d11e-bba7-7e38-dbae", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "1c10-ba3a-975d-0abd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 100}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 60}],
             "profiles": [
               {
                 "name": "Legion Saturnine Chosen Champion",
@@ -12656,6 +12667,7 @@
           {"name": "Assault Squad", "id": "c55c-62d0-255b-fec3", "hidden": false, "primary": false, "targetId": "5ea1-e834-6541-e4ca"},
           {"name": "Troops", "id": "1c88-a7d6-1cee-b2f1", "hidden": false, "primary": true, "targetId": "a283-6f38-6a9e-45ad"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
         "infoLinks": [
           {"name": "Line", "id": "b816-a063-2b9e-b58a", "hidden": false, "targetId": "d41b-8cfa-7866-59e3", "type": "profile"},
           {"name": "INFANTRY", "id": "fb62-ecb3-218a-7201", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"}
@@ -12711,7 +12723,7 @@
               {"id": "71cc-36c1-79b5-1588", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "115b-f840-68c1-e20f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 37}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 12}],
             "infoLinks": [{"name": "Character", "id": "8d1f-3c6b-6430-7d7b", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -13457,6 +13469,7 @@
           {"name": "Breacher Squad", "id": "7619-64de-d8a3-41f0", "hidden": false, "primary": false, "targetId": "f9e7-d03d-1654-9579"},
           {"name": "Troops", "id": "7792-f32d-6da7-35d6", "hidden": false, "primary": true, "targetId": "a283-6f38-6a9e-45ad"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 5}],
         "infoLinks": [
           {"name": "INFANTRY", "id": "5f6d-3367-cc29-6021", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
           {"name": "Line", "id": "67c1-746e-694b-dcf3", "hidden": false, "targetId": "d41b-8cfa-7866-59e3", "type": "profile"},
@@ -13513,7 +13526,7 @@
               {"id": "7103-d178-592f-a2c9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "4416-98f9-2b38-195e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 20}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 15}],
             "infoLinks": [{"name": "Character", "id": "491f-65ca-329c-9004", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "selectionEntryGroups": [
               {
@@ -14803,6 +14816,7 @@
           {"name": "Reconnaissance Squad", "id": "e053-c310-cfb4-f022", "hidden": false, "primary": false, "targetId": "68e4-326f-3303-ca5a"},
           {"name": "Troops", "id": "7d05-53d4-595b-bd8d", "hidden": false, "primary": true, "targetId": "a283-6f38-6a9e-45ad"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
         "infoLinks": [
           {"name": "Skirmish", "id": "523a-6f17-7fa1-f223", "hidden": false, "targetId": "11aa-f0d0-4169-4daa", "type": "profile"},
           {"name": "INFANTRY", "id": "efdb-0f3b-f698-d26b", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
@@ -14861,7 +14875,7 @@
               {"id": "7c44-383d-35e3-54b1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "89d6-8cdb-f063-f935", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 37}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 12}],
             "infoLinks": [{"name": "Character", "id": "0745-f7cc-a554-3285", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -15377,6 +15391,7 @@
           {"name": "Scout Squad", "id": "32c6-fb95-5cf8-cbf2", "hidden": false, "primary": false, "targetId": "b259-571e-d203-f8d2"},
           {"name": "Troops", "id": "fbb2-12bd-b308-957f", "hidden": false, "primary": true, "targetId": "a283-6f38-6a9e-45ad"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 24}],
         "infoLinks": [
           {"name": "Light", "id": "07aa-e5cf-60bd-d89d", "hidden": false, "targetId": "39bf-6685-6f6d-4f26", "type": "profile"},
           {"name": "INFANTRY", "id": "6c20-14a4-5969-0e15", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"},
@@ -15436,7 +15451,7 @@
               {"id": "f19c-57a3-effe-bbf1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "500e-be13-859e-f9de", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 32}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 8}],
             "infoLinks": [{"name": "Character", "id": "65d0-fdf6-7404-6517", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -16624,6 +16639,7 @@
           {"name": "Tactical Support Squad", "id": "f29e-0f33-29c8-0a71", "hidden": false, "primary": false, "targetId": "a04a-6565-1cba-2315"},
           {"name": "Troops", "id": "6862-fbd9-641e-2c6d", "hidden": false, "primary": true, "targetId": "a283-6f38-6a9e-45ad"}
         ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
         "infoLinks": [{"name": "INFANTRY", "id": "9314-58f8-9aeb-56aa", "hidden": false, "targetId": "d2b4-6006-b680-c642", "type": "profile"}],
         "modifiers": [
           {
@@ -16675,7 +16691,7 @@
               {"id": "2860-29d0-9851-967a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "364b-fd24-d9bd-93b8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 37}],
+            "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 12}],
             "infoLinks": [{"name": "Character", "id": "d5b8-98ae-8e62-9e0f", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"}],
             "profiles": [
               {
@@ -17641,7 +17657,7 @@
         ],
         "infoLinks": [
           {"name": "Relentless", "id": "d9f6-ee0b-ad0d-fd77", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
-          {"name": "CAVALRY", "id": "fee7-267b-a223-3300", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
+          {"name": "CAVALARY", "id": "fee7-267b-a223-3300", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
           {"name": "Antigrav", "id": "5175-cec5-da82-ddfb", "hidden": false, "targetId": "cf1e-a655-4ab5-2180", "type": "profile"},
           {"name": "Hit and Run", "id": "7592-c3fb-4b32-fb32", "hidden": false, "targetId": "00b5-fb92-82f3-35fa", "type": "rule"},
           {"name": "Deep Strike", "id": "6add-2ddd-bad3-627b", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"},
@@ -17931,7 +17947,7 @@
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 25}],
         "infoLinks": [
           {"name": "Skirmish", "id": "8d2f-2f0c-5e7c-6035", "hidden": false, "targetId": "11aa-f0d0-4169-4daa", "type": "profile"},
-          {"name": "CAVALRY", "id": "5580-eb24-634b-2c32", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
+          {"name": "CAVALARY", "id": "5580-eb24-634b-2c32", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
           {"name": "Relentless", "id": "25d4-e123-0cc0-30fa", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
           {"name": "Scout", "id": "682c-d482-fc2d-a5cb", "hidden": false, "targetId": "d34a-559d-65fe-03be", "type": "rule"},
           {
@@ -19610,7 +19626,7 @@
           },
           {"name": "Relentless", "id": "9b94-7bbf-d080-1cb7", "hidden": false, "targetId": "53dc-6451-ce86-81bf", "type": "profile"},
           {"name": "Antigrav", "id": "b49b-6184-7500-c948", "hidden": false, "targetId": "cf1e-a655-4ab5-2180", "type": "profile"},
-          {"name": "CAVALRY", "id": "b35a-ed21-7439-169c", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
+          {"name": "CAVALARY", "id": "b35a-ed21-7439-169c", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
           {
             "name": "Hammer of Wrath (X)",
             "id": "f747-4a11-8624-4bb0",

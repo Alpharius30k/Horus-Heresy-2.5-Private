@@ -76,6 +76,7 @@
       {"name": "Loyalist", "id": "8124-71e9-3722-1231", "hidden": false},
       {"name": "Traitor", "id": "ce79-6168-d8c2-184c", "hidden": false}
     ],
+    "entryLinks": [{"name": "Wound Chart", "id": "da3a-b4fb-8c55-9a4d", "hidden": false, "import": true, "targetId": "b60a-7120-b281-49a0", "type": "selectionEntry"}],
     "forceEntries": [
       {
         "name": "Primary Detachment",
@@ -1438,7 +1439,21 @@
           {"id": "d963-f92c-eb50-a2ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
           {"id": "1e66-53a4-6eca-05ae", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
         ],
-        "rules": [{"name": "Vehicle Damage Table", "id": "b5cd-e52d-922a-0be1", "hidden": false, "alias": ["VDT"]}]
+        "rules": [
+          {
+            "name": "Vehicle Damage Table",
+            "id": "b5cd-e52d-922a-0be1",
+            "description": "When rolling for the **VDT** whoever caused the **Penetrating Hit**/**lost hull point** rolls a D6 adding 1 if the weapon was AP 2 or 2 if it was AP 1.\n1 - 3: **Crew Shaking**: This **Vehicle** can only fire **Snap Shooting** until the end of the next turn\n4: **Crew Stunned**: Acts as **Crew Shaking** and if the vehicles is a **Zooming Flyer** it must move its full **movement** and can not turn. Else the **Vehicle** can not move or **pivot**\n5: **Weapon Destroyed**: The **controlling player** rolls a dice and assigns each **Battle Weapon** a value or if it has no **Battle Weapons** pick all the **Defensive Weapons** and if this vehicle has no valid weapons this is treated as **Immobilised**. Based on the **weapon** rolled it is destroyed.\n6: **Immobilised**:  If the **Vehicle** is a **Zooming Flyer**, roll a further D6. On a 1 or 2, that **Flyer** will immediately **Crash and Burn**. On a 3+, the **Flyer** counts this result as **Crew Stunned** instead. Other **Vehicles** cannot move – it may not even pivot – but all weapons retain their normal Firing Arcs, including Turret Mounted weapons. Any Immobilised results suffered by an already Immobilised Vehicle instead remove an additional Hull Point.\n7+: **Explodes**: The Vehicle is destroyed. If the Vehicle is a Zooming Flyer, it will immediately Crash and Burn, otherwise nearby units suffer a Strength 8 AP- Hit for each model within D6\" of the Vehicle’s hull and any unit that suffers one or more Hits from this effect must take an immediate single Pinning test . Once all Hits and Pinning tests are resolved, the Vehicle is then removed from the battlefield.",
+            "hidden": false,
+            "alias": ["VDT"]
+          },
+          {
+            "name": "Crash and Burn",
+            "id": "7e60-2b23-1be9-2366",
+            "description": "Centre the Large Blast (5\") marker over the Flyer – it then scatters 2D6\". Any units under the Blast marker’s final position suffer a number of Strength 8 AP- Hits equal to the number of models that unit has under the marker. The Flyer is then removed from the battlefield. Should a Flying Transport Crash and Burn, see Effect of Damage on Passengers.",
+            "hidden": false
+          }
+        ]
       },
       {
         "name": "Reactions",
@@ -1450,6 +1465,66 @@
         "constraints": [
           {"id": "133b-1465-c5a1-0cea", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
           {"id": "be93-760f-e0bc-a23d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "profiles": [
+          {
+            "name": "Advance - Movement",
+            "id": "35e5-e8c7-d6c7-49e2",
+            "hidden": false,
+            "typeId": "49eb-358f-9832-ca84",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "The Reacting unit may move a number of inches up to its unmodified Initiative Characteristic directly towards the enemy unit that triggered this Reaction, moving each model in the unit directly towards the enemy unit by the shortest available path. In a unit with mixed Initiative Characteristics, use the highest unmodified Characteristic. Vehicles may pivot once up to 90° and then move up to 6\" directly forwards.",
+                "typeId": "1d60-d852-d45b-b982"
+              }
+            ]
+          },
+          {
+            "name": "Withdraw - Movement",
+            "id": "d446-de4d-cb9d-48bc",
+            "hidden": false,
+            "typeId": "49eb-358f-9832-ca84",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "The Reacting unit may move a number of inches up to its unmodified Initiative Characteristic directly away the enemy unit that triggered this Reaction, moving each model in the unit directly away the enemy unit by the shortest available path. In a unit with mixed Initiative Characteristics, use the highest unmodified Characteristic. Vehicles may pivot once up to 90° and then move up to 6\" directly away.",
+                "typeId": "1d60-d852-d45b-b982"
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Reaction",
+            "id": "c02c-fe3d-eee6-429d",
+            "description": "While the Active player works through each of the three main Phases in sequence, the Reactive player does not sit idle. During each Phase the Reactive player may make a number of Reactions, responses to the Active player’s actions that give that player a chance to counter the strategies of their foe. The full rules for Reactions are found here.",
+            "hidden": false,
+            "alias": ["Reactions"]
+          }
+        ]
+      },
+      {
+        "name": "Wound Chart",
+        "id": "b60a-7120-b281-49a0",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "7dd9-f665-97fa-ad92", "hidden": false, "primary": true, "targetId": "f033-5b59-21e8-c7df"}],
+        "constraints": [
+          {"id": "07af-7b60-7e65-0b7b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "42f4-1043-ab71-4f13", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "rules": [
+          {
+            "name": "Wound Rolls",
+            "id": "345f-548d-0db6-7e95",
+            "description": "To wound an infantry models (If S>10 then S=10 but does not effect instant death thresholds)\n- S < T/2: Does not wound\n\n- S <= T-2: 6s\n- S = T-1: 5s\n- S =T: 4s\n- S = T+1:3s\n- S >= T+2: 2s\n\n\nFor **Vehicles** roll a D6. This is a **armour penetration test** then add this weapons S. If its equal to then the **armour value** of the **vehicles** facing value it suffers a glancing hit. If its greater it suffers a penetrating hit.\n\n\n**Glancing Hit**: this vehicle looses 1 **Hull Point**\n**Penetrating Hit** acts as a **glancing hit** and roll on the **VDT**",
+            "hidden": false,
+            "alias": ["VDT"]
+          }
         ]
       }
     ]
