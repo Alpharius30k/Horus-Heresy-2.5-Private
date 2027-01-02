@@ -10904,6 +10904,48 @@
             "hidden": false
           }
         ]
+      },
+      {
+        "name": "Fist of the Exiled",
+        "id": "d931-fc53-b7a7-f4eb",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "a893-6343-a1f5-9b08",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          },
+          {
+            "name": "Brutal (X)",
+            "id": "9fdc-9a67-bd01-1162",
+            "hidden": false,
+            "targetId": "fa64-7c6c-b4a5-b978",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Fist of the Exiled",
+            "id": "84d8-c5c1-d151-de8f",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "8", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Brutal (3), Murderous Strike (5+)", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [

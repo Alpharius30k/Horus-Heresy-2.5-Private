@@ -25,7 +25,8 @@
       {"name": "Kheron Ophion of the Kyroptera", "id": "6290-bb74-cabf-d6c2", "hidden": false},
       {"name": "Aberrant Bravery", "id": "b435-5a76-fb91-fe8d", "hidden": false},
       {"name": "Nakrid Thole", "id": "e87c-1b04-cf32-9994", "hidden": false},
-      {"name": "Legion Hero", "id": "85b2-afa7-8ede-a72a", "hidden": false}
+      {"name": "Legion Hero", "id": "85b2-afa7-8ede-a72a", "hidden": false},
+      {"name": "Malthax Thule", "id": "65bd-49e0-30b6-2066", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -447,6 +448,15 @@
         "import": true,
         "sortIndex": 1,
         "targetId": "7083-afb9-d9e6-1a49",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Malthax Thule",
+        "id": "363a-79d2-7843-5083",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "9788-ed4b-f92a-1e7f",
         "type": "selectionEntry"
       }
     ],
@@ -36494,17 +36504,7 @@
           {"name": "Legion Hero", "id": "f48d-72f7-635e-d8f3", "hidden": false, "primary": false, "targetId": "85b2-afa7-8ede-a72a"}
         ],
         "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 100}],
-        "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "0e4b-d0d0-4a63-b884",
-            "hidden": false,
-            "import": true,
-            "targetId": "17f4-7297-42a4-8a5e",
-            "type": "selectionEntry",
-            "modifiers": [{"field": "category", "type": "add", "value": "b435-5a76-fb91-fe8d"}]
-          }
-        ],
+        "entryLinks": [{"name": "Warlord", "id": "0e4b-d0d0-4a63-b884", "hidden": false, "import": true, "targetId": "17f4-7297-42a4-8a5e", "type": "selectionEntry"}],
         "infoLinks": [
           {"name": "Character", "id": "c2e5-4dc5-bd17-e591", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"},
           {"name": "A Talent for Murder", "id": "b76a-d8a5-ce18-27a4", "hidden": false, "targetId": "84f0-21e8-4f00-0df9", "type": "rule"},
@@ -40612,6 +40612,196 @@
                       }
                     ]
                   }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Malthax Thule",
+        "id": "9788-ed4b-f92a-1e7f",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Elites", "id": "85a3-801e-cf8c-0f29", "hidden": false, "primary": true, "targetId": "7cda-514c-0404-1a58"},
+          {"name": "Unit Type: DREADNOUGHT", "id": "af9d-04e4-7679-b5ba", "hidden": false, "primary": false, "targetId": "35ab-5649-e8a8-2b00"},
+          {"name": "Unit Sub-Type: Character", "id": "bed8-6e90-404c-61c5", "hidden": false, "primary": false, "targetId": "a038-dc7d-abdb-d89d"},
+          {"name": "Unit Sub-Type: Unique", "id": "3eef-8796-ec15-b229", "hidden": false, "primary": false, "targetId": "d632-c73e-decc-3a55"},
+          {"name": "Legion Astartes", "id": "9be0-38d1-f5a9-33ee", "hidden": false, "primary": false, "targetId": "46a5-556d-e10e-8a9e"},
+          {"name": "Night Lords", "id": "eb24-84fb-5318-a951", "hidden": false, "primary": false, "targetId": "460c-dc9e-adab-b126"},
+          {"name": "Malthax Thule", "id": "cd53-bef7-5031-3df4", "hidden": false, "primary": false, "targetId": "65bd-49e0-30b6-2066"},
+          {"name": "Traitor", "id": "91d7-572c-db38-ce9d", "hidden": false, "primary": false, "targetId": "ce79-6168-d8c2-184c"}
+        ],
+        "costs": [{"name": "Points", "typeId": "568f-e27e-6992-5f7e", "value": 225}],
+        "infoLinks": [
+          {"name": "Independent Charecter", "id": "e3ec-dec2-02c1-dbd5", "hidden": false, "targetId": "215a-0337-f5d2-e306", "type": "rule"},
+          {
+            "name": "Fear (X)",
+            "id": "c2c5-600f-5325-5e61",
+            "hidden": false,
+            "targetId": "7337-a55c-c56d-7eba",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "DREADNOUGHT", "id": "a29c-7dde-02b7-c5dc", "hidden": false, "targetId": "a2d4-1ccf-89df-35a2", "type": "profile"},
+          {"name": "Character", "id": "4835-d5eb-935d-1401", "hidden": false, "targetId": "44b1-d714-b6eb-e8f8", "type": "profile"},
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "336b-7f12-62f9-edc6",
+            "hidden": false,
+            "targetId": "388c-4667-1c47-8630",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+          },
+          {"name": "A Talent for Murder", "id": "57d2-80a5-1777-8ad5", "hidden": false, "targetId": "84f0-21e8-4f00-0df9", "type": "rule"},
+          {
+            "name": "Bloody Murder",
+            "id": "63de-f2ef-3d0b-ee06",
+            "hidden": false,
+            "targetId": "904b-e3b0-fa94-7800",
+            "type": "profile",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d9f9-59ce-cde2-3f9b",
+                    "childName": "Sire of the Night lords",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Night Vision",
+            "id": "eec9-0f48-444e-a23d",
+            "hidden": false,
+            "targetId": "5244-551e-f4ec-a201",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d9f9-59ce-cde2-3f9b",
+                    "childName": "Sire of the Night lords",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "2d5e-215a-ace6-bfbf",
+                "childName": "Loyalist",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Malthax Thule",
+            "id": "fea7-2401-f5ea-4113",
+            "hidden": false,
+            "typeId": "e678-c8fe-a565-93c5",
+            "typeName": "Infantry",
+            "characteristics": [
+              {"name": "Movement", "$text": "8\"", "typeId": "2d3a-2599-ccc5-c4f4"},
+              {"name": "Weapon Skill", "$text": "5", "typeId": "a0ba-c01d-fe3a-23f3"},
+              {"name": "Ballistic Skill", "$text": "5", "typeId": "4ba7-47e3-759a-1a7d"},
+              {"name": "Strength", "$text": "7", "typeId": "2bb0-a52c-77e8-4cfd"},
+              {"name": "Toughness", "$text": "7", "typeId": "aaf7-d7f2-1be3-7f0d"},
+              {"name": "Wounds", "$text": "8", "typeId": "df62-8307-9e6b-9242"},
+              {"name": "Inniative", "$text": "5", "typeId": "61c9-e4cb-715a-b5ea"},
+              {"name": "Attacks", "$text": "4", "typeId": "645f-3e2d-efa2-0aac"},
+              {"name": "Leadership", "$text": "9", "typeId": "0abd-4286-85ca-5d60"},
+              {"name": "Save", "$text": "2+", "typeId": "1630-7260-a597-34c5"},
+              {"name": "Invulnerable Save", "$text": "", "typeId": "c306-61ec-2149-e58f"},
+              {"name": "Base Size", "$text": "60mm", "typeId": "8a2a-13bb-abf5-f67a"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "0958-6401-f791-be2d",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Atomantic Deflactors",
+                "id": "6de9-3303-fe08-6f2c",
+                "hidden": false,
+                "import": true,
+                "targetId": "3d76-5a1e-8d1f-80bb",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6ec7-10b5-eca0-143f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4eee-624a-5b36-cb19", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Weapons",
+            "id": "d7ae-8ea9-c473-df72",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Gravis Melta Cannon",
+                "id": "9afd-0902-abc7-68a9",
+                "hidden": false,
+                "import": true,
+                "targetId": "bbaf-dacb-36be-5e53",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "eb87-1455-631f-119a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ba90-0df1-e157-9226", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Fist of the Exiled",
+                "id": "dedf-acb1-02df-372d",
+                "hidden": false,
+                "import": true,
+                "targetId": "d931-fc53-b7a7-f4eb",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "e09e-8dc2-0ab4-96ea", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f5e4-5e2a-ecf0-cfb3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
               }
             ]
