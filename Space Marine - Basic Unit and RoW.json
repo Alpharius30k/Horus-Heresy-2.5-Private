@@ -111,7 +111,9 @@
       {"name": "Vindicator Squadron", "id": "364d-b890-506f-caac", "hidden": false},
       {"name": "Sicaran Omega Squadron", "id": "108c-4ef1-ab72-df94", "hidden": false},
       {"name": "Sicaran Punisher Squadron", "id": "4533-1832-16ac-39db", "hidden": false},
-      {"name": "Sicaran Venator Squadron", "id": "7668-4c02-3a39-ab78", "hidden": false}
+      {"name": "Sicaran Venator Squadron", "id": "7668-4c02-3a39-ab78", "hidden": false},
+      {"name": "Primus Medicae", "id": "8ea8-526a-17ba-276d", "hidden": false},
+      {"name": "Castaferrum", "id": "0c1d-f76b-f253-ee03", "hidden": false}
     ],
     "sharedProfiles": [
       {

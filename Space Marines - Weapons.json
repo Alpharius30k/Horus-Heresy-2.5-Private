@@ -10738,6 +10738,172 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Red Jaqa",
+        "id": "7c99-4018-7ba1-7f00",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "391a-e83f-5169-37a6", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "9fd4-b8aa-07a6-a6be",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          },
+          {"name": "Specialist Weapon", "id": "a04f-50ef-f1c7-9cb3", "hidden": false, "targetId": "a69e-73a0-b3b7-c28e", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Red Jaqa",
+            "id": "aab6-b2b3-9c4c-c924",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "3", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Murderous Strike (5+), Specialist Weapon", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Red Jaqa", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Revenant",
+        "id": "ee16-8bb8-6a7c-5527",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "1be8-5334-18b7-f93f", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {"name": "Master-Crafted", "id": "a426-b61d-f280-8dc4", "hidden": false, "targetId": "e266-6bcf-8e69-c639", "type": "rule"},
+          {
+            "name": "Breaching (X)",
+            "id": "a935-bd74-bcce-a6d4",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "5+"}]
+          },
+          {"name": "Shred", "id": "6f8d-0517-1a63-dbfb", "hidden": false, "targetId": "ff2b-1a30-9a51-6c92", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Revenant",
+            "id": "d807-304e-b362-e480",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "3", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Shred, Breaching (5+), Master-crafted", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Chain", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nosraman flay-whip",
+        "id": "eed6-09b8-2e62-1c68",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "5f87-16f4-f717-619d", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "27f2-1fd4-1c9d-5ce9",
+            "hidden": false,
+            "targetId": "1813-1e6e-92ea-7351",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "4+"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Nosraman flay-whip",
+            "id": "9d55-a7d9-ab08-551f",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "0", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "4", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "Breaching (4+), Electro-charge, Web of Steel, Specialist Weapon", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Whip", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Electro-Charge",
+            "id": "6a98-5683-99ec-b37d",
+            "description": "Any model that suffers a **unsaved wounds** from this weapon has its **Initative** set to1 until the end of the controlling players next turn.",
+            "hidden": false
+          },
+          {
+            "name": "Web of Steel",
+            "id": "d1b2-0aee-89dd-d9a2",
+            "description": "This model can forfit all attacks and instead make a single attack with this weapon against every unit within 12\" of this model. If you do this you can not proc **Electro-Charge**.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Devil's Due",
+        "id": "4c62-6141-869f-c035",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "f8b2-bf2c-d0d5-bc23", "hidden": false, "primary": false, "targetId": "c8ad-0c20-3cb2-080e"}],
+        "infoLinks": [
+          {
+            "name": "Murderous Strike (X)",
+            "id": "6c69-aa8b-630b-ca02",
+            "hidden": false,
+            "targetId": "4f96-d163-316b-6a38",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "6+"}]
+          },
+          {"name": "Master-Crafted", "id": "43dc-1aa5-af63-ece9", "hidden": false, "targetId": "e266-6bcf-8e69-c639", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Devil's Due",
+            "id": "e26c-e9dd-a72c-698d",
+            "hidden": false,
+            "typeId": "3956-195b-1a9e-6d33",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "fade-2371-4a6c-f5da"},
+              {"name": "Strength", "$text": "2", "typeId": "2aea-46db-3714-dc83"},
+              {"name": "Armour Penitration", "$text": "2", "typeId": "c739-cbf0-d2df-cebc"},
+              {"name": "Keywords", "$text": "The Devil's Due, Murderous Strike (6+), Master-crafted", "typeId": "3ea3-7fa1-c3ad-4dff"},
+              {"name": "Type", "$text": "Power", "typeId": "d1b0-6ae1-6f66-ce2a"}
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "The Devil's Due",
+            "id": "8eba-75c3-63d5-e342",
+            "description": "If an **enemy model** has had its **Initiative** reduced by any way this weapon can make 1 attack with this weapon right before that model attacks.",
+            "hidden": false
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [

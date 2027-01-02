@@ -495,7 +495,7 @@
             "type": "rule",
             "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
           },
-          {"name": "CAVALRY", "id": "5e8b-d3b5-2037-11cf", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
+          {"name": "CAVALARY", "id": "5e8b-d3b5-2037-11cf", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
           {"name": "Antigrav", "id": "d73b-a282-97ce-0c4a", "hidden": false, "targetId": "cf1e-a655-4ab5-2180", "type": "profile"}
         ],
         "modifiers": [
@@ -567,7 +567,7 @@
             "type": "rule",
             "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
           },
-          {"name": "CAVALRY", "id": "7330-25d5-12be-b88f", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"}
+          {"name": "CAVALARY", "id": "7330-25d5-12be-b88f", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"}
         ],
         "modifiers": [
           {"affects": "self.entries.recursive.profiles.Infantry", "field": "2d3a-2599-ccc5-c4f4", "scope": "model-self", "type": "set", "value": "14\""},
@@ -904,7 +904,7 @@
         ],
         "infoLinks": [
           {"name": "Antigrav", "id": "c8ba-3f8f-c4c5-b64c", "hidden": false, "targetId": "cf1e-a655-4ab5-2180", "type": "profile"},
-          {"name": "CAVALRY", "id": "874d-e839-b52b-4b4a", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
+          {"name": "CAVALARY", "id": "874d-e839-b52b-4b4a", "hidden": false, "targetId": "5207-6e3a-9307-a2c1", "type": "profile"},
           {"name": "Deep Strike", "id": "5f94-4257-c8ed-ae29", "hidden": false, "targetId": "a1ce-fefd-2364-fb55", "type": "rule"},
           {
             "name": "Firing Protocols (X)",
@@ -2087,6 +2087,58 @@
         "type": "upgrade",
         "infoLinks": [{"name": "Corrupted", "id": "6520-44e2-3d12-e897", "hidden": false, "targetId": "171d-30d4-b09c-584a", "type": "profile"}],
         "modifiers": [{"affects": "self.entries.recursive", "field": "category", "type": "add", "value": "9a2f-7431-95f2-cc85"}]
+      },
+      {
+        "name": "Narphagia",
+        "id": "d866-87e6-d1e2-1452",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Narphagia",
+            "id": "feaf-6138-81c2-a49d",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "At the end of any turn if this model has less then his starting wounds but not **removed*8 as a **casualty** and is part of a unit with atleast one **model** then this model can roll a D6 and on a 4+ this model restores a wound however this models unit suffers a wound that can not be saved or mitigated.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bloody Aegis",
+        "id": "54a0-e794-24df-cb2b",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "set", "value": "4+"},
+          {"affects": "self.entries.recursive.profiles.Infantry", "field": "c306-61ec-2149-e58f", "scope": "model-self", "type": "ceil", "value": "4+"}
+        ],
+        "profiles": [
+          {
+            "name": "Bloody Aegis",
+            "id": "1b24-d69e-d21d-5ffd",
+            "hidden": false,
+            "typeId": "f32c-234b-5490-19cd",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model has a 3+ **Invulnerable Save** against **melee attacks**. While in a **Challenge** any time the opponent rolls a **hit roll** of 1 the opponents model suffers a S4 AP- hit.",
+                "typeId": "0275-2ad4-2dfc-1d1c"
+              }
+            ]
+          }
+        ]
       }
     ]
   }
